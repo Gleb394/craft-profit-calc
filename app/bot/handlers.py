@@ -401,9 +401,9 @@ async def cmd_status(message: Message) -> None:
     if not markets:
         return await message.answer(t(lang, "no_prices"))
     lines = [t(lang, "status_head")] + [
-        t(lang, "status_line", name=escape(market_label(m, lang)), id=m["id"], age=fmt.age(m["taken_at"], lang),
-          cut=f"{float(m['ah_cut']):.0%}")
-        for m in markets]
+        t(lang, "status_line", name=escape(market_label(m, lang)), age=fmt.age(m["taken_at"], lang),
+          checked=fmt.age(m.get("checked_at") or m["taken_at"], lang), cut=f"{float(m['ah_cut']):.0%}")
+        for m in markets] + [t(lang, "status_note", n=settings.check_every_minutes)]
     await message.answer("\n".join(lines))
 
 

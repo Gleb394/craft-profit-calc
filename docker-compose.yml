@@ -8,6 +8,7 @@ x-app: &app
   env_file: .env
   environment:
     DATABASE_URL: postgresql://craft:${POSTGRES_PASSWORD}@db:5432/craft
+    MALLOC_ARENA_MAX: "2"        # fewer malloc arenas: Python gives memory back more readily
   depends_on:
     db:
       condition: service_healthy
@@ -23,6 +24,10 @@ services:
       POSTGRES_USER: craft
       POSTGRES_DB: craft
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    # small-server tuning (3.7 GB RAM shared with everything else)
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "work_mem=8MB",
+              "-c", "maintenance_work_mem=64MB", "-c", "max_connections=30"]
+    mem_limit: 768m
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -38,12 +43,14 @@ services:
   scraper:
     <<: *app
     command: ["python", "-m", "app.scraper"]
+    mem_limit: 512m
     volumes:
       - ./import:/app/import
 
   bot:
     <<: *app
     command: ["python", "-m", "app.bot.main"]
+    mem_limit: 384m
 
 volumes:
   pgdata:

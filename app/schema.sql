@@ -56,6 +56,7 @@ CREATE TABLE IF NOT EXISTS market (
 
 ALTER TABLE market ADD COLUMN IF NOT EXISTS ruleset text;   -- pvp | normal | hardcore | rp | rp_pvp
 ALTER TABLE market ADD COLUMN IF NOT EXISTS faction text;   -- alliance | horde | neutral
+ALTER TABLE market ADD COLUMN IF NOT EXISTS checked_at timestamptz;  -- last time the scraper asked for new data
 
 -- One price scan of one market.
 CREATE TABLE IF NOT EXISTS scrape (

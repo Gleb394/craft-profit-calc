@@ -129,7 +129,10 @@ TEXT: dict[str, dict[str, str]] = {
     "cant_craft": {"ru": "⚠️ С твоими сохранёнными навыками это пока не скрафтить.\n\n",
                    "en": "⚠️ You can't craft this yet with your saved skills.\n\n"},
     "status_head": {"ru": "<b>Данные о ценах</b>", "en": "<b>Price data</b>"},
-    "status_line": {"ru": "• {name} ({id}): {age}, комиссия {cut}", "en": "• {name} ({id}): {age}, cut {cut}"},
+    "status_line": {"ru": "• {name}: цены {age}, проверено {checked}, комиссия {cut}",
+                    "en": "• {name}: prices from {age}, checked {checked}, cut {cut}"},
+    "status_note": {"ru": "<i>Blizzard обновляет цены примерно раз в час; бот проверяет каждые {n} мин.</i>",
+                    "en": "<i>Blizzard publishes new prices about once an hour; the bot checks every {n} min.</i>"},
     "alerts_text": {"ru": "<b>Оповещения</b>\nПосле каждого обновления цен я пришлю новые рецепты, которые проходят "
                           "оба порога и нормально продаются (топ 5).",
                     "en": "<b>Alerts</b>\nAfter each price update I message you new crafts that beat both "

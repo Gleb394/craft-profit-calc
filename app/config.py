@@ -28,7 +28,9 @@ class Settings:
     default_market: str = field(default_factory=lambda: os.getenv("DEFAULT_MARKET", ""))
     default_ruleset: str = field(default_factory=lambda: os.getenv("DEFAULT_RULESET", "pvp").lower())
     default_faction: str = field(default_factory=lambda: os.getenv("DEFAULT_FACTION", "alliance").lower())
-    scrape_every_minutes: int = field(default_factory=lambda: int(os.getenv("SCRAPE_EVERY_MINUTES", "45")))
+    # How often to ask Blizzard for new snapshots (cheap: unchanged houses answer 304).
+    # Replaces SCRAPE_EVERY_MINUTES, which is ignored.
+    check_every_minutes: int = field(default_factory=lambda: int(os.getenv("CHECK_EVERY_MINUTES", "10")))
     keep_days: int = field(default_factory=lambda: int(os.getenv("KEEP_DAYS", "30")))
     import_dir: Path = field(default_factory=lambda: Path(os.getenv("IMPORT_DIR", str(ROOT / "import"))))
     data_dir: Path = ROOT / "data"

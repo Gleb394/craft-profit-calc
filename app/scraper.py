@@ -1,4 +1,10 @@
-"""Price collector. Runs every SCRAPE_EVERY_MINUTES inside its own container.
+"""Price collector. Checks for new prices every CHECK_EVERY_MINUTES (default 10).
+
+Blizzard publishes a new auction snapshot about once an hour. Each check asks
+every house "changed since last time?" (If-Modified-Since); unchanged houses
+answer 304 with no body, so frequent checks are cheap. Changed houses are
+downloaded one at a time, filtered to the items the recipes use, stored, and
+freed before the next one, which keeps the container well under 512 MB.
 
     python -m app.scraper            run forever on a schedule
     python -m app.scraper --once     one scan, then exit (for host cron)
@@ -7,6 +13,7 @@
 from __future__ import annotations
 
 import argparse
+import gc
 import logging
 from datetime import datetime, timezone
 
@@ -23,10 +30,19 @@ def store(data: MarketData) -> int:
     db.upsert_market(data.market_id, data.region, data.house_id, data.name, data.ah_cut,
                      data.ruleset, data.faction)
     scrape_id = db.save_scrape(data.market_id, data.source, data.prices, data.taken_at)
-    times, hist = db.snapshot_history(data.market_id, days=7)
-    db.save_popularity(data.market_id, popularity.compute(times, hist))
+    db.save_popularity(data.market_id, popularity.from_totals(*db.popularity_totals(data.market_id, days=7)))
     log.info("market %s: %d items stored (scrape %d)", data.market_id, len(data.prices), scrape_id)
     return scrape_id
+
+
+_sources = None   # kept between runs so "changed since?" checks remember the last download
+
+
+def sources():
+    global _sources
+    if _sources is None:
+        _sources = build_sources(settings.price_sources)
+    return _sources
 
 
 def fill_russian_names() -> None:
@@ -49,20 +65,36 @@ def fill_russian_names() -> None:
 
 def run_once() -> None:
     started = datetime.now(timezone.utc)
-    for source in build_sources(settings.price_sources):
+    stored = 0
+    keep = db.catalog_item_ids()
+    first = db.users_markets(settings.default_ruleset, settings.default_faction, settings.region)
+    for source in sources():
         try:
-            for data in source.fetch():
-                store(data)
+            if hasattr(source, "iter_markets"):
+                source.checked = []
+                for data in source.iter_markets(keep_items=keep, first=first):
+                    if data.prices:          # an empty house (e.g. Hardcore not open) adds nothing
+                        store(data)
+                        stored += 1
+                    del data
+                db.mark_checked(source.checked)
+            else:
+                for data in source.fetch():
+                    store(data)
+                    stored += 1
         except Exception:  # one broken source must not stop the others
             log.exception("price source %s failed", source.name)
+        gc.collect()
     removed = db.prune(settings.keep_days)
     if removed:
         log.info("pruned %d scans older than %d days", removed, settings.keep_days)
-    log.info("scan finished in %.0fs", (datetime.now(timezone.utc) - started).total_seconds())
+    log.info("check finished in %.0fs: %d new snapshots",
+             (datetime.now(timezone.utc) - started).total_seconds(), stored)
 
 
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    logging.getLogger("httpx").setLevel(logging.WARNING)   # one line per request is too noisy
     parser = argparse.ArgumentParser()
     parser.add_argument("--once", action="store_true")
     parser.add_argument("--houses", action="store_true")
@@ -79,6 +111,9 @@ def main() -> None:
         return
 
     db.prepare()
+    dropped = db.drop_untracked_prices()
+    if dropped:
+        log.info("dropped %d stored prices of items no recipe uses", dropped)
     if args.export_names:
         import json
         from pathlib import Path
@@ -96,9 +131,9 @@ def main() -> None:
     if args.once:
         return
     sched = BlockingScheduler(timezone="UTC")
-    sched.add_job(run_once, "interval", minutes=settings.scrape_every_minutes,
-                  max_instances=1, coalesce=True)
-    log.info("scraping every %d minutes", settings.scrape_every_minutes)
+    sched.add_job(run_once, "interval", minutes=settings.check_every_minutes,
+                  max_instances=1, coalesce=True, misfire_grace_time=300)
+    log.info("checking for new prices every %d minutes", settings.check_every_minutes)
     sched.start()
 
 

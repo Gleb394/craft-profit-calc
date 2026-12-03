@@ -169,6 +169,63 @@ def save_scrape(market_id: str, source: str, prices: Iterable[ItemPrice],
     return scrape_id
 
 
+def mark_checked(market_ids: list[str]) -> None:
+    if market_ids:
+        with pool().connection() as conn:
+            conn.execute("UPDATE market SET checked_at = now() WHERE id = ANY(%s)", (market_ids,))
+
+
+def catalog_item_ids() -> set[int]:
+    with pool().connection() as conn:
+        return {r["id"] for r in conn.execute("SELECT id FROM item")}
+
+
+def drop_untracked_prices() -> int:
+    """Delete stored prices of items no recipe uses (older versions kept everything)."""
+    with pool().connection() as conn:
+        return conn.execute(
+            "DELETE FROM price_snapshot p WHERE NOT EXISTS (SELECT 1 FROM item i WHERE i.id = p.item_id)").rowcount
+
+
+def users_markets(default_ruleset: str, default_faction: str, region: str) -> list[str]:
+    """Markets that users look at, most used first (scraped first)."""
+    with pool().connection() as conn:
+        rows = conn.execute(
+            """SELECT m.id, count(p.tg_user_id) AS n FROM market m
+               JOIN user_profile p ON p.market_id = m.id
+                 OR (p.market_id IS NULL AND m.region = %(r)s
+                     AND m.ruleset = coalesce(p.ruleset, %(rs)s) AND m.faction = coalesce(p.faction, %(f)s))
+               GROUP BY m.id ORDER BY n DESC""",
+            {"r": region, "rs": default_ruleset, "f": default_faction}).fetchall()
+    return [r["id"] for r in rows]
+
+
+def popularity_totals(market_id: str, days: int = 7) -> tuple[int, float, list[tuple[int, int, int]]]:
+    """(scans, span in days, [(item_id, units sold, scans listed)]) computed inside Postgres,
+    so a week of history never has to be loaded into Python."""
+    with pool().connection() as conn:
+        head = conn.execute(
+            """SELECT count(*) AS n, coalesce(extract(epoch FROM max(taken_at) - min(taken_at)) / 86400, 0) AS span
+               FROM scrape WHERE market_id = %s AND taken_at > now() - make_interval(days => %s)""",
+            (market_id, days)).fetchone()
+        rows = conn.execute(
+            """WITH sc AS (SELECT id, lead(id) OVER (ORDER BY taken_at) AS nxt FROM scrape
+                           WHERE market_id = %(m)s AND taken_at > now() - make_interval(days => %(d)s)),
+                    sold AS (SELECT p.item_id,
+                                    sum(CASE WHEN coalesce(c.quantity, 0) < p.quantity
+                                              AND coalesce(c.min_buyout, p.min_buyout) >= p.min_buyout * 0.99
+                                             THEN p.quantity - coalesce(c.quantity, 0) ELSE 0 END) AS sold
+                             FROM sc JOIN price_snapshot p ON p.scrape_id = sc.id
+                             LEFT JOIN price_snapshot c ON c.scrape_id = sc.nxt AND c.item_id = p.item_id
+                             WHERE sc.nxt IS NOT NULL GROUP BY p.item_id),
+                    pres AS (SELECT p.item_id, count(*) AS listed FROM sc
+                             JOIN price_snapshot p ON p.scrape_id = sc.id GROUP BY p.item_id)
+               SELECT pres.item_id, coalesce(sold.sold, 0)::bigint AS sold, pres.listed
+               FROM pres LEFT JOIN sold USING (item_id)""",
+            {"m": market_id, "d": days}).fetchall()
+    return head["n"], float(head["span"]), [(r["item_id"], int(r["sold"]), int(r["listed"])) for r in rows]
+
+
 def prune(keep_days: int) -> int:
     cutoff = datetime.now(timezone.utc) - timedelta(days=keep_days)
     with pool().connection() as conn:
@@ -216,27 +273,6 @@ def market_prices(market_id: str, hours: int = 24) -> dict[int, dict]:
                GROUP BY p.item_id""",
             {"m": market_id, "h": hours}).fetchall()
     return {r["item_id"]: r for r in rows}
-
-
-def snapshot_history(market_id: str, days: int = 7) -> tuple[list[datetime], dict[int, list]]:
-    """Scan times and, per item, (scrape index, min_buyout, quantity) over the window."""
-    with pool().connection() as conn:
-        scrapes = conn.execute(
-            """SELECT id, taken_at FROM scrape WHERE market_id = %s
-               AND taken_at > now() - make_interval(days => %s) ORDER BY taken_at""",
-            (market_id, days)).fetchall()
-        if not scrapes:
-            return [], {}
-        index = {s["id"]: i for i, s in enumerate(scrapes)}
-        rows = conn.execute(
-            "SELECT scrape_id, item_id, min_buyout, quantity FROM price_snapshot WHERE scrape_id = ANY(%s)",
-            (list(index),)).fetchall()
-    hist: dict[int, list] = {}
-    for r in rows:
-        hist.setdefault(r["item_id"], []).append((index[r["scrape_id"]], r["min_buyout"], r["quantity"]))
-    for v in hist.values():
-        v.sort()
-    return [s["taken_at"] for s in scrapes], hist
 
 
 def save_popularity(market_id: str, rows: list[tuple[int, float, float, float]]) -> None:

@@ -189,9 +189,12 @@ These are from `docs/server.md` in the project:
 - Use SSH keys, then set `PasswordAuthentication no`.
 - Mint 20.2 is end of life. The bot doesn't depend on the host OS, but plan an
   upgrade.
-- The server has 3.7 GB of RAM. Parsing one busy house uses roughly 100–200 MB
-  for a moment. If you scrape all 15 houses, set `FOREVER_HOUSES` to just the
-  ones you play on.
+- Memory: the scraper checks every `CHECK_EVERY_MINUTES` (10) whether Blizzard
+  has a new snapshot. Unchanged houses answer "not modified" and cost almost
+  nothing. Changed houses are downloaded one at a time, the houses users picked
+  first, and only items that recipes use are kept. The containers are capped at
+  512 MB (scraper), 384 MB (bot) and 768 MB (Postgres). To scrape fewer houses,
+  set `FOREVER_HOUSES`.
 
 ## Development
 

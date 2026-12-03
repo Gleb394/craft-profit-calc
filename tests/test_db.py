@@ -120,3 +120,71 @@ def test_market_follows_ruleset_and_faction(app_db):
     assert service.resolve_market(app_db.get_profile(uid)) == "eu-111"
     assert market_label(app_db.market("eu-113"), "ru") == "EU PvP · Орда"
     assert market_label(app_db.market("eu-116") or None, "ru") in ("цен пока нет",)
+
+
+def test_popularity_sql_matches_python(app_db):
+    from datetime import datetime, timedelta, timezone
+
+    from app import popularity
+    from app.prices import ItemPrice
+
+    app_db.upsert_market("csv-pop", "manual", None, "pop", 0.05)
+    t0 = datetime.now(timezone.utc) - timedelta(days=6.9)
+    times, hist = [], {}
+    for i in range(8):
+        ts = t0 + timedelta(days=i * 0.98)
+        rows = [ItemPrice(2447, 100, 100, 100, 100 - 10 * i)]          # 10 sold per scan
+        if i < 3:
+            rows.append(ItemPrice(765, 50, 50, 50, 5))                 # disappears after scan 2
+        if i % 2 == 0:
+            rows.append(ItemPrice(2450, 100 - i, 100, 100, 7))         # price falling
+        sid = app_db.save_scrape("csv-pop", "test", rows, ts)
+        times.append(ts)
+        for p in rows:
+            hist.setdefault(p.item_id, []).append((i, p.min_buyout, p.quantity))
+    sql = sorted(popularity.from_totals(*app_db.popularity_totals("csv-pop")))
+    py = sorted(popularity.compute(times, hist))
+    assert sql == py
+
+
+def test_scraper_skips_unchanged_houses(app_db, monkeypatch):
+    from dataclasses import replace
+
+    import httpx
+
+    from app import scraper
+    from app.prices import blizzard
+
+    lm = "Thu, 03 Dec 2026 23:00:00 GMT"
+    calls = {"full": 0}
+
+    def handler(request):
+        if request.url.host == "oauth.battle.net":
+            return httpx.Response(200, json={"access_token": "t", "expires_in": 86399})
+        path = request.url.path
+        if path.endswith("/auctions/"):
+            return httpx.Response(200, json={"auctions": [{"id": 110, "name": "Alliance"}]})
+        if request.headers.get("If-Modified-Since") == lm:
+            return httpx.Response(304)
+        if path.endswith("/110"):
+            calls["full"] += 1
+            return httpx.Response(200, headers={"Last-Modified": lm}, json={"auctions": [
+                {"item": {"id": 2447}, "buyout": 300, "quantity": 3},
+                {"item": {"id": 99999999}, "buyout": 5, "quantity": 1}]})   # not a recipe item: dropped
+        return httpx.Response(404, json={})
+
+    monkeypatch.setattr(blizzard, "settings", replace(
+        blizzard.settings, blizzard_client_id="id", blizzard_client_secret="s", region="eu", ruleset=1, houses=[]))
+    src = blizzard.BlizzardForeverSource(client=httpx.Client(transport=httpx.MockTransport(handler)))
+    monkeypatch.setattr(scraper, "_sources", [src])
+    with app_db.pool().connection() as conn:
+        conn.execute("DELETE FROM scrape WHERE market_id = 'eu-110'")
+    scraper.run_once()
+    scraper.run_once()
+    assert calls["full"] == 1
+    with app_db.pool().connection() as conn:
+        n = conn.execute("SELECT count(*) AS n FROM scrape WHERE market_id = 'eu-110'").fetchone()["n"]
+        items = conn.execute("""SELECT array_agg(item_id) AS a FROM price_snapshot p JOIN scrape s ON s.id = p.scrape_id
+                                WHERE s.market_id = 'eu-110'""").fetchone()["a"]
+        checked = conn.execute("SELECT checked_at FROM market WHERE id = 'eu-110'").fetchone()["checked_at"]
+    assert n == 1 and items == [2447] and checked is not None

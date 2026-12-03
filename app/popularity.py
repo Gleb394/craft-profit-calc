@@ -53,3 +53,22 @@ def compute(times: list[datetime], hist: dict[int, list[tuple[int, int, int]]]) 
             score = presence
         out.append((item_id, round(spd, 2), round(presence, 3), round(score, 4)))
     return out
+
+
+def from_totals(n: int, span_days: float, rows: list[tuple[int, int, int]]) -> list[tuple[int, float, float, float]]:
+    """Same score as compute(), from per-item totals: (item_id, units sold, scans listed)."""
+    if n == 0:
+        return []
+    full = span_days >= FULL_HISTORY_DAYS
+    raw = {item: ((sold / span_days) if span_days > 0 and n > 1 else 0.0, listed / n)
+           for item, sold, listed in rows}
+    top = max((math.log1p(s) for s, _ in raw.values()), default=0.0)
+    out = []
+    for item_id, (spd, presence) in raw.items():
+        if full:
+            norm = math.log1p(spd) / top if top > 0 else 0.0
+            score = 0.7 * norm + 0.3 * presence
+        else:
+            score = presence
+        out.append((item_id, round(spd, 2), round(presence, 3), round(score, 4)))
+    return out

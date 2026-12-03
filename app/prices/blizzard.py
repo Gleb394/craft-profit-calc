@@ -13,6 +13,8 @@ A free client id/secret comes from https://develop.battle.net/access/clients.
 """
 from __future__ import annotations
 
+import gc
+import json
 import logging
 import time
 from datetime import datetime, timezone
@@ -54,6 +56,7 @@ class BlizzardForeverSource:
         self._token: str | None = None
         self._token_expires = 0.0
         self._last_modified: dict[str, str] = {}
+        self.checked: list[str] = []   # market ids looked at in the current run
 
     # -- auth
     def _auth(self) -> dict[str, str]:
@@ -187,29 +190,44 @@ class BlizzardForeverSource:
                     taken_at = parsedate_to_datetime(r.headers["Last-Modified"])
                 except (TypeError, ValueError):
                     pass
-            listings.extend(self.parse_auctions(r.json()))
+            body = json.loads(r.content)
+            del r
+            listings.extend(self.parse_auctions(body))
+            del body
         return listings, taken_at, changed
 
-    def fetch(self) -> list[MarketData]:
+    def iter_markets(self, keep_items: set[int] | None = None, first: list[str] | None = None):
+        """Yield one MarketData per changed house, one at a time, so only one house's
+        listings are in memory. Houses in `first` (market ids users chose) go first.
+        Unchanged houses (HTTP 304) cost one small request and are skipped."""
         houses = self.houses()
         if settings.houses:
             houses = [h for h in houses if h[0] in settings.houses]
-        log.info("blizzard: %d houses in %s ruleset %s: %s", len(houses), self.region, self.ruleset,
-                 ", ".join(f"{hid}={name}" for hid, name in houses))
-        out = []
+        order = {m: n for n, m in enumerate(first or [])}
+        houses.sort(key=lambda h: order.get(f"{self.region}-{h[0]}", len(order)))
         for hid, name in houses:
+            market_id = f"{self.region}-{hid}"
+            self.checked.append(market_id)
             try:
                 listings, taken_at, changed = self._house_listings(hid)
             except httpx.HTTPError as e:
                 log.error("house %s failed: %s", hid, e)
                 continue
             if not changed:
-                log.info("house %s unchanged since last scan", hid)
                 continue
-            out.append(MarketData(
-                market_id=f"{self.region}-{hid}", region=self.region, house_id=hid,
-                ruleset=self.classify(hid, name)[0], faction=self.classify(hid, name)[1],
+            if keep_items is not None:
+                listings = [x for x in listings if x[0] in keep_items]
+            ruleset, faction = self.classify(hid, name)
+            data = MarketData(
+                market_id=market_id, region=self.region, house_id=hid, ruleset=ruleset, faction=faction,
                 name=f"{self.region.upper()} {self.label(hid, name)}", source=self.name,
                 prices=aggregate(listings), ah_cut=self.cut_for(name),
-                taken_at=taken_at or datetime.now(timezone.utc)))
-        return out
+                taken_at=taken_at or datetime.now(timezone.utc))
+            del listings
+            yield data
+            del data
+            gc.collect()
+
+    def fetch(self) -> list[MarketData]:
+        self.checked = []
+        return list(self.iter_markets())
