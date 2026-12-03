@@ -16,6 +16,13 @@ then the biggest profit.
 - **Alerts:** a message after each price update when new deals beat your minimum
   profit and margin.
 
+**Language:** the bot speaks Russian by default and English on request (⚙️ Settings → 🌐).
+Item and recipe names follow the Russian game client: the scraper fetches each
+item's `ru_RU` name from the Battle.net API once (Forever's item data first, then
+Classic Era's), and `/price`, `/recipe` and CSV imports accept Russian or English
+names. Until Blizzard API keys are set, names stay in English. To fetch missing
+names by hand, run `docker compose run --rm scraper python -m app.scraper --names`.
+
 It runs as three Docker containers: Postgres, a price scraper and the bot. It
 only makes outbound connections, so no ports need to be opened.
 

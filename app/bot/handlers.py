@@ -16,24 +16,13 @@ from aiogram.types import CallbackQuery, Message
 from app import db, service
 from app.bot import format as fmt
 from app.bot import menus
+from app.bot.i18n import LANGS, PROFESSIONS_RU, norm, prof_name, t
 from app.calc.profit import FILTERS, SORTS, Deal
 from app.config import settings
-from app.prices.csv_import import market_data_from_text
+from app.prices.csv_import import market_data_from_text, market_for_file
 
 log = logging.getLogger(__name__)
 router = Router()
-
-HELP = (
-    "<b>Craft profit bot</b>\n"
-    "Pick your professions and skill, then tap <b>Find deals</b> to see what is worth crafting "
-    "on the auction house right now. Popular items come first, then the biggest profit.\n\n"
-    "/deals – your deals\n"
-    "/setprof alchemy 88 – set a skill (0–300)\n"
-    "/price Peacebloom – AH price of an item\n"
-    "/recipe Major Healing Potion – one recipe in detail\n"
-    "/status – when prices were last updated\n"
-    "/import – (admin) send a price CSV"
-)
 
 
 class Typing(StatesGroup):
@@ -43,6 +32,11 @@ class Typing(StatesGroup):
 
 def run(fn, *args, **kwargs):
     return asyncio.to_thread(fn, *args, **kwargs)
+
+
+async def profile_lang(uid: int) -> tuple[dict, str]:
+    profile = await run(db.get_profile, uid)
+    return profile, norm(profile.get("lang"))
 
 
 async def show(target: Message | CallbackQuery, text: str, markup=None) -> None:
@@ -59,29 +53,32 @@ async def show(target: Message | CallbackQuery, text: str, markup=None) -> None:
 
 
 def profession_list() -> list[dict]:
-    cat = service.catalog()
-    return list(cat.professions.values())
+    return list(service.catalog().professions.values())
 
 
 def match_profession(text: str) -> dict | None:
-    t = text.strip().lower().replace(" ", "_")
+    q = text.strip().lower().replace(" ", "_")
+    names = {}
     for p in profession_list():
-        if p["id"] == t or p["name"].lower().replace(" ", "_") == t:
-            return p
-    starts = [p for p in profession_list() if p["id"].startswith(t) or p["name"].lower().startswith(t)]
-    return starts[0] if len(starts) == 1 else None
+        for n in (p["id"], p["name"], PROFESSIONS_RU.get(p["id"], "")):
+            if n:
+                names[n.lower().replace(" ", "_")] = p
+    if q in names:
+        return names[q]
+    starts = {id(p): p for n, p in names.items() if n.startswith(q)}
+    return next(iter(starts.values())) if len(starts) == 1 else None
 
 
-def profile_summary(profile: dict) -> str:
+def profile_summary(profile: dict, lang: str) -> str:
     cat = service.catalog()
     if not profile["skills"]:
-        return "No professions yet. Tap <b>🧪 My professions</b> to add yours."
-    parts = [f"{escape(cat.professions[p]['name'])} {s}" for p, s in sorted(profile["skills"].items())
+        return t(lang, "no_profs")
+    parts = [f"{escape(prof_name(cat.professions[p], lang))} {s}" for p, s in sorted(profile["skills"].items())
              if p in cat.professions]
-    return "Your professions: " + ", ".join(parts)
+    return t(lang, "your_profs", list=", ".join(parts))
 
 
-async def check_slot(uid: int, prof_id: str) -> str | None:
+async def check_slot(uid: int, prof_id: str, lang: str) -> str | None:
     """Max two primary professions (crafting + gathering)."""
     profile = await run(db.get_profile, uid)
     cat = service.catalog()
@@ -90,8 +87,8 @@ async def check_slot(uid: int, prof_id: str) -> str | None:
         return None
     primaries = [p for p in profile["skills"] if menus.is_primary(cat.professions[p])]
     if len(primaries) >= 2:
-        names = " and ".join(cat.professions[p]["name"] for p in primaries)
-        return f"You already have two primary professions ({names}). Remove one first."
+        names = t(lang, "and").join(prof_name(cat.professions[p], lang) for p in primaries)
+        return t(lang, "two_primaries", names=names)
     return None
 
 
@@ -101,20 +98,21 @@ async def check_slot(uid: int, prof_id: str) -> str | None:
 @router.message(Command("menu"))
 async def start(message: Message, state: FSMContext) -> None:
     await state.clear()
-    profile = await run(db.get_profile, message.from_user.id)
-    await message.answer(HELP + "\n\n" + profile_summary(profile), reply_markup=menus.main_menu())
+    profile, lang = await profile_lang(message.from_user.id)
+    await message.answer(t(lang, "help") + "\n\n" + profile_summary(profile, lang), reply_markup=menus.main_menu(lang))
 
 
 @router.message(Command("help"))
 async def help_(message: Message) -> None:
-    await message.answer(HELP)
+    _, lang = await profile_lang(message.from_user.id)
+    await message.answer(t(lang, "help"))
 
 
 @router.callback_query(F.data == "m")
 async def cb_main(cq: CallbackQuery, state: FSMContext) -> None:
     await state.clear()
-    profile = await run(db.get_profile, cq.from_user.id)
-    await show(cq, profile_summary(profile), menus.main_menu())
+    profile, lang = await profile_lang(cq.from_user.id)
+    await show(cq, profile_summary(profile, lang), menus.main_menu(lang))
 
 
 @router.callback_query(F.data == "noop")
@@ -127,26 +125,26 @@ async def cb_noop(cq: CallbackQuery) -> None:
 @router.callback_query(F.data == "pl")
 async def cb_professions(cq: CallbackQuery, state: FSMContext) -> None:
     await state.clear()
-    profile = await run(db.get_profile, cq.from_user.id)
-    await show(cq, "Pick a profession to set its skill (0–300). Up to two primary professions, "
-                   "plus Cooking and First Aid.", menus.professions(profession_list(), profile["skills"]))
+    profile, lang = await profile_lang(cq.from_user.id)
+    await show(cq, t(lang, "pick_prof"), menus.professions(profession_list(), profile["skills"], lang))
 
 
 async def show_keypad(target, uid: int, prof_id: str, value: int | None = None) -> None:
-    profile = await run(db.get_profile, uid)
+    profile, lang = await profile_lang(uid)
     saved = profile["skills"].get(prof_id)
     value = value if value is not None else (saved if saved is not None else 1)
-    name = service.catalog().professions[prof_id]["name"]
-    note = f"saved: {saved}" if saved is not None else "not saved yet"
-    await show(target, f"<b>{escape(name)}</b> skill: <b>{value}</b> ({note})",
-               menus.keypad(prof_id, value, saved is not None))
+    name = prof_name(service.catalog().professions[prof_id], lang)
+    note = t(lang, "saved_note", value=saved) if saved is not None else t(lang, "not_saved")
+    await show(target, t(lang, "skill_screen", name=escape(name), value=value, note=note),
+               menus.keypad(prof_id, value, saved is not None, lang))
 
 
 @router.callback_query(F.data.startswith("p:"))
 async def cb_prof(cq: CallbackQuery) -> None:
     prof_id = cq.data[2:]
     if prof_id not in service.catalog().professions:
-        return await cq.answer("Unknown profession")
+        _, lang = await profile_lang(cq.from_user.id)
+        return await cq.answer(t(lang, "unknown_prof"))
     await show_keypad(cq, cq.from_user.id, prof_id)
 
 
@@ -159,100 +157,99 @@ async def cb_level(cq: CallbackQuery) -> None:
 @router.callback_query(F.data.startswith("ls:"))
 async def cb_save(cq: CallbackQuery) -> None:
     _, prof_id, n = cq.data.split(":")
-    problem = await check_slot(cq.from_user.id, prof_id)
+    _, lang = await profile_lang(cq.from_user.id)
+    problem = await check_slot(cq.from_user.id, prof_id, lang)
     if problem:
         return await cq.answer(problem, show_alert=True)
     await run(db.set_skill, cq.from_user.id, prof_id, int(n))
-    profile = await run(db.get_profile, cq.from_user.id)
-    await cq.answer("Saved")
-    await show(cq, "Saved. " + profile_summary(profile), menus.professions(profession_list(), profile["skills"]))
+    profile, lang = await profile_lang(cq.from_user.id)
+    await show(cq, t(lang, "saved") + profile_summary(profile, lang),
+               menus.professions(profession_list(), profile["skills"], lang))
 
 
 @router.callback_query(F.data.startswith("lr:"))
 async def cb_remove(cq: CallbackQuery) -> None:
-    prof_id = cq.data[3:]
-    await run(db.remove_profession, cq.from_user.id, prof_id)
-    profile = await run(db.get_profile, cq.from_user.id)
-    await show(cq, "Removed. " + profile_summary(profile), menus.professions(profession_list(), profile["skills"]))
+    await run(db.remove_profession, cq.from_user.id, cq.data[3:])
+    profile, lang = await profile_lang(cq.from_user.id)
+    await show(cq, t(lang, "removed") + profile_summary(profile, lang),
+               menus.professions(profession_list(), profile["skills"], lang))
 
 
 @router.callback_query(F.data.startswith("lt:"))
 async def cb_type(cq: CallbackQuery, state: FSMContext) -> None:
     prof_id = cq.data[3:]
+    _, lang = await profile_lang(cq.from_user.id)
     await state.set_state(Typing.skill)
     await state.update_data(prof=prof_id)
-    name = service.catalog().professions[prof_id]["name"]
-    await show(cq, f"Send your <b>{escape(name)}</b> skill as a number from 0 to 300.",
-               menus.kb([[menus.B(text="⬅️ Cancel", callback_data=f"p:{prof_id}")]]))
+    name = prof_name(service.catalog().professions[prof_id], lang)
+    await show(cq, t(lang, "send_skill", name=escape(name)),
+               menus.kb([[menus.B(text=t(lang, "cancel"), callback_data=f"p:{prof_id}")]]))
 
 
 @router.message(Typing.skill)
 async def typed_skill(message: Message, state: FSMContext) -> None:
+    _, lang = await profile_lang(message.from_user.id)
     text = (message.text or "").strip()
     if not text.isdigit() or not 0 <= int(text) <= 300:
-        return await message.answer("Please send a whole number from 0 to 300.")
+        return await message.answer(t(lang, "bad_number"))
     prof_id = (await state.get_data())["prof"]
-    problem = await check_slot(message.from_user.id, prof_id)
+    problem = await check_slot(message.from_user.id, prof_id, lang)
     await state.clear()
     if problem:
-        return await message.answer(problem, reply_markup=menus.main_menu())
+        return await message.answer(problem, reply_markup=menus.main_menu(lang))
     await run(db.set_skill, message.from_user.id, prof_id, int(text))
-    profile = await run(db.get_profile, message.from_user.id)
-    await message.answer("Saved. " + profile_summary(profile),
-                         reply_markup=menus.professions(profession_list(), profile["skills"]))
+    profile, lang = await profile_lang(message.from_user.id)
+    await message.answer(t(lang, "saved") + profile_summary(profile, lang),
+                         reply_markup=menus.professions(profession_list(), profile["skills"], lang))
 
 
 @router.message(Command("setprof"))
 async def cmd_setprof(message: Message, command: CommandObject) -> None:
+    _, lang = await profile_lang(message.from_user.id)
     args = (command.args or "").rsplit(maxsplit=1)
     if len(args) != 2 or not args[1].isdigit():
-        return await message.answer("Usage: /setprof alchemy 88")
+        return await message.answer(t(lang, "setprof_usage"))
     prof = match_profession(args[0])
     skill = int(args[1])
     if not prof:
-        names = ", ".join(p["id"] for p in profession_list())
-        return await message.answer(f"Unknown profession. Choose one of: {names}")
+        names = ", ".join(prof_name(p, lang).lower() for p in profession_list())
+        return await message.answer(t(lang, "setprof_unknown", names=names))
     if not 0 <= skill <= 300:
-        return await message.answer("Skill must be between 0 and 300.")
-    problem = await check_slot(message.from_user.id, prof["id"])
+        return await message.answer(t(lang, "skill_range"))
+    problem = await check_slot(message.from_user.id, prof["id"], lang)
     if problem:
         return await message.answer(problem)
     await run(db.set_skill, message.from_user.id, prof["id"], skill)
-    profile = await run(db.get_profile, message.from_user.id)
-    await message.answer("Saved. " + profile_summary(profile), reply_markup=menus.main_menu())
+    profile, lang = await profile_lang(message.from_user.id)
+    await message.answer(t(lang, "saved") + profile_summary(profile, lang), reply_markup=menus.main_menu(lang))
 
 
 # ---------------------------------------------------------------- deals
 
-def market_name(market_id: str | None) -> str:
+def market_name(market_id: str | None, lang: str = "ru") -> str:
     m = db.market(market_id) if market_id else None
-    return m["name"] if m else "no prices yet"
-
-
-NO_PRICES = ("No auction prices yet. The scraper fills them in on its first run; an admin can also "
-             "send a price CSV with /import. See /status.")
+    return m["name"] if m else t(lang, "no_market")
 
 
 async def render_deals(target, uid: int, filt: str, sort: str, page: int) -> None:
-    profile = await run(db.get_profile, uid)
+    profile, lang = await profile_lang(uid)
     if not profile["skills"]:
-        return await show(target, profile_summary(profile), menus.main_menu())
+        return await show(target, profile_summary(profile, lang), menus.main_menu(lang))
     res = await run(service.results, profile, filt, sort)
     if res is None:
-        return await show(target, NO_PRICES, menus.main_menu())
+        return await show(target, t(lang, "no_prices"), menus.main_menu(lang))
     rows, meta = res
     calc, _ = await run(service.calculator, profile)
-    name = await run(market_name, meta["market_id"])
+    name = await run(market_name, meta["market_id"], lang)
     pages = max(1, (len(rows) + menus.PAGE_SIZE - 1) // menus.PAGE_SIZE)
     page = min(page, pages - 1)
-    head = (f"<b>{FILTERS[filt]}</b> · sorted by {SORTS[sort].lower()} · {len(rows)} found\n"
-            f"<i>{escape(name)}, prices from {fmt.age(meta['seen_at'])}</i>\n")
-    body = [fmt.deal_line(n, d, calc) for n, d in
-            enumerate(rows[page * menus.PAGE_SIZE:(page + 1) * menus.PAGE_SIZE], start=page * menus.PAGE_SIZE + 1)]
-    if not body:
-        body = ["Nothing here right now. Try another filter, or check back after the next price update."]
-    legend = "\n🟧🟨 skill-up · ⚠️ rarely sells · 🏪 vendor only"
-    await show(target, head + "\n" + "\n".join(body) + "\n" + legend, menus.deals(rows, filt, sort, page))
+    head = t(lang, "deals_head", filter=t(lang, f"filter.{filt}"), sort=t(lang, f"sort.{sort}").lower(),
+             n=len(rows), market=escape(name), age=fmt.age(meta["seen_at"], lang))
+    start = page * menus.PAGE_SIZE
+    body = [fmt.deal_line(n, d, calc, lang) for n, d in
+            enumerate(rows[start:start + menus.PAGE_SIZE], start=start + 1)] or [t(lang, "deals_empty")]
+    await show(target, head + "\n" + "\n".join(body) + "\n" + t(lang, "legend"),
+               menus.deals(rows, filt, sort, page, calc, lang))
 
 
 @router.callback_query(F.data.startswith("d:"))
@@ -271,32 +268,32 @@ async def cmd_deals(message: Message) -> None:
 @router.callback_query(F.data.startswith("r:"))
 async def cb_recipe(cq: CallbackQuery) -> None:
     _, rid, filt, sort, page = cq.data.split(":")
-    profile = await run(db.get_profile, cq.from_user.id)
+    profile, lang = await profile_lang(cq.from_user.id)
     built = await run(service.calculator, profile)
     rec = service.catalog().recipes.get(rid)
     if not built or not rec:
-        return await cq.answer("Not available any more")
+        return await cq.answer(t(lang, "gone"))
     calc, meta = built
     deal = await run(calc.evaluate, rec)
     if not deal:
-        return await cq.answer("Some reagents have no price right now", show_alert=True)
-    text = fmt.recipe_card(deal, calc, meta["seen_at"], await run(market_name, meta["market_id"]))
-    await show(cq, text, menus.back_to_deals(filt, sort, int(page)))
+        return await cq.answer(t(lang, "unpriced"), show_alert=True)
+    text = fmt.recipe_card(deal, calc, meta["seen_at"], await run(market_name, meta["market_id"], lang), lang)
+    await show(cq, text, menus.back_to_deals(filt, sort, int(page), lang))
 
 
 @router.callback_query(F.data.startswith("g:"))
 async def cb_gather(cq: CallbackQuery) -> None:
     _, item, filt, sort, page = cq.data.split(":")
-    profile = await run(db.get_profile, cq.from_user.id)
+    profile, lang = await profile_lang(cq.from_user.id)
     built = await run(service.calculator, profile)
     if not built:
         return await cq.answer()
     calc, meta = built
     found = [g for g in await run(calc.gather_deals) if g.item_id == int(item)]
     if not found:
-        return await cq.answer("Not a raw-sale deal any more", show_alert=True)
-    text = fmt.gather_card(found[0], calc, meta["seen_at"], await run(market_name, meta["market_id"]))
-    await show(cq, text, menus.back_to_deals(filt, sort, int(page)))
+        return await cq.answer(t(lang, "not_raw"), show_alert=True)
+    text = fmt.gather_card(found[0], calc, meta["seen_at"], await run(market_name, meta["market_id"], lang), lang)
+    await show(cq, text, menus.back_to_deals(filt, sort, int(page), lang))
 
 
 # ---------------------------------------------------------------- lookups
@@ -306,81 +303,90 @@ def find_item(text: str) -> dict | None:
         if text.isdigit():
             return conn.execute("SELECT * FROM item WHERE id = %s", (int(text),)).fetchone()
         return conn.execute(
-            """SELECT * FROM item WHERE lower(name) = lower(%(q)s)
-               UNION ALL (SELECT * FROM item WHERE name ILIKE %(like)s ORDER BY length(name) LIMIT 1)
+            """SELECT * FROM item WHERE lower(name) = lower(%(q)s) OR lower(name_ru) = lower(%(q)s)
+               UNION ALL (SELECT * FROM item WHERE name ILIKE %(like)s OR name_ru ILIKE %(like)s
+                          ORDER BY length(coalesce(name_ru, name)) LIMIT 1)
                LIMIT 1""",
             {"q": text, "like": f"%{text}%"}).fetchone()
 
 
 @router.message(Command("price"))
 async def cmd_price(message: Message, command: CommandObject) -> None:
+    profile, lang = await profile_lang(message.from_user.id)
     q = (command.args or "").strip()
     if not q:
-        return await message.answer("Usage: /price Peacebloom")
+        return await message.answer(t(lang, "price_usage"))
     item = await run(find_item, q)
     if not item:
-        return await message.answer("No item by that name in the recipe data.")
-    profile = await run(db.get_profile, message.from_user.id)
+        return await message.answer(t(lang, "no_item"))
+    cat = service.catalog()
+    title = cat.item_name(item["id"], lang)
+    lines = [f"<b>{escape(title)}</b> (id {item['id']})"]
     market_id = await run(service.resolve_market, profile)
-    lines = [f"<b>{escape(item['name'])}</b> (id {item['id']})"]
     if market_id:
         prices = await run(db.market_prices, market_id)
         pop = await run(db.popularity, market_id)
         p = prices.get(item["id"])
         if p:
-            lines.append(f"AH: {fmt.money(p['price'])} typical, {fmt.money(p['min_buyout'])} lowest, "
-                         f"{p['quantity']} listed ({fmt.age(p['seen_at'])})")
+            lines.append(t(lang, "ah_line", typical=fmt.money(p["price"], lang=lang),
+                           low=fmt.money(p["min_buyout"], lang=lang), qty=p["quantity"],
+                           age=fmt.age(p["seen_at"], lang)))
             if item["id"] in pop:
-                lines.append(f"Demand: {fmt.popularity_label(float(pop[item['id']]['score']))}, "
-                             f"~{float(pop[item['id']]['sales_per_day']):g} sold/day")
+                lines.append(t(lang, "demand_line", label=fmt.popularity_label(float(pop[item["id"]]["score"]), lang),
+                               spd=f"{float(pop[item['id']]['sales_per_day']):g}"))
         else:
-            lines.append("Not seen on the AH in the last day.")
-        lines.append(f"<i>{escape(await run(market_name, market_id))}</i>")
+            lines.append(t(lang, "not_seen"))
+        lines.append(f"<i>{escape(await run(market_name, market_id, lang))}</i>")
     if item["vendor_buy_price"]:
-        lines.append(f"Vendors sell it for {fmt.money(item['vendor_buy_price'])}")
-    lines.append(f"Vendors buy it for {fmt.money(item['vendor_sell_price'])}")
-    cat = service.catalog()
+        lines.append(t(lang, "vendor_sells", price=fmt.money(item["vendor_buy_price"], lang=lang)))
+    lines.append(t(lang, "vendor_buys", price=fmt.money(item["vendor_sell_price"], lang=lang)))
     makes = cat.by_product.get(item["id"], [])
     if makes:
-        lines.append("Made by: " + ", ".join(
-            f"{cat.professions[r.profession]['name']} {r.learn}" for r in makes))
+        lines.append(t(lang, "made_by", list=", ".join(
+            f"{prof_name(cat.professions[r.profession], lang)} {r.learn}" for r in makes)))
     uses = cat.by_reagent.get(item["id"], [])
     if uses:
-        lines.append(f"Used in {len(uses)} recipes")
+        lines.append(t(lang, "used_in", n=len(uses)))
     await message.answer("\n".join(lines))
 
 
 @router.message(Command("recipe"))
 async def cmd_recipe(message: Message, command: CommandObject) -> None:
+    profile, lang = await profile_lang(message.from_user.id)
     q = (command.args or "").strip().lower()
     if not q:
-        return await message.answer("Usage: /recipe Major Healing Potion")
+        return await message.answer(t(lang, "recipe_usage"))
     cat = service.catalog()
-    matches = sorted((r for r in cat.recipes.values() if q in r.name.lower()),
-                     key=lambda r: (r.name.lower() != q, len(r.name)))
+
+    def names(r):
+        return {r.name.lower(), cat.recipe_name(r, "ru").lower()}
+
+    matches = sorted((r for r in cat.recipes.values() if any(q in n for n in names(r))),
+                     key=lambda r: (q not in names(r), len(cat.recipe_name(r, lang))))
     if not matches:
-        return await message.answer("No recipe by that name.")
-    profile = await run(db.get_profile, message.from_user.id)
+        return await message.answer(t(lang, "no_recipe"))
     built = await run(service.calculator, profile)
     if not built:
-        return await message.answer(NO_PRICES)
+        return await message.answer(t(lang, "no_prices"))
     calc, meta = built
     deal: Deal | None = await run(calc.evaluate, matches[0])
     if not deal:
-        return await message.answer(f"{escape(matches[0].name)}: some reagents have no price right now.")
-    text = fmt.recipe_card(deal, calc, meta["seen_at"], await run(market_name, meta["market_id"]))
+        return await message.answer(t(lang, "recipe_unpriced", name=escape(cat.recipe_name(matches[0], lang))))
+    text = fmt.recipe_card(deal, calc, meta["seen_at"], await run(market_name, meta["market_id"], lang), lang)
     if not calc.can_craft(matches[0]):
-        text = "⚠️ You can't craft this yet with your saved skills.\n\n" + text
+        text = t(lang, "cant_craft") + text
     await message.answer(text)
 
 
 @router.message(Command("status"))
 async def cmd_status(message: Message) -> None:
+    _, lang = await profile_lang(message.from_user.id)
     markets = await run(db.markets_with_data)
     if not markets:
-        return await message.answer(NO_PRICES)
-    lines = ["<b>Price data</b>"] + [
-        f"• {escape(m['name'])} ({m['id']}): {fmt.age(m['taken_at'])}, cut {float(m['ah_cut']):.0%}"
+        return await message.answer(t(lang, "no_prices"))
+    lines = [t(lang, "status_head")] + [
+        t(lang, "status_line", name=escape(m["name"]), id=m["id"], age=fmt.age(m["taken_at"], lang),
+          cut=f"{float(m['ah_cut']):.0%}")
         for m in markets]
     await message.answer("\n".join(lines))
 
@@ -399,32 +405,31 @@ async def cb_alerts(cq: CallbackQuery) -> None:
             await run(db.update_profile, uid, alert_min_profit=int(parts[2]) * 10000)
         elif parts[1] == "m":
             await run(db.update_profile, uid, alert_min_margin=int(parts[2]) / 100)
-    profile = await run(db.get_profile, uid)
-    await show(cq, "<b>Alerts</b>\nAfter each price update I message you new crafts that beat both "
-                   "limits and sell reasonably well (top 5).", menus.alerts(profile))
+    profile, lang = await profile_lang(uid)
+    await show(cq, t(lang, "alerts_text"), menus.alerts(profile, lang))
 
 
 @router.callback_query(F.data.startswith("st"))
 async def cb_settings(cq: CallbackQuery) -> None:
     uid = cq.from_user.id
     parts = cq.data.split(":", 2)
-    profile = await run(db.get_profile, uid)
+    profile, lang = await profile_lang(uid)
     if len(parts) == 2 and parts[1] == "g":
         await run(db.update_profile, uid, gathered_free=not profile["gathered_free"])
+    elif len(parts) == 2 and parts[1] == "l":
+        await run(db.update_profile, uid, lang=LANGS[(LANGS.index(lang) + 1) % len(LANGS)])
     elif len(parts) == 2 and parts[1] == "mk":
         markets = await run(db.markets_with_data)
         if not markets:
-            return await cq.answer("No auction houses have prices yet", show_alert=True)
-        return await show(cq, "Pick your auction house (region, ruleset and faction).",
-                          menus.markets(markets, await run(service.resolve_market, profile)))
+            return await cq.answer(t(lang, "no_markets"), show_alert=True)
+        return await show(cq, t(lang, "pick_market"),
+                          menus.markets(markets, await run(service.resolve_market, profile), lang))
     elif len(parts) == 3 and parts[1] == "mk":
         if await run(db.market, parts[2]):
             await run(db.update_profile, uid, market_id=parts[2])
-    profile = await run(db.get_profile, uid)
-    name = await run(market_name, await run(service.resolve_market, profile))
-    await show(cq, "<b>Settings</b>\n“Count gathered mats as free”: when on, herbs, ore and leather you "
-                   "can gather yourself cost nothing in the profit maths. When off, they are valued at "
-                   "the AH price (what you give up by not selling them).", menus.settings_menu(profile, name))
+    profile, lang = await profile_lang(uid)
+    name = await run(market_name, await run(service.resolve_market, profile), lang)
+    await show(cq, t(lang, "settings_text"), menus.settings_menu(profile, name, lang))
 
 
 # ---------------------------------------------------------------- manual import
@@ -435,17 +440,14 @@ def is_admin(uid: int) -> bool:
 
 @router.message(Command("import"))
 async def cmd_import(message: Message, command: CommandObject, state: FSMContext, bot: Bot) -> None:
+    _, lang = await profile_lang(message.from_user.id)
     if not is_admin(message.from_user.id):
-        return await message.answer("Only admins (ADMIN_IDS in .env) can import prices.")
+        return await message.answer(t(lang, "admin_only"))
     if message.document:
-        return await do_import(message, bot, (command.args or "").strip())
+        return await do_import(message, bot, (command.args or "").strip(), lang)
     await state.set_state(Typing.import_file)
     await state.update_data(market=(command.args or "").strip())
-    await message.answer(
-        "Send a CSV file with columns <code>item,price,quantity</code> (item = id or English name, "
-        "price per unit like <code>1g 20s</code>), or an Auctionator.lua file.\n"
-        "Prices go into the market named after the file (eu-111.csv → eu-111), "
-        "or the one you gave: /import eu-111")
+    await message.answer(t(lang, "import_help"))
 
 
 @router.message(Typing.import_file, F.document)
@@ -453,38 +455,36 @@ async def cmd_import(message: Message, command: CommandObject, state: FSMContext
 async def doc_import(message: Message, state: FSMContext, bot: Bot) -> None:
     if not is_admin(message.from_user.id):
         return
+    _, lang = await profile_lang(message.from_user.id)
     data = await state.get_data()
     await state.clear()
     market = data.get("market") or (message.caption or "").removeprefix("/import").strip()
-    await do_import(message, bot, market)
+    await do_import(message, bot, market, lang)
 
 
-async def do_import(message: Message, bot: Bot, market: str) -> None:
+async def do_import(message: Message, bot: Bot, market: str, lang: str) -> None:
     doc = message.document
     if doc.file_size and doc.file_size > 20 * 1024 * 1024:
-        return await message.answer("That file is too big (20 MB max).")
+        return await message.answer(t(lang, "too_big"))
     buf = io.BytesIO()
     await bot.download(doc, destination=buf)
     text = buf.getvalue().decode("utf-8-sig", errors="replace")
 
     def work():
-        with db.pool().connection() as conn:
-            names = {r["name"].lower(): r["id"] for r in conn.execute("SELECT id, name FROM item")}
         override = None
         if market:
-            from app.prices.csv_import import market_for_file
             override = market_for_file(market)
             existing = db.market(override[0])
             if existing:
                 override = (existing["id"], existing["name"])
-        data, problems = market_data_from_text(text, doc.file_name or "manual.csv", names, override)
+        data, problems = market_data_from_text(text, doc.file_name or "manual.csv", db.item_name_index(), override)
         if data.prices:
             from app.scraper import store
             store(data)
         return data, problems
 
     data, problems = await run(work)
-    msg = f"Imported {len(data.prices)} items into <b>{escape(data.name)}</b> ({data.market_id})."
+    msg = t(lang, "imported", n=len(data.prices), name=escape(data.name), id=data.market_id)
     if problems:
-        msg += f"\n{len(problems)} lines skipped, first ones:\n" + "\n".join(escape(p) for p in problems[:5])
+        msg += t(lang, "skipped", n=len(problems), list="\n".join(escape(p) for p in problems[:5]))
     await message.answer(msg)

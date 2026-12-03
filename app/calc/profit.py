@@ -81,8 +81,16 @@ class Catalog:
             cat.nodes.setdefault(n["item_id"], []).append((n["profession_id"], n["skill_required"]))
         return cat
 
-    def item_name(self, item_id: int) -> str:
-        return (self.items.get(item_id) or {}).get("name", f"item {item_id}")
+    def item_name(self, item_id: int, lang: str = "en") -> str:
+        item = self.items.get(item_id) or {}
+        if lang == "ru" and item.get("name_ru"):
+            return item["name_ru"]
+        return item.get("name", f"item {item_id}")
+
+    def recipe_name(self, rec: Recipe, lang: str = "en") -> str:
+        if lang == "ru" and (self.items.get(rec.product) or {}).get("name_ru"):
+            return self.items[rec.product]["name_ru"]
+        return rec.name
 
 
 @dataclass(frozen=True)
@@ -105,7 +113,7 @@ class Cost:
     unit: int | None
     method: str            # ah | vendor | craft | gather | none
     recipe_id: str | None = None
-    note: str = ""
+    note: str = ""          # gather: "free:<profession>" or "valued"
 
 
 @dataclass
@@ -191,10 +199,10 @@ class Calculator:
         gather_prof = self.can_gather(item_id)
         if gather_prof:
             if self.profile.gathered_free:
-                options.append(Cost(0, "gather", note=f"you gather it ({self.cat.professions.get(gather_prof, {}).get('name', gather_prof)})"))
+                options.append(Cost(0, "gather", note=f"free:{gather_prof}"))
             else:
                 value = ah if ah is not None else (self.cat.items.get(item_id) or {}).get("vendor_sell_price", 0)
-                options.append(Cost(value, "gather", note="gathered, valued at AH price"))
+                options.append(Cost(value, "gather", note="valued"))
         vendor = (self.cat.items.get(item_id) or {}).get("vendor_buy_price")
         if vendor:
             options.append(Cost(vendor, "vendor"))

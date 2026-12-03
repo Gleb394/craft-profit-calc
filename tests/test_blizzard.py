@@ -12,6 +12,11 @@ def handler(request: httpx.Request) -> httpx.Response:
     if request.url.host == "oauth.battle.net":
         return httpx.Response(200, json={"access_token": "t", "expires_in": 86399})
     assert request.headers["Authorization"] == "Bearer t"
+    if path.startswith("/data/wow/item/"):
+        assert request.url.params["locale"] == "ru_RU"
+        if path == "/data/wow/item/2447" and request.url.params["namespace"] == "static-classic1x-eu":
+            return httpx.Response(200, json={"id": 2447, "name": "Мироцвет"})
+        return httpx.Response(404, json={})
     assert request.url.params["namespace"] == "dynamic-forever-eu"
     if path == "/data/wow/ruleset/2/auctions/":
         return httpx.Response(200, json={"auctions": [
@@ -45,3 +50,10 @@ def test_fetch(monkeypatch):
     assert prices[13446].min_buyout == 10000 and prices[13446].quantity == 3
     assert prices[2447].min_buyout == 25 and prices[2447].quantity == 200
     assert alliance.taken_at.year == 2026
+
+
+def test_russian_item_names(monkeypatch):
+    monkeypatch.setattr(blizzard, "settings", replace(
+        blizzard.settings, blizzard_client_id="id", blizzard_client_secret="secret", region="eu"))
+    src = BlizzardForeverSource(client=httpx.Client(transport=httpx.MockTransport(handler)))
+    assert src.item_names([2447, 999999]) == {2447: "Мироцвет"}

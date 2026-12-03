@@ -13,6 +13,8 @@ CREATE TABLE IF NOT EXISTS item (
     vendor_sell_price int NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS item_name_lower ON item (lower(name));
+-- Russian name from the Battle.net API (filled in by the scraper)
+ALTER TABLE item ADD COLUMN IF NOT EXISTS name_ru text;
 
 CREATE TABLE IF NOT EXISTS recipe (
     id               text PRIMARY KEY,   -- <profession>-<product item id>
@@ -92,6 +94,7 @@ CREATE TABLE IF NOT EXISTS user_profile (
     alert_min_margin  numeric NOT NULL DEFAULT 0.20,
     last_alert_scrape int NOT NULL DEFAULT 0
 );
+ALTER TABLE user_profile ADD COLUMN IF NOT EXISTS lang text NOT NULL DEFAULT 'ru';
 
 CREATE TABLE IF NOT EXISTS user_profession (
     tg_user_id    bigint NOT NULL REFERENCES user_profile(tg_user_id) ON DELETE CASCADE,

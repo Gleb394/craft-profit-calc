@@ -28,6 +28,24 @@ def store(data: MarketData) -> int:
     return scrape_id
 
 
+def fill_russian_names() -> None:
+    """Fetch Russian item names (ru_RU) once for items that don't have one yet."""
+    if "blizzard" not in settings.price_sources or not settings.blizzard_client_id:
+        return
+    missing = db.items_missing_ru()
+    if not missing:
+        return
+    from app.prices.blizzard import BlizzardForeverSource
+    log.info("fetching Russian names for %d items", len(missing))
+    try:
+        names = BlizzardForeverSource().item_names(missing, "ru_RU")
+    except Exception:
+        log.exception("fetching Russian item names failed")
+        return
+    db.set_names_ru(names)
+    log.info("stored %d Russian item names (%d not found)", len(names), len(missing) - len(names))
+
+
 def run_once() -> None:
     started = datetime.now(timezone.utc)
     for source in build_sources(settings.price_sources):
@@ -47,6 +65,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--once", action="store_true")
     parser.add_argument("--houses", action="store_true")
+    parser.add_argument("--names", action="store_true", help="only fetch missing Russian item names")
     args = parser.parse_args()
 
     if args.houses:
@@ -57,8 +76,12 @@ def main() -> None:
         return
 
     db.prepare()
+    if args.names:
+        fill_russian_names()
+        return
     settings.import_dir.mkdir(parents=True, exist_ok=True)
     run_once()
+    fill_russian_names()
     if args.once:
         return
     sched = BlockingScheduler(timezone="UTC")

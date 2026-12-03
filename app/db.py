@@ -62,12 +62,13 @@ def load_seed(data_dir: Path | None = None) -> dict[str, int]:
                ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, kind = EXCLUDED.kind""",
             professions)
         cur.executemany(
-            """INSERT INTO item (id, name, vendor_buy_price, vendor_sell_price)
-               VALUES (%(id)s, %(name)s, %(vendor_buy_price)s, %(vendor_sell_price)s)
+            """INSERT INTO item (id, name, name_ru, vendor_buy_price, vendor_sell_price)
+               VALUES (%(id)s, %(name)s, %(name_ru)s, %(vendor_buy_price)s, %(vendor_sell_price)s)
                ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name,
+                 name_ru = COALESCE(EXCLUDED.name_ru, item.name_ru),
                  vendor_buy_price = EXCLUDED.vendor_buy_price,
                  vendor_sell_price = EXCLUDED.vendor_sell_price""",
-            items)
+            [{"name_ru": None, **i} for i in items])
         for prof, r in recipes:
             cur.execute(
                 """INSERT INTO recipe (id, profession_id, name, product_item_id, product_qty_min,
@@ -108,6 +109,25 @@ def fetch_catalog_rows() -> dict[str, list[dict]]:
             "reagents": conn.execute("SELECT * FROM recipe_reagent").fetchall(),
             "nodes": conn.execute("SELECT * FROM gather_node").fetchall(),
         }
+
+
+def item_name_index() -> dict[str, int]:
+    """Lower-cased English and Russian item names -> item id (for imports)."""
+    with pool().connection() as conn:
+        rows = conn.execute("SELECT id, name, name_ru FROM item").fetchall()
+    index = {r["name"].lower(): r["id"] for r in rows}
+    index.update({r["name_ru"].lower(): r["id"] for r in rows if r["name_ru"]})
+    return index
+
+
+def items_missing_ru() -> list[int]:
+    with pool().connection() as conn:
+        return [r["id"] for r in conn.execute("SELECT id FROM item WHERE name_ru IS NULL ORDER BY id")]
+
+
+def set_names_ru(names: dict[int, str]) -> None:
+    with pool().connection() as conn, conn.cursor() as cur:
+        cur.executemany("UPDATE item SET name_ru = %s WHERE id = %s", [(n, i) for i, n in names.items()])
 
 
 # ---------------------------------------------------------------- markets & prices
@@ -249,7 +269,7 @@ def remove_profession(uid: int, profession_id: str) -> None:
                      (uid, profession_id))
 
 
-_PROFILE_FIELDS = {"market_id", "gathered_free", "alerts_on", "alert_min_profit",
+_PROFILE_FIELDS = {"market_id", "gathered_free", "lang", "alerts_on", "alert_min_profit",
                    "alert_min_margin", "last_alert_scrape"}
 
 

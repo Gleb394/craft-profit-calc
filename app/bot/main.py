@@ -12,6 +12,7 @@ from aiogram.types import BotCommand
 from app import db, service
 from app.bot import format as fmt
 from app.bot.handlers import router
+from app.bot.i18n import norm, t
 from app.calc.profit import select
 from app.config import settings
 
@@ -36,8 +37,9 @@ def pending_alerts() -> list[tuple[int, int, str]]:
                 if d.profit >= profile["alert_min_profit"] and d.margin >= min_margin and not d.slow][:5]
         text = ""
         if hits:
-            text = "🔔 <b>New deals after the latest price update</b>\n" + "\n".join(
-                fmt.deal_line(n, d, calc) for n, d in enumerate(hits, start=1)) + "\n/deals for details"
+            lang = norm(profile.get("lang"))
+            text = t(lang, "alert_msg", list="\n".join(
+                fmt.deal_line(n, d, calc, lang) for n, d in enumerate(hits, start=1)))
         out.append((profile["tg_user_id"], meta["scrape_id"], text))
     return out
 
@@ -66,13 +68,21 @@ async def main() -> None:
 
     bot = Bot(settings.bot_token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
     await bot.set_my_commands([
+        BotCommand(command="start", description="Главное меню"),
+        BotCommand(command="deals", description="Выгодный крафт для твоих профессий"),
+        BotCommand(command="setprof", description="Задать навык, напр. /setprof алхимия 88"),
+        BotCommand(command="price", description="Цена предмета, напр. /price Мироцвет"),
+        BotCommand(command="recipe", description="Рецепт подробно"),
+        BotCommand(command="status", description="Когда обновлялись цены"),
+    ])
+    await bot.set_my_commands([
         BotCommand(command="start", description="Main menu"),
         BotCommand(command="deals", description="Profitable crafts for your professions"),
         BotCommand(command="setprof", description="Set a skill, e.g. /setprof alchemy 88"),
         BotCommand(command="price", description="Item price, e.g. /price Peacebloom"),
         BotCommand(command="recipe", description="One recipe in detail"),
         BotCommand(command="status", description="When prices were last updated"),
-    ])
+    ], language_code="en")
     dp = Dispatcher()
     dp.include_router(router)
     asyncio.create_task(alert_loop(bot))

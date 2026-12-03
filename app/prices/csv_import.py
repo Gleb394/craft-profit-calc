@@ -135,8 +135,7 @@ class CsvFolderSource:
         files = sorted(p for p in self.folder.iterdir() if p.suffix.lower() in (".csv", ".lua"))
         if not files:
             return []
-        with db.pool().connection() as conn:
-            names = {r["name"].lower(): r["id"] for r in conn.execute("SELECT id, name FROM item")}
+        names = db.item_name_index()
         done = self.folder / "done"
         done.mkdir(exist_ok=True)
         out = []

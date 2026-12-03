@@ -57,13 +57,14 @@ class BlizzardForeverSource:
             self._token_expires = time.time() + int(body.get("expires_in", 3600))
         return {"Authorization": f"Bearer {self._token}"}
 
-    def _get(self, path: str, conditional: bool = False) -> httpx.Response:
+    def _get(self, path: str, conditional: bool = False, namespace: str | None = None,
+             locale: str = "en_US") -> httpx.Response:
         headers = self._auth()
         if conditional and path in self._last_modified:
             headers["If-Modified-Since"] = self._last_modified[path]
         for attempt in range(4):
             r = self.client.get(self.base + path, headers=headers,
-                                params={"namespace": self.namespace, "locale": "en_US"})
+                                params={"namespace": namespace or self.namespace, "locale": locale})
             if r.status_code == 429 or r.status_code >= 500:
                 wait = int(r.headers.get("Retry-After", 5 * (attempt + 1)))
                 log.warning("%s -> %s, retrying in %ss", path, r.status_code, wait)
@@ -73,6 +74,32 @@ class BlizzardForeverSource:
                 self._last_modified[path] = r.headers["Last-Modified"]
             return r
         return r
+
+    # -- localized item names
+    def item_names(self, item_ids: list[int], locale: str = "ru_RU") -> dict[int, str]:
+        """Item names in another language, e.g. Russian for the Russian game client.
+
+        Tries Forever's own static namespace first, then Classic Era's, because
+        the Forever item endpoint is missing many items.
+        """
+        namespaces = [f"static-forever-{self.region}", f"static-classic1x-{self.region}"]
+        names: dict[int, str] = {}
+        for item_id in item_ids:
+            for ns in namespaces:
+                try:
+                    r = self._get(f"/data/wow/item/{item_id}", namespace=ns, locale=locale)
+                except httpx.HTTPError as e:
+                    log.warning("item %s name: %s", item_id, e)
+                    break
+                if r.status_code == 200:
+                    name = r.json().get("name")
+                    if isinstance(name, dict):
+                        name = name.get(locale)
+                    if name:
+                        names[item_id] = str(name)
+                        break
+            time.sleep(0.02)  # stay far below the 100 requests/second limit
+        return names
 
     # -- houses
     def houses(self) -> list[tuple[int, str]]:

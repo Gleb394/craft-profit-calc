@@ -1,18 +1,20 @@
-"""Text for bot messages (Telegram HTML)."""
+"""Text for bot messages (Telegram HTML), in the user's language."""
 from __future__ import annotations
 
 from datetime import datetime, timezone
 from html import escape
 
+from app.bot.i18n import TEXT, prof_name, t
 from app.calc.profit import Calculator, Deal, GatherDeal
 
 COLOR_ICON = {"orange": "🟧", "yellow": "🟨", "green": "🟩", "grey": "⬜"}
-METHOD_LABEL = {"ah": "AH", "vendor": "vendor", "craft": "craft it", "gather": "gather", "none": "no price"}
+COIN = {"ru": ("з", "с", "м"), "en": ("g", "s", "c")}
 
 
-def money(copper: float | int | None, signed: bool = False) -> str:
+def money(copper: float | int | None, signed: bool = False, lang: str = "en") -> str:
     if copper is None:
         return "?"
+    gs, ss, cs = COIN.get(lang, COIN["en"])
     c = round(copper)
     sign = "-" if c < 0 else ("+" if signed and c > 0 else "")
     c = abs(c)
@@ -20,12 +22,12 @@ def money(copper: float | int | None, signed: bool = False) -> str:
     s, cc = divmod(rest, 100)
     parts = []
     if g:
-        parts.append(f"{g:,}g".replace(",", " "))
+        parts.append(f"{g:,}{gs}".replace(",", " "))
     if s or (g and cc):
-        parts.append(f"{s}s")
+        parts.append(f"{s}{ss}")
     if cc and not g:
-        parts.append(f"{cc}c")
-    return sign + (" ".join(parts) or "0c")
+        parts.append(f"{cc}{cs}")
+    return sign + (" ".join(parts) or f"0{cs}")
 
 
 def pct(x: float) -> str:
@@ -34,32 +36,33 @@ def pct(x: float) -> str:
     return f"{x * 100:.0f}%"
 
 
-def age(ts: datetime | None) -> str:
+def age(ts: datetime | None, lang: str = "en") -> str:
     if not ts:
-        return "never"
+        return t(lang, "age.never")
     mins = int((datetime.now(timezone.utc) - ts).total_seconds() // 60)
     if mins < 60:
-        return f"{mins} min ago"
+        return t(lang, "age.min", n=mins)
     if mins < 48 * 60:
-        return f"{mins // 60} h ago"
-    return f"{mins // 1440} days ago"
+        return t(lang, "age.h", n=mins // 60)
+    return t(lang, "age.d", n=mins // 1440)
 
 
-def popularity_label(score: float) -> str:
+def popularity_label(score: float, lang: str = "en") -> str:
     if score >= 0.6:
-        return "🔥 sells fast"
+        return t(lang, "pop.fast")
     if score >= 0.3:
-        return "👍 sells steadily"
+        return t(lang, "pop.steady")
     if score >= 0.15:
-        return "🐢 sells slowly"
-    return "⚠️ rarely sells"
+        return t(lang, "pop.slow")
+    return t(lang, "pop.rare")
 
 
-def deal_line(n: int, d: Deal | GatherDeal, calc: Calculator) -> str:
+def deal_line(n: int, d: Deal | GatherDeal, calc: Calculator, lang: str = "en") -> str:
     if isinstance(d, GatherDeal):
-        name = escape(calc.cat.item_name(d.item_id))
-        vs = f"vs {money(d.craft_value)} crafted" if d.craft_value is not None else "no better craft"
-        return f"{n}. <b>{name}</b>: sell raw {money(d.ah_net)} each ({vs})"
+        name = escape(calc.cat.item_name(d.item_id, lang))
+        vs = (t(lang, "line.vs", value=money(d.craft_value, lang=lang)) if d.craft_value is not None
+              else t(lang, "line.no_better"))
+        return t(lang, "line.raw", n=n, name=name, net=money(d.ah_net, lang=lang), vs=vs)
     tags = []
     if d.skillup:
         tags.append(COLOR_ICON[d.color])
@@ -67,62 +70,76 @@ def deal_line(n: int, d: Deal | GatherDeal, calc: Calculator) -> str:
         tags.append("⚠️")
     if d.sold_on == "vendor":
         tags.append("🏪")
-    return (f"{n}. <b>{escape(d.recipe.name)}</b> {money(d.profit, signed=True)}"
+    name = escape(calc.cat.recipe_name(d.recipe, lang))
+    return (f"{n}. <b>{name}</b> {money(d.profit, signed=True, lang=lang)}"
             f" ({pct(d.margin)}) {' '.join(tags)}").rstrip()
 
 
-def recipe_card(d: Deal, calc: Calculator, seen_at: datetime | None, market_name: str) -> str:
+def _prof(cat, prof_id: str, lang: str) -> str:
+    return prof_name(cat.professions.get(prof_id, {"id": prof_id, "name": prof_id}), lang)
+
+
+def _where(c, calc: Calculator, lang: str) -> str:
+    cat = calc.cat
+    if c.method == "craft" and c.recipe_id in cat.recipes:
+        return f"{t(lang, 'method.craft')} ({escape(cat.recipe_name(cat.recipes[c.recipe_id], lang))})"
+    if c.method == "gather" and c.note.startswith("free:"):
+        return t(lang, "method.gather_free", prof=escape(_prof(cat, c.note[5:], lang)))
+    if c.method == "gather":
+        return t(lang, "method.gather_ah")
+    return t(lang, f"method.{c.method}")
+
+
+def recipe_card(d: Deal, calc: Calculator, seen_at: datetime | None, market_name: str, lang: str = "en") -> str:
     cat = calc.cat
     r = d.recipe
-    prof = cat.professions.get(r.profession, {}).get("name", r.profession)
     made = f"{r.qty_min:g}" if r.qty_min == r.qty_max else f"{r.qty_min:g}–{r.qty_max:g}"
+    source = t(lang, f"source.{r.source}") if f"source.{r.source}" in TEXT else r.source
     lines = [
-        f"<b>{escape(r.name)}</b>",
-        f"{escape(prof)} {r.learn} · learned from {r.source} · makes {made}",
-        f"Skill colour for you: {COLOR_ICON[d.color]} {d.color}"
-        + (" (estimated)" if r.colors_estimated else ""),
+        f"<b>{escape(cat.recipe_name(r, lang))}</b>",
+        t(lang, "card.learn", prof=escape(_prof(cat, r.profession, lang)), learn=r.learn, source=source, made=made),
+        t(lang, "card.color", icon=COLOR_ICON[d.color], color=t(lang, f"color.{d.color}"))
+        + (t(lang, "card.estimated") if r.colors_estimated else ""),
         "",
-        "<b>Reagents</b>",
+        t(lang, "card.reagents"),
     ]
     for line in d.reagents:
         c = line.cost
-        where = METHOD_LABEL[c.method]
-        if c.method == "craft" and c.recipe_id in cat.recipes:
-            where = f"craft ({escape(cat.recipes[c.recipe_id].name)})"
-        elif c.note:
-            where = escape(c.note)
         ah = calc.market.prices.get(line.item_id)
-        alt = f", AH {money(ah)}" if ah is not None and c.method != "ah" else ""
-        lines.append(f"• {line.qty} × {escape(cat.item_name(line.item_id))}: "
-                     f"{money(line.total)} ({money(c.unit)} each, {where}{alt})")
+        alt = t(lang, "card.ah_alt", price=money(ah, lang=lang)) if ah is not None and c.method != "ah" else ""
+        each = t(lang, "card.each", unit=money(c.unit, lang=lang), where=_where(c, calc, lang), alt=alt)
+        lines.append(f"• {line.qty} × {escape(cat.item_name(line.item_id, lang))}: "
+                     f"{money(line.total, lang=lang)} ({each})")
     lines += [
         "",
-        f"Reagent cost: <b>{money(d.cost)}</b>",
-        f"Sale: {money(d.sale_unit)} × {d.qty:g} = {money(d.gross)}"
-        + (" (vendor, not on AH)" if d.sold_on == "vendor" else ""),
+        t(lang, "card.cost", cost=money(d.cost, lang=lang)),
+        t(lang, "card.sale", unit=money(d.sale_unit, lang=lang), qty=f"{d.qty:g}", gross=money(d.gross, lang=lang))
+        + (t(lang, "card.vendor_only") if d.sold_on == "vendor" else ""),
     ]
     if d.sold_on == "ah":
-        lines.append(f"AH cut ({calc.market.ah_cut:.0%}): -{money(d.cut)}")
-    lines += [
-        f"Profit: <b>{money(d.profit, signed=True)}</b> ({pct(d.margin)})",
-        f"Demand: {popularity_label(d.popularity)} (score {d.popularity:.2f})" if d.sold_on == "ah" else "",
-        "",
-        f"<i>{escape(market_name)}, prices from {age(seen_at)}</i>",
-    ]
-    return "\n".join(x for x in lines if x is not None)
+        lines.append(t(lang, "card.cut", pct=f"{calc.market.ah_cut:.0%}", cut=money(d.cut, lang=lang)))
+    lines.append(t(lang, "card.profit", profit=money(d.profit, signed=True, lang=lang), margin=pct(d.margin)))
+    if d.sold_on == "ah":
+        lines.append(t(lang, "card.demand", label=popularity_label(d.popularity, lang), score=f"{d.popularity:.2f}"))
+    lines += ["", t(lang, "card.footer", market=escape(market_name), age=age(seen_at, lang))]
+    return "\n".join(lines)
 
 
-def gather_card(g: GatherDeal, calc: Calculator, seen_at: datetime | None, market_name: str) -> str:
+def gather_card(g: GatherDeal, calc: Calculator, seen_at: datetime | None, market_name: str,
+                lang: str = "en") -> str:
     cat = calc.cat
-    name = escape(cat.item_name(g.item_id))
+    name = escape(cat.item_name(g.item_id, lang))
     lines = [
-        f"<b>{name}</b> (gathered with {escape(cat.professions.get(g.profession, {}).get('name', g.profession))})",
-        f"AH price: {money(calc.market.prices.get(g.item_id))}, after cut {money(g.ah_net)} each",
+        t(lang, "gather.title", name=name, prof=escape(_prof(cat, g.profession, lang))),
+        t(lang, "gather.ah", price=money(calc.market.prices.get(g.item_id), lang=lang),
+          net=money(g.ah_net, lang=lang)),
     ]
     if g.craft_recipe:
-        lines.append(f"Best use in your crafts: {escape(g.craft_recipe.name)}, worth {money(g.craft_value)} per {name}")
-        lines.append(f"Selling raw earns {money(g.profit, signed=True)} more per unit.")
+        lines.append(t(lang, "gather.best", recipe=escape(cat.recipe_name(g.craft_recipe, lang)),
+                       value=money(g.craft_value, lang=lang), name=name))
+        lines.append(t(lang, "gather.more", diff=money(g.profit, signed=True, lang=lang)))
     else:
-        lines.append("None of your recipes turn it into something worth more.")
-    lines += [f"Demand: {popularity_label(g.popularity)}", "", f"<i>{escape(market_name)}, prices from {age(seen_at)}</i>"]
+        lines.append(t(lang, "gather.none"))
+    lines += [t(lang, "gather.demand", label=popularity_label(g.popularity, lang)), "",
+              t(lang, "card.footer", market=escape(market_name), age=age(seen_at, lang))]
     return "\n".join(lines)

@@ -60,19 +60,40 @@ def test_bot_rendering(app_db):
 
     profile = app_db.get_profile(4242)
     calc, meta = service.calculator(profile)
-    for filt in "acsg":
-        for sort in "pfm":
-            rows, _ = service.results(profile, filt, sort)
-            markup = menus.deals(rows, filt, sort, 0)
-            for row in markup.inline_keyboard:
-                for b in row:
-                    assert len(b.callback_data.encode()) <= 64
-            for n, d in enumerate(rows[:10], 1):
-                assert fmt.deal_line(n, d, calc)
+    for lang in ("ru", "en"):
+        for filt in "acsg":
+            for sort in "pfm":
+                rows, _ = service.results(profile, filt, sort)
+                markup = menus.deals(rows, filt, sort, 0, calc, lang)
+                for row in markup.inline_keyboard:
+                    for b in row:
+                        assert len(b.callback_data.encode()) <= 64
+                for n, d in enumerate(rows[:10], 1):
+                    assert fmt.deal_line(n, d, calc, lang)
     rows, _ = service.results(profile, "a", "p")
-    card = fmt.recipe_card(rows[0], calc, meta["seen_at"], "EU-111")
+    card = fmt.recipe_card(rows[0], calc, meta["seen_at"], "EU-111", "en")
     assert "Profit" in card and "Reagent cost" in card
+    card_ru = fmt.recipe_card(rows[0], calc, meta["seen_at"], "EU-111", "ru")
+    assert "Прибыль" in card_ru and "Алхимия" in card_ru
     gather, _ = service.results(profile, "g", "f")
     if gather:
-        assert "AH price" in fmt.gather_card(gather[0], calc, meta["seen_at"], "EU-111")
-    assert len(menus.keypad("leatherworking", 300, True).inline_keyboard) == 3
+        assert "AH price" in fmt.gather_card(gather[0], calc, meta["seen_at"], "EU-111", "en")
+    assert len(menus.keypad("leatherworking", 300, True, "ru").inline_keyboard) == 3
+
+
+def test_russian_names(app_db):
+    from app import service
+    from app.bot.handlers import find_item, match_profession
+
+    app_db.set_names_ru({2447: "Мироцвет", 118: "Слабое лечебное зелье"})
+    assert app_db.item_name_index()["мироцвет"] == 2447
+    assert find_item("мироц")["id"] == 2447
+    service._catalog = None   # reload with the new names
+    cat = service.catalog()
+    assert cat.item_name(2447, "ru") == "Мироцвет" and cat.item_name(2447, "en") == "Peacebloom"
+    assert cat.recipe_name(cat.recipes["alchemy-118"], "ru") == "Слабое лечебное зелье"
+    assert match_profession("алхимия")["id"] == "alchemy"
+    assert match_profession("травн")["id"] == "herbalism"
+    app_db.load_seed()   # reseeding keeps the Russian names
+    assert app_db.item_name_index()["мироцвет"] == 2447
+    assert app_db.get_profile(999)["lang"] == "ru"
