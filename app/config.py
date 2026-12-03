@@ -26,6 +26,8 @@ class Settings:
     ruleset: int = field(default_factory=lambda: int(os.getenv("FOREVER_RULESET", "2")))
     houses: list[int] = field(default_factory=lambda: [int(x) for x in _list("FOREVER_HOUSES")])
     default_market: str = field(default_factory=lambda: os.getenv("DEFAULT_MARKET", ""))
+    default_ruleset: str = field(default_factory=lambda: os.getenv("DEFAULT_RULESET", "pvp").lower())
+    default_faction: str = field(default_factory=lambda: os.getenv("DEFAULT_FACTION", "alliance").lower())
     scrape_every_minutes: int = field(default_factory=lambda: int(os.getenv("SCRAPE_EVERY_MINUTES", "45")))
     keep_days: int = field(default_factory=lambda: int(os.getenv("KEEP_DAYS", "30")))
     import_dir: Path = field(default_factory=lambda: Path(os.getenv("IMPORT_DIR", str(ROOT / "import"))))

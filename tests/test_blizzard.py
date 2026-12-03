@@ -57,3 +57,12 @@ def test_russian_item_names(monkeypatch):
         blizzard.settings, blizzard_client_id="id", blizzard_client_secret="secret", region="eu"))
     src = BlizzardForeverSource(client=httpx.Client(transport=httpx.MockTransport(handler)))
     assert src.item_names([2447, 999999]) == {2447: "Мироцвет"}
+
+
+def test_house_classification():
+    c = BlizzardForeverSource.classify
+    assert c(110, "Alliance") == ("pvp", "alliance")
+    assert c(113, "Horde") == ("pvp", "horde")
+    assert c(116, "Blackwater") == ("pvp", "neutral")
+    assert c(124, "Horde") == ("rp_pvp", "horde")
+    assert c(999, "Horde") == (None, "horde")

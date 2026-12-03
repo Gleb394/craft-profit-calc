@@ -27,8 +27,19 @@ log = logging.getLogger(__name__)
 
 TOKEN_URL = "https://oauth.battle.net/token"
 
-# Community-reported mapping of Alliance house ids to rulesets (not from the API).
-KNOWN_ALLIANCE_HOUSES = {110: "PvP", 111: "Normal", 112: "Hardcore", 119: "RP", 123: "RP-PvP"}
+# House id -> (ruleset, faction). The API names houses only "Alliance", "Horde" or
+# "Blackwater"; the rulesets come from players (Alliance 110 PvP, 111 Normal,
+# 112 Hardcore, 119 RP, 123 RP-PvP) and the order the API lists the houses in,
+# which runs in blocks: 110-112 Alliance, 113-115 Horde, 116-118 Blackwater for
+# PvP/Normal/Hardcore, then 119-121 and 123-125 (A/H/B) for RP and RP-PvP.
+HOUSES = {
+    110: ("pvp", "alliance"), 111: ("normal", "alliance"), 112: ("hardcore", "alliance"),
+    113: ("pvp", "horde"), 114: ("normal", "horde"), 115: ("hardcore", "horde"),
+    116: ("pvp", "neutral"), 117: ("normal", "neutral"), 118: ("hardcore", "neutral"),
+    119: ("rp", "alliance"), 120: ("rp", "horde"), 121: ("rp", "neutral"),
+    123: ("rp_pvp", "alliance"), 124: ("rp_pvp", "horde"), 125: ("rp_pvp", "neutral"),
+}
+RULESET_EN = {"pvp": "PvP", "normal": "Normal", "hardcore": "Hardcore", "rp": "RP", "rp_pvp": "RP-PvP"}
 
 
 class BlizzardForeverSource:
@@ -121,9 +132,20 @@ class BlizzardForeverSource:
         return out
 
     @staticmethod
-    def label(house_id: int, name: str) -> str:
-        ruleset = KNOWN_ALLIANCE_HOUSES.get(house_id)
-        return f"{name} ({ruleset})" if ruleset and ruleset not in name else name
+    def classify(house_id: int, name: str) -> tuple[str | None, str | None]:
+        ruleset, faction = HOUSES.get(house_id, (None, None))
+        lowered = name.lower()
+        for key, fac in (("alliance", "alliance"), ("альянс", "alliance"), ("horde", "horde"),
+                         ("орда", "horde"), ("blackwater", "neutral"), ("neutral", "neutral")):
+            if key in lowered:
+                faction = fac
+                break
+        return ruleset, faction
+
+    @classmethod
+    def label(cls, house_id: int, name: str) -> str:
+        ruleset, _ = cls.classify(house_id, name)
+        return f"{name} ({RULESET_EN[ruleset]})" if ruleset else name
 
     @staticmethod
     def cut_for(name: str) -> float:
@@ -186,6 +208,7 @@ class BlizzardForeverSource:
                 continue
             out.append(MarketData(
                 market_id=f"{self.region}-{hid}", region=self.region, house_id=hid,
+                ruleset=self.classify(hid, name)[0], faction=self.classify(hid, name)[1],
                 name=f"{self.region.upper()} {self.label(hid, name)}", source=self.name,
                 prices=aggregate(listings), ah_cut=self.cut_for(name),
                 taken_at=taken_at or datetime.now(timezone.utc)))

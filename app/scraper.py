@@ -20,7 +20,8 @@ log = logging.getLogger("scraper")
 
 
 def store(data: MarketData) -> int:
-    db.upsert_market(data.market_id, data.region, data.house_id, data.name, data.ah_cut)
+    db.upsert_market(data.market_id, data.region, data.house_id, data.name, data.ah_cut,
+                     data.ruleset, data.faction)
     scrape_id = db.save_scrape(data.market_id, data.source, data.prices, data.taken_at)
     times, hist = db.snapshot_history(data.market_id, days=7)
     db.save_popularity(data.market_id, popularity.compute(times, hist))
@@ -66,6 +67,8 @@ def main() -> None:
     parser.add_argument("--once", action="store_true")
     parser.add_argument("--houses", action="store_true")
     parser.add_argument("--names", action="store_true", help="only fetch missing Russian item names")
+    parser.add_argument("--export-names", metavar="FILE",
+                        help="write the Russian item names in the database to FILE (data/names_ru.json)")
     args = parser.parse_args()
 
     if args.houses:
@@ -76,6 +79,14 @@ def main() -> None:
         return
 
     db.prepare()
+    if args.export_names:
+        import json
+        from pathlib import Path
+        names = db.names_ru()
+        Path(args.export_names).write_text(
+            json.dumps({str(k): v for k, v in names.items()}, ensure_ascii=False, indent=0) + "\n")
+        print(f"wrote {len(names)} names to {args.export_names}")
+        return
     if args.names:
         fill_russian_names()
         return

@@ -11,7 +11,30 @@ PROFESSIONS_RU = {
     "cooking": "Кулинария", "first_aid": "Первая помощь", "fishing": "Рыбная ловля",
 }
 
+RULESETS = ("pvp", "normal", "rp", "rp_pvp", "hardcore")
+FACTIONS = ("alliance", "horde", "neutral")
+
 TEXT: dict[str, dict[str, str]] = {
+    "ruleset.pvp": {"ru": "PvP", "en": "PvP"},
+    "ruleset.normal": {"ru": "Обычный", "en": "Normal"},
+    "ruleset.rp": {"ru": "RP", "en": "RP"},
+    "ruleset.rp_pvp": {"ru": "RP-PvP", "en": "RP-PvP"},
+    "ruleset.hardcore": {"ru": "Хардкор", "en": "Hardcore"},
+    "faction.alliance": {"ru": "Альянс", "en": "Alliance"},
+    "faction.horde": {"ru": "Орда", "en": "Horde"},
+    "faction.neutral": {"ru": "Черноводье (нейтр., 15%)", "en": "Blackwater (neutral, 15%)"},
+    "faction.short.alliance": {"ru": "🔵 Альянс", "en": "🔵 Alliance"},
+    "faction.short.horde": {"ru": "🔴 Орда", "en": "🔴 Horde"},
+    "faction.short.neutral": {"ru": "⚪ Нейтр.", "en": "⚪ Neutral"},
+    "set_ruleset": {"ru": "🌍 Тип мира: {name}", "en": "🌍 Ruleset: {name}"},
+    "set_faction": {"ru": "⚔️ Фракция: {name}", "en": "⚔️ Faction: {name}"},
+    "set_other_market": {"ru": "🏛 Другой аукцион (CSV)…", "en": "🏛 Other auction house (CSV)…"},
+    "pick_ruleset": {"ru": "Выбери тип мира, на котором играешь. В WoW Forever нет серверов: аукцион общий "
+                           "для региона, типа мира и фракции.",
+                     "en": "Pick the ruleset you play on. WoW Forever has no realms: one auction house is "
+                           "shared per region, ruleset and faction."},
+    "no_house": {"ru": "Для {ruleset} · {faction} цен пока нет, показываю {market}.",
+                 "en": "No prices for {ruleset} · {faction} yet, showing {market}."},
     "help": {
         "ru": ("<b>Бот выгодного крафта</b>\n"
                "Выбери свои профессии и уровень навыка, затем нажми <b>Найти сделки</b>: я покажу, что "
@@ -205,6 +228,16 @@ def t(lang: str, key: str, **values) -> str:
 
 def norm(lang: str | None) -> str:
     return lang if lang in LANGS else DEFAULT_LANG
+
+
+def market_label(market: dict | None, lang: str) -> str:
+    """'EU PvP · Альянс' for API houses, the stored name for manual imports."""
+    if not market:
+        return t(lang, "no_market")
+    if market.get("ruleset") and market.get("faction"):
+        return (f"{market['region'].upper()} {t(lang, 'ruleset.' + market['ruleset'])} · "
+                f"{t(lang, 'faction.' + market['faction']).split(' (')[0]}")
+    return market["name"]
 
 
 def prof_name(prof: dict, lang: str) -> str:

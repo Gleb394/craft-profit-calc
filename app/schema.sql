@@ -54,6 +54,9 @@ CREATE TABLE IF NOT EXISTS market (
     ah_cut   numeric NOT NULL DEFAULT 0.05
 );
 
+ALTER TABLE market ADD COLUMN IF NOT EXISTS ruleset text;   -- pvp | normal | hardcore | rp | rp_pvp
+ALTER TABLE market ADD COLUMN IF NOT EXISTS faction text;   -- alliance | horde | neutral
+
 -- One price scan of one market.
 CREATE TABLE IF NOT EXISTS scrape (
     id        serial PRIMARY KEY,
@@ -95,6 +98,8 @@ CREATE TABLE IF NOT EXISTS user_profile (
     last_alert_scrape int NOT NULL DEFAULT 0
 );
 ALTER TABLE user_profile ADD COLUMN IF NOT EXISTS lang text NOT NULL DEFAULT 'ru';
+ALTER TABLE user_profile ADD COLUMN IF NOT EXISTS ruleset text;   -- NULL = DEFAULT_RULESET
+ALTER TABLE user_profile ADD COLUMN IF NOT EXISTS faction text;   -- NULL = DEFAULT_FACTION
 
 CREATE TABLE IF NOT EXISTS user_profession (
     tg_user_id    bigint NOT NULL REFERENCES user_profile(tg_user_id) ON DELETE CASCADE,

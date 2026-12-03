@@ -16,7 +16,7 @@ from aiogram.types import CallbackQuery, Message
 from app import db, service
 from app.bot import format as fmt
 from app.bot import menus
-from app.bot.i18n import LANGS, PROFESSIONS_RU, norm, prof_name, t
+from app.bot.i18n import FACTIONS, LANGS, PROFESSIONS_RU, RULESETS, market_label, norm, prof_name, t
 from app.calc.profit import FILTERS, SORTS, Deal
 from app.config import settings
 from app.prices.csv_import import market_data_from_text, market_for_file
@@ -227,8 +227,7 @@ async def cmd_setprof(message: Message, command: CommandObject) -> None:
 # ---------------------------------------------------------------- deals
 
 def market_name(market_id: str | None, lang: str = "ru") -> str:
-    m = db.market(market_id) if market_id else None
-    return m["name"] if m else t(lang, "no_market")
+    return market_label(db.market(market_id) if market_id else None, lang)
 
 
 async def render_deals(target, uid: int, filt: str, sort: str, page: int) -> None:
@@ -243,13 +242,21 @@ async def render_deals(target, uid: int, filt: str, sort: str, page: int) -> Non
     name = await run(market_name, meta["market_id"], lang)
     pages = max(1, (len(rows) + menus.PAGE_SIZE - 1) // menus.PAGE_SIZE)
     page = min(page, pages - 1)
-    head = t(lang, "deals_head", filter=t(lang, f"filter.{filt}"), sort=t(lang, f"sort.{sort}").lower(),
+    market = await run(db.market, meta["market_id"])
+    wanted = (service.ruleset_of(profile), service.faction_of(profile))
+    note = ""
+    if market and market.get("ruleset") and (market["ruleset"], market["faction"]) != wanted \
+            and not profile.get("market_id"):
+        note = t(lang, "no_house", ruleset=t(lang, f"ruleset.{wanted[0]}"),
+                 faction=t(lang, f"faction.{wanted[1]}"), market=escape(name)) + "\n"
+    head = note + t(lang, "deals_head", filter=t(lang, f"filter.{filt}"), sort=t(lang, f"sort.{sort}").lower(),
              n=len(rows), market=escape(name), age=fmt.age(meta["seen_at"], lang))
     start = page * menus.PAGE_SIZE
     body = [fmt.deal_line(n, d, calc, lang) for n, d in
             enumerate(rows[start:start + menus.PAGE_SIZE], start=start + 1)] or [t(lang, "deals_empty")]
     await show(target, head + "\n" + "\n".join(body) + "\n" + t(lang, "legend"),
-               menus.deals(rows, filt, sort, page, calc, lang))
+               menus.deals(rows, filt, sort, page, calc, lang,
+                           None if profile.get("market_id") else service.faction_of(profile)))
 
 
 @router.callback_query(F.data.startswith("d:"))
@@ -258,6 +265,15 @@ async def cb_deals(cq: CallbackQuery) -> None:
     if filt not in FILTERS or sort not in SORTS:
         return await cq.answer()
     await render_deals(cq, cq.from_user.id, filt, sort, int(page))
+
+
+@router.callback_query(F.data.startswith("df:"))
+async def cb_deals_faction(cq: CallbackQuery) -> None:
+    _, faction, filt, sort = cq.data.split(":")
+    if faction not in FACTIONS or filt not in FILTERS or sort not in SORTS:
+        return await cq.answer()
+    await run(db.update_profile, cq.from_user.id, faction=faction, market_id=None)
+    await render_deals(cq, cq.from_user.id, filt, sort, 0)
 
 
 @router.message(Command("deals"))
@@ -385,7 +401,7 @@ async def cmd_status(message: Message) -> None:
     if not markets:
         return await message.answer(t(lang, "no_prices"))
     lines = [t(lang, "status_head")] + [
-        t(lang, "status_line", name=escape(m["name"]), id=m["id"], age=fmt.age(m["taken_at"], lang),
+        t(lang, "status_line", name=escape(market_label(m, lang)), id=m["id"], age=fmt.age(m["taken_at"], lang),
           cut=f"{float(m['ah_cut']):.0%}")
         for m in markets]
     await message.answer("\n".join(lines))
@@ -416,6 +432,14 @@ async def cb_settings(cq: CallbackQuery) -> None:
     profile, lang = await profile_lang(uid)
     if len(parts) == 2 and parts[1] == "g":
         await run(db.update_profile, uid, gathered_free=not profile["gathered_free"])
+    elif len(parts) == 2 and parts[1] == "f":
+        cur = service.faction_of(profile)
+        await run(db.update_profile, uid, faction=FACTIONS[(FACTIONS.index(cur) + 1) % len(FACTIONS)
+                                                           if cur in FACTIONS else 0], market_id=None)
+    elif len(parts) == 2 and parts[1] == "r":
+        return await show(cq, t(lang, "pick_ruleset"), menus.rulesets(service.ruleset_of(profile), lang))
+    elif len(parts) == 3 and parts[1] == "r" and parts[2] in RULESETS:
+        await run(db.update_profile, uid, ruleset=parts[2], market_id=None)
     elif len(parts) == 2 and parts[1] == "l":
         await run(db.update_profile, uid, lang=LANGS[(LANGS.index(lang) + 1) % len(LANGS)])
     elif len(parts) == 2 and parts[1] == "mk":
@@ -429,7 +453,8 @@ async def cb_settings(cq: CallbackQuery) -> None:
             await run(db.update_profile, uid, market_id=parts[2])
     profile, lang = await profile_lang(uid)
     name = await run(market_name, await run(service.resolve_market, profile), lang)
-    await show(cq, t(lang, "settings_text"), menus.settings_menu(profile, name, lang))
+    await show(cq, t(lang, "settings_text"),
+               menus.settings_menu(profile, name, lang, service.ruleset_of(profile), service.faction_of(profile)))
 
 
 # ---------------------------------------------------------------- manual import

@@ -56,6 +56,10 @@ def load_seed(data_dir: Path | None = None) -> dict[str, int]:
         recipes.extend((json.loads(f.read_text())["profession"], r)
                        for r in json.loads(f.read_text())["recipes"])
 
+    names_ru_file = data_dir / "names_ru.json"
+    if names_ru_file.exists():   # saved Russian names: fallback when the API can't be reached
+        names_ru = {int(k): v for k, v in json.loads(names_ru_file.read_text()).items()}
+        items = [{**i, "name_ru": i.get("name_ru") or names_ru.get(i["id"])} for i in items]
     with pool().connection() as conn, conn.cursor() as cur:
         cur.executemany(
             """INSERT INTO profession (id, name, kind) VALUES (%(id)s, %(name)s, %(kind)s)
@@ -120,6 +124,12 @@ def item_name_index() -> dict[str, int]:
     return index
 
 
+def names_ru() -> dict[int, str]:
+    with pool().connection() as conn:
+        return {r["id"]: r["name_ru"] for r in
+                conn.execute("SELECT id, name_ru FROM item WHERE name_ru IS NOT NULL ORDER BY id")}
+
+
 def items_missing_ru() -> list[int]:
     with pool().connection() as conn:
         return [r["id"] for r in conn.execute("SELECT id FROM item WHERE name_ru IS NULL ORDER BY id")]
@@ -132,12 +142,16 @@ def set_names_ru(names: dict[int, str]) -> None:
 
 # ---------------------------------------------------------------- markets & prices
 
-def upsert_market(market_id: str, region: str, house_id: int | None, name: str, ah_cut: float) -> None:
+def upsert_market(market_id: str, region: str, house_id: int | None, name: str, ah_cut: float,
+                  ruleset: str | None = None, faction: str | None = None) -> None:
     with pool().connection() as conn:
         conn.execute(
-            """INSERT INTO market (id, region, house_id, name, ah_cut) VALUES (%s,%s,%s,%s,%s)
-               ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, ah_cut = EXCLUDED.ah_cut""",
-            (market_id, region, house_id, name, ah_cut))
+            """INSERT INTO market (id, region, house_id, name, ah_cut, ruleset, faction)
+               VALUES (%s,%s,%s,%s,%s,%s,%s)
+               ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, ah_cut = EXCLUDED.ah_cut,
+                 ruleset = COALESCE(EXCLUDED.ruleset, market.ruleset),
+                 faction = COALESCE(EXCLUDED.faction, market.faction)""",
+            (market_id, region, house_id, name, ah_cut, ruleset, faction))
 
 
 def save_scrape(market_id: str, source: str, prices: Iterable[ItemPrice],
@@ -269,7 +283,7 @@ def remove_profession(uid: int, profession_id: str) -> None:
                      (uid, profession_id))
 
 
-_PROFILE_FIELDS = {"market_id", "gathered_free", "lang", "alerts_on", "alert_min_profit",
+_PROFILE_FIELDS = {"market_id", "gathered_free", "lang", "ruleset", "faction", "alerts_on", "alert_min_profit",
                    "alert_min_margin", "last_alert_scrape"}
 
 

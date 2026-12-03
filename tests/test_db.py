@@ -97,3 +97,26 @@ def test_russian_names(app_db):
     app_db.load_seed()   # reseeding keeps the Russian names
     assert app_db.item_name_index()["мироцвет"] == 2447
     assert app_db.get_profile(999)["lang"] == "ru"
+
+
+def test_market_follows_ruleset_and_faction(app_db):
+    from datetime import datetime, timezone
+
+    from app import service
+    from app.bot.i18n import market_label
+    from app.prices import ItemPrice, MarketData
+    from app.scraper import store
+
+    for hid, ruleset, faction in [(110, "pvp", "alliance"), (113, "pvp", "horde"), (111, "normal", "alliance")]:
+        store(MarketData(market_id=f"eu-{hid}", region="eu", name="x", source="test", house_id=hid,
+                         ruleset=ruleset, faction=faction,
+                         prices=[ItemPrice(2447, 10, 10, 10, 5)], taken_at=datetime.now(timezone.utc)))
+    uid = 5151
+    profile = app_db.get_profile(uid)
+    assert service.resolve_market(profile) == "eu-110"          # EU PvP Alliance by default
+    app_db.update_profile(uid, faction="horde")
+    assert service.resolve_market(app_db.get_profile(uid)) == "eu-113"
+    app_db.update_profile(uid, ruleset="normal", faction="alliance")
+    assert service.resolve_market(app_db.get_profile(uid)) == "eu-111"
+    assert market_label(app_db.market("eu-113"), "ru") == "EU PvP · Орда"
+    assert market_label(app_db.market("eu-116") or None, "ru") in ("цен пока нет",)

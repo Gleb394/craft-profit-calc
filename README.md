@@ -22,6 +22,10 @@ item's `ru_RU` name from the Battle.net API once (Forever's item data first, the
 Classic Era's), and `/price`, `/recipe` and CSV imports accept Russian or English
 names. Until Blizzard API keys are set, names stay in English. To fetch missing
 names by hand, run `docker compose run --rm scraper python -m app.scraper --names`.
+`data/names_ru.json` keeps a saved copy of the Russian names, used when the API
+can't be reached; refresh it with
+`docker compose exec scraper python -m app.scraper --export-names /tmp/n.json` and
+`docker compose cp scraper:/tmp/n.json data/names_ru.json`.
 
 It runs as three Docker containers: Postgres, a price scraper and the bot. It
 only makes outbound connections, so no ports need to be opened.
@@ -36,16 +40,20 @@ Prices come from pluggable sources in `app/prices/`. Set `PRICE_SOURCE` in
 | `blizzard` | Blizzard's official Battle.net Game Data API. WoW Forever has no realms: houses sit under a *ruleset* in the `dynamic-forever-{us,eu}` namespace (`/data/wow/ruleset/{id}/auctions/{house}` plus `/commodities`). Needs a free API client from [develop.battle.net](https://develop.battle.net/access/clients). Blizzard hasn't documented the Forever endpoints and they have changed during the season, so the parser is tolerant. |
 | `csv` | Files dropped into `./import/` on the server, or sent to the bot with `/import` (admins only). Columns: `item,price,quantity`. The item is an id or English name, and the price is per unit, like `1g 20s` or `12500` (copper). Auctionator's `Auctionator.lua` SavedVariables file is also accepted, on a best-effort basis. |
 
-Each auction house is a *market*, such as `eu-111`. Every user picks theirs
-under ⚙️ Settings. To list the houses the API reports, run:
+Each auction house is a *market*, such as `eu-110`. WoW Forever has no realms:
+one house is shared by everyone on the same region, ruleset and faction. Each user
+picks their ruleset (PvP by default) and faction under ⚙️ Settings, and the deals
+screen has an Alliance / Horde / Neutral switch. To list the houses the API reports, run:
 
 ```bash
 docker compose run --rm scraper python -m app.scraper --houses
 ```
 
-The community-reported Alliance house ids are 110 PvP, 111 Normal, 112 Hardcore,
-119 RP and 123 RP-PvP. These come from players, not the API, so check them with
-`--houses`.
+The API only names houses "Alliance", "Horde" or "Blackwater". The rulesets come
+from players (Alliance 110 PvP, 111 Normal, 112 Hardcore, 119 RP, 123 RP-PvP) and
+the order the API lists them in: 110–112 Alliance, 113–115 Horde, 116–118
+Blackwater for PvP, Normal and Hardcore, then 119–121 (RP) and 123–125 (RP-PvP).
+The table is `HOUSES` in `app/prices/blizzard.py`.
 
 Blizzard's API terms ask you not to keep its data longer than 30 days. Older
 scans are deleted automatically (`KEEP_DAYS`).

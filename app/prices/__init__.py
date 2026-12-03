@@ -28,6 +28,8 @@ class MarketData:
     source: str
     prices: list[ItemPrice]
     house_id: int | None = None
+    ruleset: str | None = None   # pvp | normal | hardcore | rp | rp_pvp
+    faction: str | None = None   # alliance | horde | neutral
     ah_cut: float = 0.05
     taken_at: datetime | None = None
     notes: list[str] = field(default_factory=list)

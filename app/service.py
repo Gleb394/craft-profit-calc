@@ -7,6 +7,7 @@ repeat taps are instant.
 from __future__ import annotations
 
 import threading
+import time
 from collections import OrderedDict
 
 from app import db
@@ -15,24 +16,44 @@ from app.config import settings
 
 _lock = threading.Lock()
 _catalog: Catalog | None = None
+_catalog_loaded = 0.0
+CATALOG_TTL = 600   # reload recipes/names every 10 minutes, so new Russian names show up
 _markets: dict[str, tuple[int, MarketView]] = {}
 _results: OrderedDict = OrderedDict()
 _MAX_RESULTS = 200
 
 
 def catalog() -> Catalog:
-    global _catalog
+    global _catalog, _catalog_loaded
     with _lock:
-        if _catalog is None:
+        if _catalog is None or time.monotonic() - _catalog_loaded > CATALOG_TTL:
             _catalog = Catalog.from_rows(db.fetch_catalog_rows())
+            _catalog_loaded = time.monotonic()
+            _results.clear()
         return _catalog
 
 
+def ruleset_of(profile: dict) -> str:
+    return profile.get("ruleset") or settings.default_ruleset
+
+
+def faction_of(profile: dict) -> str:
+    return profile.get("faction") or settings.default_faction
+
+
 def resolve_market(profile: dict) -> str | None:
-    if profile.get("market_id"):
-        return profile["market_id"]
+    """The user's auction house: their ruleset + faction (EU PvP Alliance by default).
+
+    A market picked by hand (for example a CSV import) wins while it has data.
+    """
     markets = db.markets_with_data()
     ids = [m["id"] for m in markets]
+    if profile.get("market_id") in ids:
+        return profile["market_id"]
+    ruleset, faction = ruleset_of(profile), faction_of(profile)
+    for m in markets:
+        if m.get("region") == settings.region and m.get("ruleset") == ruleset and m.get("faction") == faction:
+            return m["id"]
     if settings.default_market in ids:
         return settings.default_market
     return ids[0] if ids else None

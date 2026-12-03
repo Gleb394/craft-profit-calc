@@ -16,7 +16,7 @@ from aiogram.types import InlineKeyboardButton as B
 from aiogram.types import InlineKeyboardMarkup
 
 from app.bot.format import money
-from app.bot.i18n import prof_name, t
+from app.bot.i18n import FACTIONS, prof_name, t
 from app.calc.profit import FILTERS, PRIMARY_KINDS, SORTS, Calculator, Deal, GatherDeal
 
 PAGE_SIZE = 10
@@ -67,12 +67,14 @@ def keypad(prof: str, value: int, saved: bool, lang: str) -> InlineKeyboardMarku
 
 
 def deals(rows: list[Deal | GatherDeal], filt: str, sort: str, page: int, calc: Calculator,
-          lang: str) -> InlineKeyboardMarkup:
+          lang: str, faction: str | None = None) -> InlineKeyboardMarkup:
     pages = max(1, (len(rows) + PAGE_SIZE - 1) // PAGE_SIZE)
     page = min(page, pages - 1)
     fbtn = [B(text=("✅ " if k == filt else "") + t(lang, f"filter.{k}"), callback_data=f"d:{k}:{sort}:0")
             for k in FILTERS]
     out = [
+        [B(text=("✅ " if f == faction else "") + t(lang, f"faction.short.{f}"),
+           callback_data=f"df:{f}:{filt}:{sort}") for f in FACTIONS],
         fbtn[:2], fbtn[2:],
         [B(text=("✅ " if k == sort else "") + t(lang, f"sort.{k}"), callback_data=f"d:{filt}:{k}:0")
          for k in SORTS],
@@ -122,17 +124,29 @@ def alerts(profile: dict, lang: str) -> InlineKeyboardMarkup:
     ])
 
 
-def settings_menu(profile: dict, market_name: str, lang: str) -> InlineKeyboardMarkup:
+def settings_menu(profile: dict, market_name: str, lang: str, ruleset: str, faction: str) -> InlineKeyboardMarkup:
     return kb([
-        [B(text=t(lang, "set_market", name=market_name), callback_data="st:mk")],
+        [B(text=t(lang, "set_market", name=market_name), callback_data="noop")],
+        [B(text=t(lang, "set_ruleset", name=t(lang, f"ruleset.{ruleset}")), callback_data="st:r")],
+        [B(text=t(lang, "set_faction", name=t(lang, f"faction.{faction}")), callback_data="st:f")],
         [B(text=t(lang, "set_free", mark="✅" if profile["gathered_free"] else "⬜"), callback_data="st:g")],
         [B(text=t(lang, "set_lang"), callback_data="st:l")],
+        [B(text=t(lang, "set_other_market"), callback_data="st:mk")],
         [B(text=t(lang, "back"), callback_data="m")],
     ])
 
 
+def rulesets(current: str, lang: str) -> InlineKeyboardMarkup:
+    from app.bot.i18n import RULESETS
+    rows = [[B(text=("✅ " if r == current else "") + t(lang, f"ruleset.{r}"), callback_data=f"st:r:{r}")]
+            for r in RULESETS]
+    rows.append([B(text=t(lang, "back"), callback_data="st")])
+    return kb(rows)
+
+
 def markets(items: list[dict], current: str | None, lang: str) -> InlineKeyboardMarkup:
-    rows = [[B(text=("✅ " if m["id"] == current else "") + m["name"], callback_data=f"st:mk:{m['id']}")]
+    from app.bot.i18n import market_label
+    rows = [[B(text=("✅ " if m["id"] == current else "") + market_label(m, lang), callback_data=f"st:mk:{m['id']}")]
             for m in items]
     rows.append([B(text=t(lang, "back"), callback_data="st")])
     return kb(rows)
