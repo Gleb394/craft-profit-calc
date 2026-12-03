@@ -1,0 +1,531 @@
+{
+ "profession": "enchanting",
+ "source": "wow-classic-items 2.0.1 (MIT)",
+ "recipes": [
+  {
+   "id": "enchanting-6218",
+   "name": "Runed Copper Rod",
+   "product_item_id": 6218,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6217,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 1
+    },
+    {
+     "item_id": 10938,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11287",
+   "name": "Lesser Magic Wand",
+   "product_item_id": 11287,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 10,
+   "yellow_at": 35,
+   "green_at": 50,
+   "grey_at": 65,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    },
+    {
+     "item_id": 10938,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20744",
+   "name": "Minor Wizard Oil",
+   "product_item_id": 20744,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 45,
+   "yellow_at": 70,
+   "green_at": 85,
+   "grey_at": 100,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 10940,
+     "qty": 2
+    },
+    {
+     "item_id": 17034,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11288",
+   "name": "Greater Magic Wand",
+   "product_item_id": 11288,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 70,
+   "yellow_at": 95,
+   "green_at": 110,
+   "grey_at": 125,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    },
+    {
+     "item_id": 10939,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-6339",
+   "name": "Runed Silver Rod",
+   "product_item_id": 6339,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6338,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 6
+    },
+    {
+     "item_id": 10939,
+     "qty": 3
+    },
+    {
+     "item_id": 6218,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20745",
+   "name": "Minor Mana Oil",
+   "product_item_id": 20745,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 11083,
+     "qty": 3
+    },
+    {
+     "item_id": 17034,
+     "qty": 2
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11130",
+   "name": "Runed Golden Rod",
+   "product_item_id": 11130,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11128,
+     "qty": 1
+    },
+    {
+     "item_id": 5500,
+     "qty": 1
+    },
+    {
+     "item_id": 11082,
+     "qty": 2
+    },
+    {
+     "item_id": 11083,
+     "qty": 2
+    },
+    {
+     "item_id": 6339,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11289",
+   "name": "Lesser Mystic Wand",
+   "product_item_id": 11289,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11291,
+     "qty": 1
+    },
+    {
+     "item_id": 11134,
+     "qty": 1
+    },
+    {
+     "item_id": 11083,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11290",
+   "name": "Greater Mystic Wand",
+   "product_item_id": 11290,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11291,
+     "qty": 1
+    },
+    {
+     "item_id": 11135,
+     "qty": 1
+    },
+    {
+     "item_id": 11137,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20746",
+   "name": "Lesser Wizard Oil",
+   "product_item_id": 20746,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 11137,
+     "qty": 3
+    },
+    {
+     "item_id": 17035,
+     "qty": 2
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11145",
+   "name": "Runed Truesilver Rod",
+   "product_item_id": 11145,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11144,
+     "qty": 1
+    },
+    {
+     "item_id": 7971,
+     "qty": 1
+    },
+    {
+     "item_id": 11135,
+     "qty": 2
+    },
+    {
+     "item_id": 11137,
+     "qty": 2
+    },
+    {
+     "item_id": 11130,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-12810",
+   "name": "Enchanted Leather",
+   "product_item_id": 12810,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 1
+    },
+    {
+     "item_id": 16202,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-12655",
+   "name": "Enchanted Thorium Bar",
+   "product_item_id": 12655,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 1
+    },
+    {
+     "item_id": 11176,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20747",
+   "name": "Lesser Mana Oil",
+   "product_item_id": 20747,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11176,
+     "qty": 3
+    },
+    {
+     "item_id": 8831,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-11811",
+   "name": "Smoking Heart of the Mountain",
+   "product_item_id": 11811,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7078,
+     "qty": 3
+    },
+    {
+     "item_id": 14343,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20750",
+   "name": "Wizard Oil",
+   "product_item_id": 20750,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 16204,
+     "qty": 3
+    },
+    {
+     "item_id": 4625,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-16207",
+   "name": "Runed Arcanite Rod",
+   "product_item_id": 16207,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 16206,
+     "qty": 1
+    },
+    {
+     "item_id": 13926,
+     "qty": 1
+    },
+    {
+     "item_id": 16204,
+     "qty": 10
+    },
+    {
+     "item_id": 16203,
+     "qty": 4
+    },
+    {
+     "item_id": 11145,
+     "qty": 1
+    },
+    {
+     "item_id": 14344,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20748",
+   "name": "Brilliant Mana Oil",
+   "product_item_id": 20748,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 8831,
+     "qty": 3
+    },
+    {
+     "item_id": 18256,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-20749",
+   "name": "Brilliant Wizard Oil",
+   "product_item_id": 20749,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 4625,
+     "qty": 3
+    },
+    {
+     "item_id": 18256,
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

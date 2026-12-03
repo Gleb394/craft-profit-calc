@@ -1,0 +1,253 @@
+{
+ "profession": "first_aid",
+ "source": "wow-classic-items 2.0.1 (MIT)",
+ "recipes": [
+  {
+   "id": "first_aid-1251",
+   "name": "Linen Bandage",
+   "product_item_id": 1251,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2589,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-2581",
+   "name": "Heavy Linen Bandage",
+   "product_item_id": 2581,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 40,
+   "yellow_at": 65,
+   "green_at": 80,
+   "grey_at": 95,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2589,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "first_aid-6452",
+   "name": "Anti-Venom",
+   "product_item_id": 6452,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 80,
+   "yellow_at": 105,
+   "green_at": 120,
+   "grey_at": 135,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1475,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-3530",
+   "name": "Wool Bandage",
+   "product_item_id": 3530,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 80,
+   "yellow_at": 105,
+   "green_at": 120,
+   "grey_at": 135,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2592,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-3531",
+   "name": "Heavy Wool Bandage",
+   "product_item_id": 3531,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 140,
+   "green_at": 155,
+   "grey_at": 170,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2592,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "first_aid-6453",
+   "name": "Strong Anti-Venom",
+   "product_item_id": 6453,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 1288,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-6450",
+   "name": "Silk Bandage",
+   "product_item_id": 6450,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4306,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-6451",
+   "name": "Heavy Silk Bandage",
+   "product_item_id": 6451,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4306,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "first_aid-8544",
+   "name": "Mageweave Bandage",
+   "product_item_id": 8544,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4338,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-8545",
+   "name": "Heavy Mageweave Bandage",
+   "product_item_id": 8545,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4338,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "first_aid-14529",
+   "name": "Runecloth Bandage",
+   "product_item_id": 14529,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14047,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "first_aid-14530",
+   "name": "Heavy Runecloth Bandage",
+   "product_item_id": 14530,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14047,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "first_aid-19440",
+   "name": "Powerful Anti-Venom",
+   "product_item_id": 19440,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 19441,
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

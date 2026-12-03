@@ -1,0 +1,165 @@
+"""WoW Forever auction prices from Blizzard's Battle.net Game Data API.
+
+Forever has no realms. Auction houses hang off a *ruleset* instead, in the
+`dynamic-forever-{region}` namespace:
+
+    GET /data/wow/ruleset/{ruleset}/auctions/                    house index
+    GET /data/wow/ruleset/{ruleset}/auctions/{house}             item auctions
+    GET /data/wow/ruleset/{ruleset}/auctions/{house}/commodities stackable goods
+
+This API is undocumented for Forever and has changed during the season, so
+the parsing here is tolerant: missing fields are skipped, not fatal.
+A free client id/secret comes from https://develop.battle.net/access/clients.
+"""
+from __future__ import annotations
+
+import logging
+import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
+import httpx
+
+from app.config import settings
+from app.prices import MarketData, aggregate
+
+log = logging.getLogger(__name__)
+
+TOKEN_URL = "https://oauth.battle.net/token"
+
+# Community-reported mapping of Alliance house ids to rulesets (not from the API).
+KNOWN_ALLIANCE_HOUSES = {110: "PvP", 111: "Normal", 112: "Hardcore", 119: "RP", 123: "RP-PvP"}
+
+
+class BlizzardForeverSource:
+    name = "blizzard"
+
+    def __init__(self, client: httpx.Client | None = None) -> None:
+        self.region = settings.region
+        self.ruleset = settings.ruleset
+        self.base = f"https://{self.region}.api.blizzard.com"
+        self.namespace = f"dynamic-forever-{self.region}"
+        self.client = client or httpx.Client(timeout=120, headers={"User-Agent": "craft-profit-calc/1.0"})
+        self._token: str | None = None
+        self._token_expires = 0.0
+        self._last_modified: dict[str, str] = {}
+
+    # -- auth
+    def _auth(self) -> dict[str, str]:
+        if not (settings.blizzard_client_id and settings.blizzard_client_secret):
+            raise RuntimeError("BLIZZARD_CLIENT_ID / BLIZZARD_CLIENT_SECRET are not set")
+        if not self._token or time.time() > self._token_expires - 60:
+            r = self.client.post(TOKEN_URL, data={"grant_type": "client_credentials"},
+                                 auth=(settings.blizzard_client_id, settings.blizzard_client_secret))
+            r.raise_for_status()
+            body = r.json()
+            self._token = body["access_token"]
+            self._token_expires = time.time() + int(body.get("expires_in", 3600))
+        return {"Authorization": f"Bearer {self._token}"}
+
+    def _get(self, path: str, conditional: bool = False) -> httpx.Response:
+        headers = self._auth()
+        if conditional and path in self._last_modified:
+            headers["If-Modified-Since"] = self._last_modified[path]
+        for attempt in range(4):
+            r = self.client.get(self.base + path, headers=headers,
+                                params={"namespace": self.namespace, "locale": "en_US"})
+            if r.status_code == 429 or r.status_code >= 500:
+                wait = int(r.headers.get("Retry-After", 5 * (attempt + 1)))
+                log.warning("%s -> %s, retrying in %ss", path, r.status_code, wait)
+                time.sleep(wait)
+                continue
+            if conditional and r.status_code == 200 and "Last-Modified" in r.headers:
+                self._last_modified[path] = r.headers["Last-Modified"]
+            return r
+        return r
+
+    # -- houses
+    def houses(self) -> list[tuple[int, str]]:
+        r = self._get(f"/data/wow/ruleset/{self.ruleset}/auctions/")
+        if r.status_code == 404:  # older behaviour: no trailing slash
+            r = self._get(f"/data/wow/ruleset/{self.ruleset}/auctions")
+        r.raise_for_status()
+        body = r.json()
+        entries = body.get("auctions") or body.get("houses") or body.get("auction_houses") or []
+        out = []
+        for e in entries:
+            hid = e.get("id")
+            if hid is None:
+                continue
+            name = e.get("name") or f"House {hid}"
+            if isinstance(name, dict):
+                name = name.get("en_US") or next(iter(name.values()), f"House {hid}")
+            out.append((int(hid), str(name)))
+        return out
+
+    @staticmethod
+    def label(house_id: int, name: str) -> str:
+        ruleset = KNOWN_ALLIANCE_HOUSES.get(house_id)
+        return f"{name} ({ruleset})" if ruleset and ruleset not in name else name
+
+    @staticmethod
+    def cut_for(name: str) -> float:
+        lowered = name.lower()
+        neutral = "blackwater" in lowered or "neutral" in lowered
+        return settings.neutral_ah_cut if neutral else settings.ah_cut
+
+    # -- listings
+    @staticmethod
+    def parse_auctions(body: dict) -> list[tuple[int, int, int]]:
+        listings = []
+        for a in body.get("auctions") or []:
+            item = (a.get("item") or {}).get("id")
+            qty = int(a.get("quantity") or 1)
+            if item is None:
+                continue
+            if a.get("unit_price"):
+                unit = int(a["unit_price"])
+            elif a.get("buyout"):
+                unit = int(a["buyout"]) // qty
+            else:
+                continue  # bid-only
+            listings.append((int(item), unit, qty))
+        return listings
+
+    def _house_listings(self, house_id: int) -> tuple[list[tuple[int, int, int]], datetime | None, bool]:
+        listings: list[tuple[int, int, int]] = []
+        taken_at = None
+        changed = False
+        for suffix in ("", "/commodities"):
+            path = f"/data/wow/ruleset/{self.ruleset}/auctions/{house_id}{suffix}"
+            r = self._get(path, conditional=True)
+            if r.status_code in (304, 404):
+                continue
+            r.raise_for_status()
+            changed = True
+            if "Last-Modified" in r.headers:
+                try:
+                    taken_at = parsedate_to_datetime(r.headers["Last-Modified"])
+                except (TypeError, ValueError):
+                    pass
+            listings.extend(self.parse_auctions(r.json()))
+        return listings, taken_at, changed
+
+    def fetch(self) -> list[MarketData]:
+        houses = self.houses()
+        if settings.houses:
+            houses = [h for h in houses if h[0] in settings.houses]
+        log.info("blizzard: %d houses in %s ruleset %s: %s", len(houses), self.region, self.ruleset,
+                 ", ".join(f"{hid}={name}" for hid, name in houses))
+        out = []
+        for hid, name in houses:
+            try:
+                listings, taken_at, changed = self._house_listings(hid)
+            except httpx.HTTPError as e:
+                log.error("house %s failed: %s", hid, e)
+                continue
+            if not changed:
+                log.info("house %s unchanged since last scan", hid)
+                continue
+            out.append(MarketData(
+                market_id=f"{self.region}-{hid}", region=self.region, house_id=hid,
+                name=f"{self.region.upper()} {self.label(hid, name)}", source=self.name,
+                prices=aggregate(listings), ah_cut=self.cut_for(name),
+                taken_at=taken_at or datetime.now(timezone.utc)))
+        return out

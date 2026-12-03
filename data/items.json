@@ -1,0 +1,8324 @@
+[
+{
+"id": 118,
+"name": "Minor Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 159,
+"name": "Refreshing Spring Water",
+"vendor_buy_price": 5,
+"vendor_sell_price": 1
+},
+{
+"id": 723,
+"name": "Goretusk Liver",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 724,
+"name": "Goretusk Liver Pie",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 729,
+"name": "Stringy Vulture Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 17
+},
+{
+"id": 730,
+"name": "Murloc Eye",
+"vendor_buy_price": null,
+"vendor_sell_price": 16
+},
+{
+"id": 731,
+"name": "Goretusk Snout",
+"vendor_buy_price": null,
+"vendor_sell_price": 27
+},
+{
+"id": 733,
+"name": "Westfall Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 737,
+"name": "Holy Spring Water",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 765,
+"name": "Silverleaf",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 769,
+"name": "Chunk of Boar Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 774,
+"name": "Malachite",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 783,
+"name": "Light Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 785,
+"name": "Mageroyal",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 787,
+"name": "Slitherskin Mackerel",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 814,
+"name": "Flask of Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 818,
+"name": "Tigerseye",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 858,
+"name": "Lesser Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 929,
+"name": "Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 1015,
+"name": "Lean Wolf Flank",
+"vendor_buy_price": null,
+"vendor_sell_price": 24
+},
+{
+"id": 1017,
+"name": "Seasoned Wolf Kabob",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 1080,
+"name": "Tough Condor Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 78
+},
+{
+"id": 1081,
+"name": "Crisp Spider Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 1082,
+"name": "Redridge Goulash",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 1179,
+"name": "Ice Cold Milk",
+"vendor_buy_price": 24,
+"vendor_sell_price": 6
+},
+{
+"id": 1206,
+"name": "Moss Agate",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 1210,
+"name": "Shadowgem",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 1251,
+"name": "Linen Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 8
+},
+{
+"id": 1288,
+"name": "Large Venom Sac",
+"vendor_buy_price": null,
+"vendor_sell_price": 185
+},
+{
+"id": 1468,
+"name": "Murloc Fin",
+"vendor_buy_price": null,
+"vendor_sell_price": 28
+},
+{
+"id": 1475,
+"name": "Small Venom Sac",
+"vendor_buy_price": null,
+"vendor_sell_price": 82
+},
+{
+"id": 1529,
+"name": "Jade",
+"vendor_buy_price": null,
+"vendor_sell_price": 700
+},
+{
+"id": 1705,
+"name": "Lesser Moonstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 1710,
+"name": "Greater Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 2251,
+"name": "Gooey Spider Leg",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 2300,
+"name": "Embossed Leather Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 192
+},
+{
+"id": 2302,
+"name": "Handstitched Leather Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 29
+},
+{
+"id": 2303,
+"name": "Handstitched Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 71
+},
+{
+"id": 2304,
+"name": "Light Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2307,
+"name": "Fine Leather Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 405
+},
+{
+"id": 2308,
+"name": "Fine Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 214
+},
+{
+"id": 2309,
+"name": "Embossed Leather Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 268
+},
+{
+"id": 2310,
+"name": "Embossed Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 149
+},
+{
+"id": 2311,
+"name": "White Leather Jerkin",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 2312,
+"name": "Fine Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 181
+},
+{
+"id": 2313,
+"name": "Medium Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 2314,
+"name": "Toughened Leather Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 1487
+},
+{
+"id": 2315,
+"name": "Dark Leather Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 513
+},
+{
+"id": 2316,
+"name": "Dark Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 544
+},
+{
+"id": 2317,
+"name": "Dark Leather Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 689
+},
+{
+"id": 2318,
+"name": "Light Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2319,
+"name": "Medium Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 2320,
+"name": "Coarse Thread",
+"vendor_buy_price": 10,
+"vendor_sell_price": 2
+},
+{
+"id": 2321,
+"name": "Fine Thread",
+"vendor_buy_price": 97,
+"vendor_sell_price": 25
+},
+{
+"id": 2324,
+"name": "Bleach",
+"vendor_buy_price": 24,
+"vendor_sell_price": 6
+},
+{
+"id": 2325,
+"name": "Black Dye",
+"vendor_buy_price": 970,
+"vendor_sell_price": 250
+},
+{
+"id": 2447,
+"name": "Peacebloom",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2449,
+"name": "Earthroot",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 2450,
+"name": "Briarthorn",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2452,
+"name": "Swiftthistle",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2453,
+"name": "Bruiseweed",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2454,
+"name": "Elixir of Lion's Strength",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 2455,
+"name": "Minor Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2456,
+"name": "Minor Rejuvenation Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2457,
+"name": "Elixir of Minor Agility",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2458,
+"name": "Elixir of Minor Fortitude",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2459,
+"name": "Swiftness Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2568,
+"name": "Brown Linen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 31
+},
+{
+"id": 2569,
+"name": "Linen Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 146
+},
+{
+"id": 2570,
+"name": "Linen Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 11
+},
+{
+"id": 2572,
+"name": "Red Linen Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 99
+},
+{
+"id": 2575,
+"name": "Red Linen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2576,
+"name": "White Linen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 2577,
+"name": "Blue Linen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 2578,
+"name": "Barbaric Linen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 224
+},
+{
+"id": 2579,
+"name": "Green Linen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 37
+},
+{
+"id": 2580,
+"name": "Reinforced Linen Cape",
+"vendor_buy_price": null,
+"vendor_sell_price": 112
+},
+{
+"id": 2581,
+"name": "Heavy Linen Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 2582,
+"name": "Green Woolen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 361
+},
+{
+"id": 2583,
+"name": "Woolen Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 359
+},
+{
+"id": 2584,
+"name": "Woolen Cape",
+"vendor_buy_price": null,
+"vendor_sell_price": 142
+},
+{
+"id": 2585,
+"name": "Gray Woolen Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 638
+},
+{
+"id": 2587,
+"name": "Gray Woolen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 2589,
+"name": "Linen Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 13
+},
+{
+"id": 2592,
+"name": "Wool Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 33
+},
+{
+"id": 2596,
+"name": "Skin of Dwarven Stout",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 2604,
+"name": "Red Dye",
+"vendor_buy_price": 48,
+"vendor_sell_price": 12
+},
+{
+"id": 2605,
+"name": "Green Dye",
+"vendor_buy_price": 97,
+"vendor_sell_price": 25
+},
+{
+"id": 2672,
+"name": "Stringy Wolf Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 2673,
+"name": "Coyote Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2674,
+"name": "Crawler Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 2675,
+"name": "Crawler Claw",
+"vendor_buy_price": null,
+"vendor_sell_price": 11
+},
+{
+"id": 2677,
+"name": "Boar Ribs",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2678,
+"name": "Mild Spices",
+"vendor_buy_price": 2,
+"vendor_sell_price": 0
+},
+{
+"id": 2679,
+"name": "Charred Wolf Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 2680,
+"name": "Spiced Wolf Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2681,
+"name": "Roasted Boar Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 2682,
+"name": "Cooked Crab Claw",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2683,
+"name": "Crab Cake",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2684,
+"name": "Coyote Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 2685,
+"name": "Succulent Pork Ribs",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 2687,
+"name": "Dry Pork Ribs",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2692,
+"name": "Hot Spices",
+"vendor_buy_price": 38,
+"vendor_sell_price": 10
+},
+{
+"id": 2770,
+"name": "Copper Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 2771,
+"name": "Tin Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 2772,
+"name": "Iron Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 2775,
+"name": "Silver Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 2776,
+"name": "Gold Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 2835,
+"name": "Rough Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 2
+},
+{
+"id": 2836,
+"name": "Coarse Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 2838,
+"name": "Heavy Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 60
+},
+{
+"id": 2840,
+"name": "Copper Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2841,
+"name": "Bronze Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 2842,
+"name": "Silver Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 2844,
+"name": "Copper Mace",
+"vendor_buy_price": null,
+"vendor_sell_price": 106
+},
+{
+"id": 2845,
+"name": "Copper Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 109
+},
+{
+"id": 2847,
+"name": "Copper Shortsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 110
+},
+{
+"id": 2848,
+"name": "Bronze Mace",
+"vendor_buy_price": null,
+"vendor_sell_price": 1865
+},
+{
+"id": 2849,
+"name": "Bronze Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 2115
+},
+{
+"id": 2850,
+"name": "Bronze Shortsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 2399
+},
+{
+"id": 2851,
+"name": "Copper Chain Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 56
+},
+{
+"id": 2852,
+"name": "Copper Chain Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 67
+},
+{
+"id": 2853,
+"name": "Copper Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 17
+},
+{
+"id": 2854,
+"name": "Runed Copper Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 376
+},
+{
+"id": 2857,
+"name": "Runed Copper Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 330
+},
+{
+"id": 2862,
+"name": "Rough Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 2863,
+"name": "Coarse Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2864,
+"name": "Runed Copper Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 630
+},
+{
+"id": 2865,
+"name": "Rough Bronze Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 962
+},
+{
+"id": 2866,
+"name": "Rough Bronze Cuirass",
+"vendor_buy_price": null,
+"vendor_sell_price": 1255
+},
+{
+"id": 2868,
+"name": "Patterned Bronze Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 807
+},
+{
+"id": 2869,
+"name": "Silvered Bronze Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 1831
+},
+{
+"id": 2870,
+"name": "Shining Silver Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 2935
+},
+{
+"id": 2871,
+"name": "Heavy Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 2880,
+"name": "Weak Flux",
+"vendor_buy_price": 96,
+"vendor_sell_price": 25
+},
+{
+"id": 2886,
+"name": "Crag Boar Rib",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 2888,
+"name": "Beer Basted Boar Ribs",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 2924,
+"name": "Crocolisk Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 16
+},
+{
+"id": 2934,
+"name": "Ruined Leather Scraps",
+"vendor_buy_price": null,
+"vendor_sell_price": 7
+},
+{
+"id": 2996,
+"name": "Bolt of Linen Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 2997,
+"name": "Bolt of Woolen Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3164,
+"name": "Discolored Worg Heart",
+"vendor_buy_price": null,
+"vendor_sell_price": 33
+},
+{
+"id": 3172,
+"name": "Boar Intestines",
+"vendor_buy_price": null,
+"vendor_sell_price": 18
+},
+{
+"id": 3173,
+"name": "Bear Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 3174,
+"name": "Spider Ichor",
+"vendor_buy_price": null,
+"vendor_sell_price": 16
+},
+{
+"id": 3182,
+"name": "Spider's Silk",
+"vendor_buy_price": null,
+"vendor_sell_price": 387
+},
+{
+"id": 3220,
+"name": "Blood Sausage",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 3239,
+"name": "Rough Weightstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 3240,
+"name": "Coarse Weightstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 3241,
+"name": "Heavy Weightstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 3355,
+"name": "Wild Steelbloom",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 3356,
+"name": "Kingsblood",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 3357,
+"name": "Liferoot",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 3358,
+"name": "Khadgar's Whisker",
+"vendor_buy_price": null,
+"vendor_sell_price": 175
+},
+{
+"id": 3369,
+"name": "Grave Moss",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 3371,
+"name": "Empty Vial",
+"vendor_buy_price": 4,
+"vendor_sell_price": 1
+},
+{
+"id": 3372,
+"name": "Leaded Vial",
+"vendor_buy_price": 39,
+"vendor_sell_price": 10
+},
+{
+"id": 3382,
+"name": "Weak Troll's Blood Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 3383,
+"name": "Elixir of Wisdom",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3384,
+"name": "Minor Magic Resistance Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 3385,
+"name": "Lesser Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 3386,
+"name": "Potion of Curing",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 3387,
+"name": "Limited Invulnerability Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 3388,
+"name": "Strong Troll's Blood Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 3389,
+"name": "Elixir of Defense",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 3390,
+"name": "Elixir of Lesser Agility",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 3391,
+"name": "Elixir of Ogre's Strength",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 3404,
+"name": "Buzzard Wing",
+"vendor_buy_price": null,
+"vendor_sell_price": 181
+},
+{
+"id": 3466,
+"name": "Strong Flux",
+"vendor_buy_price": 1922,
+"vendor_sell_price": 500
+},
+{
+"id": 3469,
+"name": "Copper Chain Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 49
+},
+{
+"id": 3470,
+"name": "Rough Grinding Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 3471,
+"name": "Copper Chain Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 142
+},
+{
+"id": 3472,
+"name": "Runed Copper Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 119
+},
+{
+"id": 3473,
+"name": "Runed Copper Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 299
+},
+{
+"id": 3474,
+"name": "Gemmed Copper Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 216
+},
+{
+"id": 3478,
+"name": "Coarse Grinding Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 3480,
+"name": "Rough Bronze Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 887
+},
+{
+"id": 3481,
+"name": "Silvered Bronze Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 1284
+},
+{
+"id": 3482,
+"name": "Silvered Bronze Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 1317
+},
+{
+"id": 3483,
+"name": "Silvered Bronze Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 965
+},
+{
+"id": 3484,
+"name": "Green Iron Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 1767
+},
+{
+"id": 3485,
+"name": "Green Iron Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 1295
+},
+{
+"id": 3486,
+"name": "Heavy Grinding Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3487,
+"name": "Heavy Copper Broadsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 1498
+},
+{
+"id": 3488,
+"name": "Copper Battle Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 613
+},
+{
+"id": 3489,
+"name": "Thick War Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 937
+},
+{
+"id": 3490,
+"name": "Deadly Bronze Poniard",
+"vendor_buy_price": null,
+"vendor_sell_price": 2731
+},
+{
+"id": 3491,
+"name": "Heavy Bronze Mace",
+"vendor_buy_price": null,
+"vendor_sell_price": 2741
+},
+{
+"id": 3492,
+"name": "Mighty Iron Hammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 4552
+},
+{
+"id": 3530,
+"name": "Wool Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 3531,
+"name": "Heavy Wool Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 57
+},
+{
+"id": 3575,
+"name": "Iron Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 3576,
+"name": "Tin Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 3577,
+"name": "Gold Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 3662,
+"name": "Crocolisk Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 3663,
+"name": "Murloc Fin Soup",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 3664,
+"name": "Crocolisk Gumbo",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3665,
+"name": "Curiously Tasty Omelet",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 3666,
+"name": "Gooey Spider Cake",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3667,
+"name": "Tender Crocolisk Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 3685,
+"name": "Raptor Egg",
+"vendor_buy_price": null,
+"vendor_sell_price": 71
+},
+{
+"id": 3712,
+"name": "Turtle Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 87
+},
+{
+"id": 3713,
+"name": "Soothing Spices",
+"vendor_buy_price": 153,
+"vendor_sell_price": 40
+},
+{
+"id": 3719,
+"name": "Hillman's Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 1370
+},
+{
+"id": 3726,
+"name": "Big Bear Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 3727,
+"name": "Hot Lion Chops",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 3728,
+"name": "Tasty Lion Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 3729,
+"name": "Soothing Turtle Bisque",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 3730,
+"name": "Big Bear Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 45
+},
+{
+"id": 3731,
+"name": "Lion Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 55
+},
+{
+"id": 3818,
+"name": "Fadeleaf",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 3819,
+"name": "Wintersbite",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3820,
+"name": "Stranglekelp",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3821,
+"name": "Goldthorn",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 3823,
+"name": "Lesser Invisibility Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 3824,
+"name": "Shadow Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 3825,
+"name": "Elixir of Fortitude",
+"vendor_buy_price": null,
+"vendor_sell_price": 110
+},
+{
+"id": 3826,
+"name": "Major Troll's Blood Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 105
+},
+{
+"id": 3827,
+"name": "Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 120
+},
+{
+"id": 3828,
+"name": "Elixir of Detect Lesser Invisibility",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 3829,
+"name": "Frost Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 3835,
+"name": "Green Iron Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 1844
+},
+{
+"id": 3836,
+"name": "Green Iron Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 3053
+},
+{
+"id": 3837,
+"name": "Golden Scale Coif",
+"vendor_buy_price": null,
+"vendor_sell_price": 4405
+},
+{
+"id": 3840,
+"name": "Green Iron Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2571
+},
+{
+"id": 3841,
+"name": "Golden Scale Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 3106
+},
+{
+"id": 3842,
+"name": "Green Iron Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 2906
+},
+{
+"id": 3843,
+"name": "Golden Scale Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 3882
+},
+{
+"id": 3844,
+"name": "Green Iron Hauberk",
+"vendor_buy_price": null,
+"vendor_sell_price": 5658
+},
+{
+"id": 3845,
+"name": "Golden Scale Cuirass",
+"vendor_buy_price": null,
+"vendor_sell_price": 6558
+},
+{
+"id": 3846,
+"name": "Polished Steel Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 3937
+},
+{
+"id": 3847,
+"name": "Golden Scale Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 4977
+},
+{
+"id": 3848,
+"name": "Big Bronze Knife",
+"vendor_buy_price": null,
+"vendor_sell_price": 1426
+},
+{
+"id": 3849,
+"name": "Hardened Iron Shortsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 5468
+},
+{
+"id": 3850,
+"name": "Jade Serpentblade",
+"vendor_buy_price": null,
+"vendor_sell_price": 7304
+},
+{
+"id": 3851,
+"name": "Solid Iron Maul",
+"vendor_buy_price": null,
+"vendor_sell_price": 6258
+},
+{
+"id": 3852,
+"name": "Golden Iron Destroyer",
+"vendor_buy_price": null,
+"vendor_sell_price": 8361
+},
+{
+"id": 3853,
+"name": "Moonsteel Broadsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 10153
+},
+{
+"id": 3854,
+"name": "Frost Tiger Blade",
+"vendor_buy_price": null,
+"vendor_sell_price": 14120
+},
+{
+"id": 3855,
+"name": "Massive Iron Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 11248
+},
+{
+"id": 3856,
+"name": "Shadow Crescent Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 14221
+},
+{
+"id": 3857,
+"name": "Coal",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 3858,
+"name": "Mithril Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 3859,
+"name": "Steel Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 60
+},
+{
+"id": 3860,
+"name": "Mithril Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 3864,
+"name": "Citrine",
+"vendor_buy_price": null,
+"vendor_sell_price": 800
+},
+{
+"id": 3928,
+"name": "Superior Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 4096,
+"name": "Coarse Gorilla Hair",
+"vendor_buy_price": null,
+"vendor_sell_price": 608
+},
+{
+"id": 4231,
+"name": "Cured Light Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 110
+},
+{
+"id": 4232,
+"name": "Medium Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 4233,
+"name": "Cured Medium Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4234,
+"name": "Heavy Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 4235,
+"name": "Heavy Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4236,
+"name": "Cured Heavy Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 225
+},
+{
+"id": 4237,
+"name": "Handstitched Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 4238,
+"name": "Linen Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4239,
+"name": "Embossed Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 119
+},
+{
+"id": 4240,
+"name": "Woolen Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 4241,
+"name": "Green Woolen Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 450
+},
+{
+"id": 4242,
+"name": "Embossed Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 347
+},
+{
+"id": 4243,
+"name": "Fine Leather Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 461
+},
+{
+"id": 4244,
+"name": "Hillman's Leather Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 723
+},
+{
+"id": 4245,
+"name": "Small Silk Pack",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 4246,
+"name": "Fine Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 208
+},
+{
+"id": 4247,
+"name": "Hillman's Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 1049
+},
+{
+"id": 4248,
+"name": "Dark Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 791
+},
+{
+"id": 4249,
+"name": "Dark Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 703
+},
+{
+"id": 4250,
+"name": "Hillman's Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 705
+},
+{
+"id": 4251,
+"name": "Hillman's Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 1200
+},
+{
+"id": 4252,
+"name": "Dark Leather Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 1457
+},
+{
+"id": 4253,
+"name": "Toughened Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 962
+},
+{
+"id": 4254,
+"name": "Barbaric Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 1071
+},
+{
+"id": 4255,
+"name": "Green Leather Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 2366
+},
+{
+"id": 4256,
+"name": "Guardian Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 3477
+},
+{
+"id": 4257,
+"name": "Green Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1311
+},
+{
+"id": 4258,
+"name": "Guardian Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1592
+},
+{
+"id": 4259,
+"name": "Green Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 1934
+},
+{
+"id": 4260,
+"name": "Guardian Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 2559
+},
+{
+"id": 4262,
+"name": "Gem-studded Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2652
+},
+{
+"id": 4264,
+"name": "Barbaric Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2804
+},
+{
+"id": 4265,
+"name": "Heavy Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 650
+},
+{
+"id": 4289,
+"name": "Salt",
+"vendor_buy_price": 48,
+"vendor_sell_price": 12
+},
+{
+"id": 4291,
+"name": "Silken Thread",
+"vendor_buy_price": 485,
+"vendor_sell_price": 125
+},
+{
+"id": 4304,
+"name": "Thick Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 4305,
+"name": "Bolt of Silk Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 4306,
+"name": "Silk Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 4307,
+"name": "Heavy Linen Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 49
+},
+{
+"id": 4308,
+"name": "Green Linen Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 4309,
+"name": "Handstitched Linen Britches",
+"vendor_buy_price": null,
+"vendor_sell_price": 226
+},
+{
+"id": 4310,
+"name": "Heavy Woolen Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 180
+},
+{
+"id": 4311,
+"name": "Heavy Woolen Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 475
+},
+{
+"id": 4312,
+"name": "Soft-soled Linen Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 237
+},
+{
+"id": 4313,
+"name": "Red Woolen Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 416
+},
+{
+"id": 4314,
+"name": "Double-stitched Woolen Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 553
+},
+{
+"id": 4315,
+"name": "Reinforced Woolen Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 709
+},
+{
+"id": 4316,
+"name": "Heavy Woolen Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 743
+},
+{
+"id": 4317,
+"name": "Phoenix Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 1076
+},
+{
+"id": 4318,
+"name": "Gloves of Meditation",
+"vendor_buy_price": null,
+"vendor_sell_price": 610
+},
+{
+"id": 4319,
+"name": "Azure Silk Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 815
+},
+{
+"id": 4320,
+"name": "Spidersilk Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 866
+},
+{
+"id": 4321,
+"name": "Spider Silk Slippers",
+"vendor_buy_price": null,
+"vendor_sell_price": 1120
+},
+{
+"id": 4322,
+"name": "Enchanter's Cowl",
+"vendor_buy_price": null,
+"vendor_sell_price": 1810
+},
+{
+"id": 4323,
+"name": "Shadow Hood",
+"vendor_buy_price": null,
+"vendor_sell_price": 1999
+},
+{
+"id": 4324,
+"name": "Azure Silk Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 1874
+},
+{
+"id": 4325,
+"name": "Boots of the Enchanter",
+"vendor_buy_price": null,
+"vendor_sell_price": 2272
+},
+{
+"id": 4326,
+"name": "Long Silken Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 2496
+},
+{
+"id": 4327,
+"name": "Icy Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 3788
+},
+{
+"id": 4328,
+"name": "Spider Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1524
+},
+{
+"id": 4329,
+"name": "Star Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2120
+},
+{
+"id": 4330,
+"name": "Stylish Red Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 4331,
+"name": "Phoenix Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 526
+},
+{
+"id": 4332,
+"name": "Bright Yellow Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 4333,
+"name": "Dark Silk Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1200
+},
+{
+"id": 4334,
+"name": "Formal White Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 550
+},
+{
+"id": 4335,
+"name": "Rich Purple Silk Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 4336,
+"name": "Black Swashbuckler's Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 4337,
+"name": "Thick Spider's Silk",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 4338,
+"name": "Mageweave Cloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 4339,
+"name": "Bolt of Mageweave",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 4340,
+"name": "Gray Dye",
+"vendor_buy_price": 340,
+"vendor_sell_price": 87
+},
+{
+"id": 4341,
+"name": "Yellow Dye",
+"vendor_buy_price": 487,
+"vendor_sell_price": 125
+},
+{
+"id": 4342,
+"name": "Purple Dye",
+"vendor_buy_price": 2435,
+"vendor_sell_price": 625
+},
+{
+"id": 4343,
+"name": "Brown Linen Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 4344,
+"name": "Brown Linen Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 11
+},
+{
+"id": 4357,
+"name": "Rough Blasting Powder",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 4358,
+"name": "Rough Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 4359,
+"name": "Handful of Copper Bolts",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 4360,
+"name": "Rough Copper Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 60
+},
+{
+"id": 4361,
+"name": "Copper Tube",
+"vendor_buy_price": null,
+"vendor_sell_price": 120
+},
+{
+"id": 4362,
+"name": "Rough Boomstick",
+"vendor_buy_price": null,
+"vendor_sell_price": 187
+},
+{
+"id": 4363,
+"name": "Copper Modulator",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 4364,
+"name": "Coarse Blasting Powder",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 4365,
+"name": "Coarse Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 4366,
+"name": "Target Dummy",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 4367,
+"name": "Small Seaforium Charge",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 4368,
+"name": "Flying Tiger Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 408
+},
+{
+"id": 4369,
+"name": "Deadly Blunderbuss",
+"vendor_buy_price": null,
+"vendor_sell_price": 1179
+},
+{
+"id": 4370,
+"name": "Large Copper Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 175
+},
+{
+"id": 4371,
+"name": "Bronze Tube",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4372,
+"name": "Lovingly Crafted Boomstick",
+"vendor_buy_price": null,
+"vendor_sell_price": 1800
+},
+{
+"id": 4373,
+"name": "Shadow Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 722
+},
+{
+"id": 4374,
+"name": "Small Bronze Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4375,
+"name": "Whirring Bronze Gizmo",
+"vendor_buy_price": null,
+"vendor_sell_price": 115
+},
+{
+"id": 4376,
+"name": "Flame Deflector",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 4377,
+"name": "Heavy Blasting Powder",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 4378,
+"name": "Heavy Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 350
+},
+{
+"id": 4379,
+"name": "Silver-plated Shotgun",
+"vendor_buy_price": null,
+"vendor_sell_price": 2357
+},
+{
+"id": 4380,
+"name": "Big Bronze Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 4381,
+"name": "Minor Recombobulator",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 4382,
+"name": "Bronze Framework",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 4383,
+"name": "Moonsight Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 3183
+},
+{
+"id": 4384,
+"name": "Explosive Sheep",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 4385,
+"name": "Green Tinted Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 1410
+},
+{
+"id": 4386,
+"name": "Ice Deflector",
+"vendor_buy_price": null,
+"vendor_sell_price": 175
+},
+{
+"id": 4387,
+"name": "Iron Strut",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 4388,
+"name": "Discombobulator Ray",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 4389,
+"name": "Gyrochronatom",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 4390,
+"name": "Iron Grenade",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 4391,
+"name": "Compact Harvest Reaper Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 4000
+},
+{
+"id": 4392,
+"name": "Advanced Target Dummy",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 4393,
+"name": "Craftsman's Monocle",
+"vendor_buy_price": null,
+"vendor_sell_price": 2632
+},
+{
+"id": 4394,
+"name": "Big Iron Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 4395,
+"name": "Goblin Land Mine",
+"vendor_buy_price": null,
+"vendor_sell_price": 1600
+},
+{
+"id": 4396,
+"name": "Mechanical Dragonling",
+"vendor_buy_price": null,
+"vendor_sell_price": 6000
+},
+{
+"id": 4397,
+"name": "Gnomish Cloaking Device",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 4398,
+"name": "Large Seaforium Charge",
+"vendor_buy_price": null,
+"vendor_sell_price": 900
+},
+{
+"id": 4399,
+"name": "Wooden Stock",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 4400,
+"name": "Heavy Stock",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 4401,
+"name": "Mechanical Squirrel Box",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 4402,
+"name": "Small Flame Sac",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 4403,
+"name": "Portable Bronze Mortar",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 4404,
+"name": "Silver Contact",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 4405,
+"name": "Crude Scope",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 4406,
+"name": "Standard Scope",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 4407,
+"name": "Accurate Scope",
+"vendor_buy_price": null,
+"vendor_sell_price": 1200
+},
+{
+"id": 4455,
+"name": "Raptor Hide Harness",
+"vendor_buy_price": null,
+"vendor_sell_price": 3096
+},
+{
+"id": 4456,
+"name": "Raptor Hide Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1553
+},
+{
+"id": 4457,
+"name": "Barbecued Buzzard Wing",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 4461,
+"name": "Raptor Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 208
+},
+{
+"id": 4470,
+"name": "Simple Wood",
+"vendor_buy_price": 36,
+"vendor_sell_price": 9
+},
+{
+"id": 4589,
+"name": "Long Elegant Feather",
+"vendor_buy_price": null,
+"vendor_sell_price": 530
+},
+{
+"id": 4592,
+"name": "Longjaw Mud Snapper",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 4593,
+"name": "Bristle Whisker Catfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 4594,
+"name": "Rockscale Cod",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 4596,
+"name": "Discolored Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 4603,
+"name": "Raw Spotted Yellowtail",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 4611,
+"name": "Blue Pearl",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 4623,
+"name": "Lesser Stoneshield Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 375
+},
+{
+"id": 4625,
+"name": "Firebloom",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 4655,
+"name": "Giant Clam Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 71
+},
+{
+"id": 4852,
+"name": "Flash Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 5051,
+"name": "Dig Rat",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 5081,
+"name": "Kodo Hide Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 5082,
+"name": "Thin Kodo Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 5095,
+"name": "Rainbow Fin Albacore",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 5373,
+"name": "Lucky Charm",
+"vendor_buy_price": null,
+"vendor_sell_price": 72
+},
+{
+"id": 5465,
+"name": "Small Spider Leg",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 5466,
+"name": "Scorpid Stinger",
+"vendor_buy_price": null,
+"vendor_sell_price": 8
+},
+{
+"id": 5467,
+"name": "Kodo Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 7
+},
+{
+"id": 5468,
+"name": "Soft Frenzy Flesh",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 5469,
+"name": "Strider Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 9
+},
+{
+"id": 5470,
+"name": "Thunder Lizard Tail",
+"vendor_buy_price": null,
+"vendor_sell_price": 28
+},
+{
+"id": 5471,
+"name": "Stag Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 5472,
+"name": "Kaldorei Spider Kabob",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 5473,
+"name": "Scorpid Surprise",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 5474,
+"name": "Roasted Kodo Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 9
+},
+{
+"id": 5476,
+"name": "Fillet of Frenzy",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 5477,
+"name": "Strider Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 18
+},
+{
+"id": 5478,
+"name": "Dig Rat Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 70
+},
+{
+"id": 5479,
+"name": "Crispy Lizard Tail",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 5480,
+"name": "Lean Venison",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 5498,
+"name": "Small Lustrous Pearl",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 5500,
+"name": "Iridescent Pearl",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 5503,
+"name": "Clam Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 16
+},
+{
+"id": 5504,
+"name": "Tangy Clam Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 22
+},
+{
+"id": 5507,
+"name": "Ornate Spyglass",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 5525,
+"name": "Boiled Clams",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 5526,
+"name": "Clam Chowder",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 5527,
+"name": "Goblin Deviled Clams",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 5540,
+"name": "Pearl-handled Dagger",
+"vendor_buy_price": null,
+"vendor_sell_price": 2107
+},
+{
+"id": 5541,
+"name": "Iridescent Hammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 3694
+},
+{
+"id": 5542,
+"name": "Pearl-clasped Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 370
+},
+{
+"id": 5631,
+"name": "Rage Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 5633,
+"name": "Great Rage Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 5634,
+"name": "Free Action Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 5635,
+"name": "Sharp Claw",
+"vendor_buy_price": null,
+"vendor_sell_price": 45
+},
+{
+"id": 5637,
+"name": "Large Fang",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 5739,
+"name": "Barbaric Harness",
+"vendor_buy_price": null,
+"vendor_sell_price": 4565
+},
+{
+"id": 5762,
+"name": "Red Linen Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 5763,
+"name": "Red Woolen Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 700
+},
+{
+"id": 5764,
+"name": "Green Silk Pack",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 5765,
+"name": "Black Silk Pack",
+"vendor_buy_price": null,
+"vendor_sell_price": 4000
+},
+{
+"id": 5766,
+"name": "Lesser Wizard's Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 1338
+},
+{
+"id": 5770,
+"name": "Robes of Arcana",
+"vendor_buy_price": null,
+"vendor_sell_price": 1807
+},
+{
+"id": 5780,
+"name": "Murloc Scale Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 260
+},
+{
+"id": 5781,
+"name": "Murloc Scale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 601
+},
+{
+"id": 5782,
+"name": "Thick Murloc Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 3211
+},
+{
+"id": 5783,
+"name": "Murloc Scale Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 2316
+},
+{
+"id": 5784,
+"name": "Slimy Murloc Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 5785,
+"name": "Thick Murloc Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 5957,
+"name": "Handstitched Leather Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 5958,
+"name": "Fine Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 829
+},
+{
+"id": 5961,
+"name": "Dark Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 1089
+},
+{
+"id": 5962,
+"name": "Guardian Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 2794
+},
+{
+"id": 5963,
+"name": "Barbaric Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 3151
+},
+{
+"id": 5964,
+"name": "Barbaric Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2609
+},
+{
+"id": 5965,
+"name": "Guardian Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 2536
+},
+{
+"id": 5966,
+"name": "Guardian Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 2291
+},
+{
+"id": 5996,
+"name": "Elixir of Water Breathing",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 5997,
+"name": "Elixir of Minor Defense",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 6037,
+"name": "Truesilver Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 6038,
+"name": "Giant Clam Scorcho",
+"vendor_buy_price": null,
+"vendor_sell_price": 312
+},
+{
+"id": 6040,
+"name": "Golden Scale Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 2749
+},
+{
+"id": 6041,
+"name": "Steel Weapon Chain",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 6042,
+"name": "Iron Shield Spike",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 6043,
+"name": "Iron Counterweight",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 6048,
+"name": "Shadow Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 6049,
+"name": "Fire Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 170
+},
+{
+"id": 6050,
+"name": "Frost Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 6051,
+"name": "Holy Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 62
+},
+{
+"id": 6052,
+"name": "Nature Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 6149,
+"name": "Greater Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 6214,
+"name": "Heavy Copper Maul",
+"vendor_buy_price": null,
+"vendor_sell_price": 993
+},
+{
+"id": 6217,
+"name": "Copper Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 24
+},
+{
+"id": 6218,
+"name": "Runed Copper Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 24
+},
+{
+"id": 6219,
+"name": "Arclight Spanner",
+"vendor_buy_price": null,
+"vendor_sell_price": 144
+},
+{
+"id": 6238,
+"name": "Brown Linen Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 98
+},
+{
+"id": 6239,
+"name": "Red Linen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 160
+},
+{
+"id": 6240,
+"name": "Blue Linen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 161
+},
+{
+"id": 6241,
+"name": "White Linen Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 99
+},
+{
+"id": 6242,
+"name": "Blue Linen Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 243
+},
+{
+"id": 6260,
+"name": "Blue Dye",
+"vendor_buy_price": 48,
+"vendor_sell_price": 12
+},
+{
+"id": 6261,
+"name": "Orange Dye",
+"vendor_buy_price": 974,
+"vendor_sell_price": 250
+},
+{
+"id": 6263,
+"name": "Blue Overalls",
+"vendor_buy_price": null,
+"vendor_sell_price": 589
+},
+{
+"id": 6264,
+"name": "Greater Adept's Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 884
+},
+{
+"id": 6289,
+"name": "Raw Longjaw Mud Snapper",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6290,
+"name": "Brilliant Smallfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6291,
+"name": "Raw Brilliant Smallfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6303,
+"name": "Raw Slitherskin Mackerel",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6308,
+"name": "Raw Bristle Whisker Catfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 2
+},
+{
+"id": 6316,
+"name": "Loch Frenzy Delight",
+"vendor_buy_price": null,
+"vendor_sell_price": 3
+},
+{
+"id": 6317,
+"name": "Raw Loch Frenzy",
+"vendor_buy_price": null,
+"vendor_sell_price": 2
+},
+{
+"id": 6338,
+"name": "Silver Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 6339,
+"name": "Runed Silver Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 24
+},
+{
+"id": 6350,
+"name": "Rough Bronze Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 493
+},
+{
+"id": 6358,
+"name": "Oily Blackmouth",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 6359,
+"name": "Firefin Snapper",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 6361,
+"name": "Raw Rainbow Fin Albacore",
+"vendor_buy_price": null,
+"vendor_sell_price": 2
+},
+{
+"id": 6362,
+"name": "Raw Rockscale Cod",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 6370,
+"name": "Blackmouth Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 6371,
+"name": "Fire Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 6372,
+"name": "Swim Speed Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 6373,
+"name": "Elixir of Firepower",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 6384,
+"name": "Stylish Blue Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 6385,
+"name": "Stylish Green Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 6450,
+"name": "Silk Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 170
+},
+{
+"id": 6451,
+"name": "Heavy Silk Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 6452,
+"name": "Anti-Venom",
+"vendor_buy_price": null,
+"vendor_sell_price": 28
+},
+{
+"id": 6453,
+"name": "Strong Anti-Venom",
+"vendor_buy_price": null,
+"vendor_sell_price": 62
+},
+{
+"id": 6466,
+"name": "Deviate Scale Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 330
+},
+{
+"id": 6467,
+"name": "Deviate Scale Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 420
+},
+{
+"id": 6468,
+"name": "Deviate Scale Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 658
+},
+{
+"id": 6470,
+"name": "Deviate Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 20
+},
+{
+"id": 6471,
+"name": "Perfect Deviate Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 6522,
+"name": "Deviate Fish",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 6530,
+"name": "Nightcrawlers",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 6533,
+"name": "Aquadynamic Fish Attractor",
+"vendor_buy_price": null,
+"vendor_sell_price": 62
+},
+{
+"id": 6657,
+"name": "Savory Deviate Delight",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 6662,
+"name": "Elixir of Giant Growth",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 6709,
+"name": "Moonglow Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 545
+},
+{
+"id": 6712,
+"name": "Practice Lock",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 6714,
+"name": "Ez-Thro Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 6731,
+"name": "Ironforge Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 871
+},
+{
+"id": 6786,
+"name": "Simple Dress",
+"vendor_buy_price": null,
+"vendor_sell_price": 59
+},
+{
+"id": 6787,
+"name": "White Woolen Dress",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6795,
+"name": "White Swashbuckler's Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 6796,
+"name": "Red Swashbuckler's Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 6836,
+"name": "Dress Shoes",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 6887,
+"name": "Spotted Yellowtail",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 6888,
+"name": "Herb Baked Egg",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 6889,
+"name": "Small Egg",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 6890,
+"name": "Smoked Bear Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 7026,
+"name": "Linen Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 22
+},
+{
+"id": 7046,
+"name": "Azure Silk Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 1494
+},
+{
+"id": 7047,
+"name": "Hands of Darkness",
+"vendor_buy_price": null,
+"vendor_sell_price": 825
+},
+{
+"id": 7048,
+"name": "Azure Silk Hood",
+"vendor_buy_price": null,
+"vendor_sell_price": 1242
+},
+{
+"id": 7049,
+"name": "Truefaith Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 914
+},
+{
+"id": 7050,
+"name": "Silk Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 1665
+},
+{
+"id": 7051,
+"name": "Earthen Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 2696
+},
+{
+"id": 7052,
+"name": "Azure Silk Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1488
+},
+{
+"id": 7053,
+"name": "Azure Silk Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 2240
+},
+{
+"id": 7054,
+"name": "Robe of Power",
+"vendor_buy_price": null,
+"vendor_sell_price": 4701
+},
+{
+"id": 7055,
+"name": "Crimson Silk Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1504
+},
+{
+"id": 7056,
+"name": "Crimson Silk Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 2314
+},
+{
+"id": 7057,
+"name": "Green Silken Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2323
+},
+{
+"id": 7058,
+"name": "Crimson Silk Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 2827
+},
+{
+"id": 7059,
+"name": "Crimson Silk Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2781
+},
+{
+"id": 7060,
+"name": "Azure Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2791
+},
+{
+"id": 7061,
+"name": "Earthen Silk Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2017
+},
+{
+"id": 7062,
+"name": "Crimson Silk Pantaloons",
+"vendor_buy_price": null,
+"vendor_sell_price": 4050
+},
+{
+"id": 7063,
+"name": "Crimson Silk Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 4741
+},
+{
+"id": 7064,
+"name": "Crimson Silk Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 2569
+},
+{
+"id": 7065,
+"name": "Green Silk Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 2398
+},
+{
+"id": 7067,
+"name": "Elemental Earth",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7068,
+"name": "Elemental Fire",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7069,
+"name": "Elemental Air",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7070,
+"name": "Elemental Water",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7071,
+"name": "Iron Buckle",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 7072,
+"name": "Naga Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 7075,
+"name": "Core of Earth",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7076,
+"name": "Essence of Earth",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7077,
+"name": "Heart of Fire",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7078,
+"name": "Essence of Fire",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7079,
+"name": "Globe of Water",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7080,
+"name": "Essence of Water",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7081,
+"name": "Breath of Wind",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7082,
+"name": "Essence of Air",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7148,
+"name": "Goblin Jumper Cables",
+"vendor_buy_price": null,
+"vendor_sell_price": 21
+},
+{
+"id": 7166,
+"name": "Copper Dagger",
+"vendor_buy_price": null,
+"vendor_sell_price": 194
+},
+{
+"id": 7189,
+"name": "Goblin Rocket Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 4712
+},
+{
+"id": 7191,
+"name": "Fused Wiring",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 7276,
+"name": "Handstitched Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 34
+},
+{
+"id": 7277,
+"name": "Handstitched Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 28
+},
+{
+"id": 7278,
+"name": "Light Leather Quiver",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 7279,
+"name": "Small Leather Ammo Pouch",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 7280,
+"name": "Rugged Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 162
+},
+{
+"id": 7281,
+"name": "Light Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 142
+},
+{
+"id": 7282,
+"name": "Light Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 599
+},
+{
+"id": 7283,
+"name": "Black Whelp Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 415
+},
+{
+"id": 7284,
+"name": "Red Whelp Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 586
+},
+{
+"id": 7285,
+"name": "Nimble Leather Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 589
+},
+{
+"id": 7286,
+"name": "Black Whelp Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 7287,
+"name": "Red Whelp Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 7348,
+"name": "Fletcher's Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 829
+},
+{
+"id": 7349,
+"name": "Herbalist's Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 861
+},
+{
+"id": 7352,
+"name": "Earthen Leather Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 1306
+},
+{
+"id": 7358,
+"name": "Pilferer's Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 885
+},
+{
+"id": 7359,
+"name": "Heavy Earthen Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 978
+},
+{
+"id": 7371,
+"name": "Heavy Quiver",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 7372,
+"name": "Heavy Leather Ammo Pouch",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 7373,
+"name": "Dusky Leather Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 3097
+},
+{
+"id": 7374,
+"name": "Dusky Leather Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 3760
+},
+{
+"id": 7375,
+"name": "Green Whelp Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 3774
+},
+{
+"id": 7377,
+"name": "Frost Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 2269
+},
+{
+"id": 7378,
+"name": "Dusky Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 2146
+},
+{
+"id": 7386,
+"name": "Green Whelp Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 2387
+},
+{
+"id": 7387,
+"name": "Dusky Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2587
+},
+{
+"id": 7390,
+"name": "Dusky Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 4237
+},
+{
+"id": 7391,
+"name": "Swift Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 4253
+},
+{
+"id": 7392,
+"name": "Green Whelp Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 7506,
+"name": "Gnomish Universal Remote",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 7676,
+"name": "Thistle Tea",
+"vendor_buy_price": null,
+"vendor_sell_price": 30
+},
+{
+"id": 7909,
+"name": "Aquamarine",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 7910,
+"name": "Star Ruby",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 7911,
+"name": "Truesilver Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 7912,
+"name": "Solid Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 7913,
+"name": "Barbaric Iron Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 7914,
+"name": "Barbaric Iron Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 3331
+},
+{
+"id": 7915,
+"name": "Barbaric Iron Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 3337
+},
+{
+"id": 7916,
+"name": "Barbaric Iron Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 3700
+},
+{
+"id": 7917,
+"name": "Barbaric Iron Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 2711
+},
+{
+"id": 7918,
+"name": "Heavy Mithril Shoulder",
+"vendor_buy_price": null,
+"vendor_sell_price": 8796
+},
+{
+"id": 7919,
+"name": "Heavy Mithril Gauntlet",
+"vendor_buy_price": null,
+"vendor_sell_price": 5930
+},
+{
+"id": 7920,
+"name": "Mithril Scale Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 8053
+},
+{
+"id": 7921,
+"name": "Heavy Mithril Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 11876
+},
+{
+"id": 7922,
+"name": "Steel Plate Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 8304
+},
+{
+"id": 7924,
+"name": "Mithril Scale Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 4103
+},
+{
+"id": 7926,
+"name": "Ornate Mithril Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 11250
+},
+{
+"id": 7927,
+"name": "Ornate Mithril Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 5678
+},
+{
+"id": 7928,
+"name": "Ornate Mithril Shoulder",
+"vendor_buy_price": null,
+"vendor_sell_price": 8484
+},
+{
+"id": 7929,
+"name": "Orcish War Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 7739
+},
+{
+"id": 7930,
+"name": "Heavy Mithril Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 12330
+},
+{
+"id": 7931,
+"name": "Mithril Coif",
+"vendor_buy_price": null,
+"vendor_sell_price": 7955
+},
+{
+"id": 7932,
+"name": "Mithril Scale Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 8662
+},
+{
+"id": 7933,
+"name": "Heavy Mithril Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 10077
+},
+{
+"id": 7934,
+"name": "Heavy Mithril Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 10114
+},
+{
+"id": 7935,
+"name": "Ornate Mithril Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 14645
+},
+{
+"id": 7936,
+"name": "Ornate Mithril Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 11771
+},
+{
+"id": 7937,
+"name": "Ornate Mithril Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 11813
+},
+{
+"id": 7938,
+"name": "Truesilver Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 7090
+},
+{
+"id": 7939,
+"name": "Truesilver Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 19074
+},
+{
+"id": 7941,
+"name": "Heavy Mithril Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 12520
+},
+{
+"id": 7942,
+"name": "Blue Glittering Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 14659
+},
+{
+"id": 7943,
+"name": "Wicked Mithril Blade",
+"vendor_buy_price": null,
+"vendor_sell_price": 15892
+},
+{
+"id": 7944,
+"name": "Dazzling Mithril Rapier",
+"vendor_buy_price": null,
+"vendor_sell_price": 20092
+},
+{
+"id": 7945,
+"name": "Big Black Mace",
+"vendor_buy_price": null,
+"vendor_sell_price": 17291
+},
+{
+"id": 7946,
+"name": "Runed Mithril Hammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 21661
+},
+{
+"id": 7947,
+"name": "Ebon Shiv",
+"vendor_buy_price": null,
+"vendor_sell_price": 24892
+},
+{
+"id": 7954,
+"name": "The Shatterer",
+"vendor_buy_price": null,
+"vendor_sell_price": 23160
+},
+{
+"id": 7955,
+"name": "Copper Claymore",
+"vendor_buy_price": null,
+"vendor_sell_price": 241
+},
+{
+"id": 7956,
+"name": "Bronze Warhammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 3241
+},
+{
+"id": 7957,
+"name": "Bronze Greatsword",
+"vendor_buy_price": null,
+"vendor_sell_price": 3676
+},
+{
+"id": 7958,
+"name": "Bronze Battle Axe",
+"vendor_buy_price": null,
+"vendor_sell_price": 4059
+},
+{
+"id": 7959,
+"name": "Blight",
+"vendor_buy_price": null,
+"vendor_sell_price": 33858
+},
+{
+"id": 7960,
+"name": "Truesilver Champion",
+"vendor_buy_price": null,
+"vendor_sell_price": 38548
+},
+{
+"id": 7961,
+"name": "Phantom Blade",
+"vendor_buy_price": null,
+"vendor_sell_price": 25508
+},
+{
+"id": 7963,
+"name": "Steel Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 6488
+},
+{
+"id": 7964,
+"name": "Solid Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 7965,
+"name": "Solid Weightstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 7966,
+"name": "Solid Grinding Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 7967,
+"name": "Mithril Shield Spike",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 7969,
+"name": "Mithril Spurs",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 7971,
+"name": "Black Pearl",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 7972,
+"name": "Ichor of Undeath",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 7974,
+"name": "Zesty Clam Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 8067,
+"name": "Crafted Light Shot",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 8068,
+"name": "Crafted Heavy Shot",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 8069,
+"name": "Crafted Solid Shot",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 8150,
+"name": "Deeprock Salt",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 8151,
+"name": "Flask of Mojo",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 8152,
+"name": "Flask of Big Mojo",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8153,
+"name": "Wildvine",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 8154,
+"name": "Scorpid Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 8165,
+"name": "Worn Dragonscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8167,
+"name": "Turtle Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 8169,
+"name": "Thick Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8170,
+"name": "Rugged Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8171,
+"name": "Rugged Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8172,
+"name": "Cured Thick Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 8173,
+"name": "Thick Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 8174,
+"name": "Comfortable Leather Hat",
+"vendor_buy_price": null,
+"vendor_sell_price": 4957
+},
+{
+"id": 8175,
+"name": "Nightscape Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 5971
+},
+{
+"id": 8176,
+"name": "Nightscape Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 4495
+},
+{
+"id": 8185,
+"name": "Turtle Scale Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 10952
+},
+{
+"id": 8187,
+"name": "Turtle Scale Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 3477
+},
+{
+"id": 8189,
+"name": "Turtle Scale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 7567
+},
+{
+"id": 8191,
+"name": "Turtle Scale Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 7780
+},
+{
+"id": 8192,
+"name": "Nightscape Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 4782
+},
+{
+"id": 8193,
+"name": "Nightscape Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 8708
+},
+{
+"id": 8197,
+"name": "Nightscape Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 7158
+},
+{
+"id": 8198,
+"name": "Turtle Scale Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 4013
+},
+{
+"id": 8200,
+"name": "Big Voodoo Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 7275
+},
+{
+"id": 8201,
+"name": "Big Voodoo Mask",
+"vendor_buy_price": null,
+"vendor_sell_price": 5350
+},
+{
+"id": 8202,
+"name": "Big Voodoo Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 9022
+},
+{
+"id": 8203,
+"name": "Tough Scorpid Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 8628
+},
+{
+"id": 8204,
+"name": "Tough Scorpid Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 4676
+},
+{
+"id": 8205,
+"name": "Tough Scorpid Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 4346
+},
+{
+"id": 8206,
+"name": "Tough Scorpid Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 12704
+},
+{
+"id": 8207,
+"name": "Tough Scorpid Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 8978
+},
+{
+"id": 8208,
+"name": "Tough Scorpid Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 10272
+},
+{
+"id": 8209,
+"name": "Tough Scorpid Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 8375
+},
+{
+"id": 8210,
+"name": "Wild Leather Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 5537
+},
+{
+"id": 8211,
+"name": "Wild Leather Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 8002
+},
+{
+"id": 8212,
+"name": "Wild Leather Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 11585
+},
+{
+"id": 8213,
+"name": "Wild Leather Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 8150
+},
+{
+"id": 8214,
+"name": "Wild Leather Helmet",
+"vendor_buy_price": null,
+"vendor_sell_price": 6230
+},
+{
+"id": 8215,
+"name": "Wild Leather Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 7213
+},
+{
+"id": 8216,
+"name": "Big Voodoo Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 6323
+},
+{
+"id": 8217,
+"name": "Quickdraw Quiver",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 8218,
+"name": "Thick Leather Ammo Pouch",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 8343,
+"name": "Heavy Silken Thread",
+"vendor_buy_price": 1938,
+"vendor_sell_price": 500
+},
+{
+"id": 8345,
+"name": "Wolfshead Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 7421
+},
+{
+"id": 8346,
+"name": "Gauntlets of the Sea",
+"vendor_buy_price": null,
+"vendor_sell_price": 5363
+},
+{
+"id": 8347,
+"name": "Dragonscale Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 5980
+},
+{
+"id": 8348,
+"name": "Helm of Fire",
+"vendor_buy_price": null,
+"vendor_sell_price": 10819
+},
+{
+"id": 8349,
+"name": "Feathered Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 14478
+},
+{
+"id": 8364,
+"name": "Mithril Head Trout",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 8365,
+"name": "Raw Mithril Head Trout",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 8367,
+"name": "Dragonscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 18455
+},
+{
+"id": 8431,
+"name": "Spool of Light Chartreuse Silk Thread",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 8544,
+"name": "Mageweave Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 340
+},
+{
+"id": 8545,
+"name": "Heavy Mageweave Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 800
+},
+{
+"id": 8831,
+"name": "Purple Lotus",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 8836,
+"name": "Arthas' Tears",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 8838,
+"name": "Sungrass",
+"vendor_buy_price": null,
+"vendor_sell_price": 60
+},
+{
+"id": 8839,
+"name": "Blindweed",
+"vendor_buy_price": null,
+"vendor_sell_price": 375
+},
+{
+"id": 8845,
+"name": "Ghost Mushroom",
+"vendor_buy_price": null,
+"vendor_sell_price": 375
+},
+{
+"id": 8846,
+"name": "Gromsblood",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 8925,
+"name": "Crystal Vial",
+"vendor_buy_price": 483,
+"vendor_sell_price": 125
+},
+{
+"id": 8949,
+"name": "Elixir of Agility",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 8951,
+"name": "Elixir of Greater Defense",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 8956,
+"name": "Oil of Immolation",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 9030,
+"name": "Restorative Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 9036,
+"name": "Magic Resistance Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 9060,
+"name": "Inlaid Mithril Cylinder",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 9061,
+"name": "Goblin Rocket Fuel",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 9088,
+"name": "Gift of Arthas",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 9144,
+"name": "Wildvine Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 9149,
+"name": "Philosopher's Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 9154,
+"name": "Elixir of Detect Undead",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 9155,
+"name": "Arcane Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 9172,
+"name": "Invisibility Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 9179,
+"name": "Elixir of Greater Intellect",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 9187,
+"name": "Elixir of Greater Agility",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 9197,
+"name": "Elixir of Dream Vision",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 9206,
+"name": "Elixir of Giants",
+"vendor_buy_price": null,
+"vendor_sell_price": 700
+},
+{
+"id": 9210,
+"name": "Ghost Dye",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 9224,
+"name": "Elixir of Demonslaying",
+"vendor_buy_price": null,
+"vendor_sell_price": 700
+},
+{
+"id": 9233,
+"name": "Elixir of Detect Demon",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 9260,
+"name": "Volatile Rum",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 9262,
+"name": "Black Vitriol",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 9264,
+"name": "Elixir of Shadow Power",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 9312,
+"name": "Blue Firework",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 9313,
+"name": "Green Firework",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 9318,
+"name": "Red Firework",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 9366,
+"name": "Golden Scale Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 3689
+},
+{
+"id": 9998,
+"name": "Black Mageweave Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 4815
+},
+{
+"id": 9999,
+"name": "Black Mageweave Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 4833
+},
+{
+"id": 10001,
+"name": "Black Mageweave Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 5257
+},
+{
+"id": 10002,
+"name": "Shadoweave Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 5276
+},
+{
+"id": 10003,
+"name": "Black Mageweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 2859
+},
+{
+"id": 10004,
+"name": "Shadoweave Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 5738
+},
+{
+"id": 10007,
+"name": "Red Mageweave Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 5800
+},
+{
+"id": 10008,
+"name": "White Bandit Mask",
+"vendor_buy_price": null,
+"vendor_sell_price": 4365
+},
+{
+"id": 10009,
+"name": "Red Mageweave Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 5284
+},
+{
+"id": 10018,
+"name": "Red Mageweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 3275
+},
+{
+"id": 10019,
+"name": "Dreamweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 3944
+},
+{
+"id": 10021,
+"name": "Dreamweave Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 7946
+},
+{
+"id": 10023,
+"name": "Shadoweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 3334
+},
+{
+"id": 10024,
+"name": "Black Mageweave Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 5421
+},
+{
+"id": 10025,
+"name": "Shadoweave Mask",
+"vendor_buy_price": null,
+"vendor_sell_price": 6790
+},
+{
+"id": 10026,
+"name": "Black Mageweave Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 5459
+},
+{
+"id": 10027,
+"name": "Black Mageweave Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 5479
+},
+{
+"id": 10028,
+"name": "Shadoweave Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 5938
+},
+{
+"id": 10029,
+"name": "Red Mageweave Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 5391
+},
+{
+"id": 10030,
+"name": "Admiral's Hat",
+"vendor_buy_price": null,
+"vendor_sell_price": 6007
+},
+{
+"id": 10031,
+"name": "Shadoweave Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 6030
+},
+{
+"id": 10033,
+"name": "Red Mageweave Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 6075
+},
+{
+"id": 10034,
+"name": "Tuxedo Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 10035,
+"name": "Tuxedo Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 1735
+},
+{
+"id": 10036,
+"name": "Tuxedo Jacket",
+"vendor_buy_price": null,
+"vendor_sell_price": 1741
+},
+{
+"id": 10040,
+"name": "White Wedding Dress",
+"vendor_buy_price": null,
+"vendor_sell_price": 1767
+},
+{
+"id": 10041,
+"name": "Dreamweave Circlet",
+"vendor_buy_price": null,
+"vendor_sell_price": 8593
+},
+{
+"id": 10042,
+"name": "Cindercloth Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 6644
+},
+{
+"id": 10044,
+"name": "Cindercloth Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 6765
+},
+{
+"id": 10045,
+"name": "Simple Linen Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 23
+},
+{
+"id": 10046,
+"name": "Simple Linen Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 32
+},
+{
+"id": 10047,
+"name": "Simple Kilt",
+"vendor_buy_price": null,
+"vendor_sell_price": 274
+},
+{
+"id": 10048,
+"name": "Colorful Kilt",
+"vendor_buy_price": null,
+"vendor_sell_price": 935
+},
+{
+"id": 10050,
+"name": "Mageweave Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 10051,
+"name": "Red Mageweave Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 10052,
+"name": "Orange Martial Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 10053,
+"name": "Simple Black Dress",
+"vendor_buy_price": null,
+"vendor_sell_price": 4499
+},
+{
+"id": 10054,
+"name": "Lavender Mageweave Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 10055,
+"name": "Pink Mageweave Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 10056,
+"name": "Orange Mageweave Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 10285,
+"name": "Shadow Silk",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 10286,
+"name": "Heart of the Wild",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 10290,
+"name": "Pink Dye",
+"vendor_buy_price": 2436,
+"vendor_sell_price": 625
+},
+{
+"id": 10421,
+"name": "Rough Copper Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 32
+},
+{
+"id": 10423,
+"name": "Silvered Bronze Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 2842
+},
+{
+"id": 10498,
+"name": "Gyromatic Micro-Adjustor",
+"vendor_buy_price": null,
+"vendor_sell_price": 16
+},
+{
+"id": 10499,
+"name": "Bright-Eye Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 2105
+},
+{
+"id": 10500,
+"name": "Fire Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 3478
+},
+{
+"id": 10501,
+"name": "Catseye Ultra Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 4398
+},
+{
+"id": 10502,
+"name": "Spellpower Goggles Xtreme",
+"vendor_buy_price": null,
+"vendor_sell_price": 4088
+},
+{
+"id": 10503,
+"name": "Rose Colored Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 5169
+},
+{
+"id": 10504,
+"name": "Green Lens",
+"vendor_buy_price": null,
+"vendor_sell_price": 7770
+},
+{
+"id": 10505,
+"name": "Solid Blasting Powder",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 10506,
+"name": "Deepdive Helmet",
+"vendor_buy_price": null,
+"vendor_sell_price": 5227
+},
+{
+"id": 10507,
+"name": "Solid Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 350
+},
+{
+"id": 10508,
+"name": "Mithril Blunderbuss",
+"vendor_buy_price": null,
+"vendor_sell_price": 8959
+},
+{
+"id": 10510,
+"name": "Mithril Heavy-bore Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 11369
+},
+{
+"id": 10512,
+"name": "Hi-Impact Mithril Slugs",
+"vendor_buy_price": null,
+"vendor_sell_price": 2
+},
+{
+"id": 10513,
+"name": "Mithril Gyro-Shot",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 10514,
+"name": "Mithril Frag Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10518,
+"name": "Parachute Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 4696
+},
+{
+"id": 10542,
+"name": "Goblin Mining Helmet",
+"vendor_buy_price": null,
+"vendor_sell_price": 5255
+},
+{
+"id": 10543,
+"name": "Goblin Construction Helmet",
+"vendor_buy_price": null,
+"vendor_sell_price": 3517
+},
+{
+"id": 10545,
+"name": "Gnomish Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 3929
+},
+{
+"id": 10546,
+"name": "Deadly Scope",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 10548,
+"name": "Sniper Scope",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 10558,
+"name": "Gold Power Core",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 10559,
+"name": "Mithril Tube",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10560,
+"name": "Unstable Trigger",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 10561,
+"name": "Mithril Casing",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 10562,
+"name": "Hi-Explosive Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10576,
+"name": "Mithril Mechanical Dragonling",
+"vendor_buy_price": null,
+"vendor_sell_price": 6000
+},
+{
+"id": 10577,
+"name": "Goblin Mortar",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 10586,
+"name": "The Big One",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10587,
+"name": "Goblin Bomb Dispenser",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 10588,
+"name": "Goblin Rocket Helmet",
+"vendor_buy_price": null,
+"vendor_sell_price": 5834
+},
+{
+"id": 10592,
+"name": "Catseye Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 10620,
+"name": "Thorium Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 10644,
+"name": "Recipe: Goblin Rocket Fuel",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 10645,
+"name": "Gnomish Death Ray",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10646,
+"name": "Goblin Sapper Charge",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 10647,
+"name": "Engineer's Ink",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 10648,
+"name": "Common Parchment",
+"vendor_buy_price": null,
+"vendor_sell_price": 31
+},
+{
+"id": 10713,
+"name": "Plans: Inlaid Mithril Cylinder",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 10716,
+"name": "Gnomish Shrink Ray",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10720,
+"name": "Gnomish Net-o-Matic Projector",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 10721,
+"name": "Gnomish Harm Prevention Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 3317
+},
+{
+"id": 10724,
+"name": "Gnomish Rocket Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 4697
+},
+{
+"id": 10725,
+"name": "Gnomish Battle Chicken",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 10726,
+"name": "Gnomish Mind Control Cap",
+"vendor_buy_price": null,
+"vendor_sell_price": 5520
+},
+{
+"id": 10727,
+"name": "Goblin Dragon Gun",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 10841,
+"name": "Goldthorn Tea",
+"vendor_buy_price": null,
+"vendor_sell_price": 85
+},
+{
+"id": 10938,
+"name": "Lesser Magic Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 10939,
+"name": "Greater Magic Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 10940,
+"name": "Strange Dust",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11040,
+"name": "Morrowgrain",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 11082,
+"name": "Greater Astral Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11083,
+"name": "Soul Dust",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11128,
+"name": "Golden Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 11130,
+"name": "Runed Golden Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 11134,
+"name": "Lesser Mystic Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11135,
+"name": "Greater Mystic Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11137,
+"name": "Vision Dust",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11144,
+"name": "Truesilver Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 11145,
+"name": "Runed Truesilver Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 11176,
+"name": "Dream Dust",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11287,
+"name": "Lesser Magic Wand",
+"vendor_buy_price": null,
+"vendor_sell_price": 508
+},
+{
+"id": 11288,
+"name": "Greater Magic Wand",
+"vendor_buy_price": null,
+"vendor_sell_price": 1535
+},
+{
+"id": 11289,
+"name": "Lesser Mystic Wand",
+"vendor_buy_price": null,
+"vendor_sell_price": 3581
+},
+{
+"id": 11290,
+"name": "Greater Mystic Wand",
+"vendor_buy_price": null,
+"vendor_sell_price": 5263
+},
+{
+"id": 11291,
+"name": "Star Wood",
+"vendor_buy_price": 4422,
+"vendor_sell_price": 1125
+},
+{
+"id": 11370,
+"name": "Dark Iron Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 11371,
+"name": "Dark Iron Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 11382,
+"name": "Blood of the Mountain",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 11590,
+"name": "Mechanical Repair Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 11604,
+"name": "Dark Iron Plate",
+"vendor_buy_price": null,
+"vendor_sell_price": 34000
+},
+{
+"id": 11605,
+"name": "Dark Iron Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 18822
+},
+{
+"id": 11606,
+"name": "Dark Iron Mail",
+"vendor_buy_price": null,
+"vendor_sell_price": 19256
+},
+{
+"id": 11607,
+"name": "Dark Iron Sunderer",
+"vendor_buy_price": null,
+"vendor_sell_price": 51225
+},
+{
+"id": 11608,
+"name": "Dark Iron Pulverizer",
+"vendor_buy_price": null,
+"vendor_sell_price": 45760
+},
+{
+"id": 11754,
+"name": "Black Diamond",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 11811,
+"name": "Smoking Heart of the Mountain",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 11825,
+"name": "Pet Bombling",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 11826,
+"name": "Lil' Smoky",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 12037,
+"name": "Mystery Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 87
+},
+{
+"id": 12184,
+"name": "Raptor Flesh",
+"vendor_buy_price": null,
+"vendor_sell_price": 87
+},
+{
+"id": 12190,
+"name": "Dreamless Sleep Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 12202,
+"name": "Tiger Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 87
+},
+{
+"id": 12203,
+"name": "Red Wolf Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 87
+},
+{
+"id": 12204,
+"name": "Heavy Kodo Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 112
+},
+{
+"id": 12205,
+"name": "White Spider Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 112
+},
+{
+"id": 12206,
+"name": "Tender Crab Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 112
+},
+{
+"id": 12207,
+"name": "Giant Egg",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 12208,
+"name": "Tender Wolf Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 12209,
+"name": "Lean Wolf Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 95
+},
+{
+"id": 12210,
+"name": "Roast Raptor",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12212,
+"name": "Jungle Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12213,
+"name": "Carrion Surprise",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12214,
+"name": "Mystery Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12215,
+"name": "Heavy Kodo Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12216,
+"name": "Spiced Chili Crab",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12217,
+"name": "Dragonbreath Chili",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12218,
+"name": "Monster Omelet",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 12223,
+"name": "Meaty Bat Wing",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 12224,
+"name": "Crispy Bat Wing",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 12259,
+"name": "Glinting Steel Dagger",
+"vendor_buy_price": null,
+"vendor_sell_price": 8072
+},
+{
+"id": 12260,
+"name": "Searing Golden Blade",
+"vendor_buy_price": null,
+"vendor_sell_price": 10395
+},
+{
+"id": 12359,
+"name": "Thorium Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 12360,
+"name": "Arcanite Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 12361,
+"name": "Blue Sapphire",
+"vendor_buy_price": null,
+"vendor_sell_price": 7000
+},
+{
+"id": 12363,
+"name": "Arcane Crystal",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 12364,
+"name": "Huge Emerald",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 12365,
+"name": "Dense Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 12404,
+"name": "Dense Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 12405,
+"name": "Thorium Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 16170
+},
+{
+"id": 12406,
+"name": "Thorium Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 8160
+},
+{
+"id": 12408,
+"name": "Thorium Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 8797
+},
+{
+"id": 12409,
+"name": "Thorium Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 18054
+},
+{
+"id": 12410,
+"name": "Thorium Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 18117
+},
+{
+"id": 12414,
+"name": "Thorium Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 30408
+},
+{
+"id": 12415,
+"name": "Radiant Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 17003
+},
+{
+"id": 12416,
+"name": "Radiant Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 7596
+},
+{
+"id": 12417,
+"name": "Radiant Circlet",
+"vendor_buy_price": null,
+"vendor_sell_price": 17034
+},
+{
+"id": 12418,
+"name": "Radiant Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 10242
+},
+{
+"id": 12419,
+"name": "Radiant Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 16421
+},
+{
+"id": 12420,
+"name": "Radiant Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 24462
+},
+{
+"id": 12422,
+"name": "Imperial Plate Chest",
+"vendor_buy_price": null,
+"vendor_sell_price": 28357
+},
+{
+"id": 12424,
+"name": "Imperial Plate Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 9738
+},
+{
+"id": 12425,
+"name": "Imperial Plate Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 10638
+},
+{
+"id": 12426,
+"name": "Imperial Plate Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 21069
+},
+{
+"id": 12427,
+"name": "Imperial Plate Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 21145
+},
+{
+"id": 12428,
+"name": "Imperial Plate Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 15103
+},
+{
+"id": 12429,
+"name": "Imperial Plate Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 30289
+},
+{
+"id": 12607,
+"name": "Brilliant Chromatic Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 8048
+},
+{
+"id": 12610,
+"name": "Runic Plate Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 21392
+},
+{
+"id": 12611,
+"name": "Runic Plate Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 21473
+},
+{
+"id": 12612,
+"name": "Runic Plate Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 21854
+},
+{
+"id": 12613,
+"name": "Runic Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 29704
+},
+{
+"id": 12614,
+"name": "Runic Plate Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 29815
+},
+{
+"id": 12618,
+"name": "Enchanted Thorium Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 37759
+},
+{
+"id": 12619,
+"name": "Enchanted Thorium Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 37893
+},
+{
+"id": 12620,
+"name": "Enchanted Thorium Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 28084
+},
+{
+"id": 12624,
+"name": "Wildthorn Mail",
+"vendor_buy_price": null,
+"vendor_sell_price": 20642
+},
+{
+"id": 12625,
+"name": "Dawnbringer Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 22847
+},
+{
+"id": 12628,
+"name": "Demon Forged Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 29121
+},
+{
+"id": 12631,
+"name": "Fiery Plate Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 15698
+},
+{
+"id": 12632,
+"name": "Storm Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 14099
+},
+{
+"id": 12633,
+"name": "Whitesoul Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 25955
+},
+{
+"id": 12636,
+"name": "Helm of the Great Chief",
+"vendor_buy_price": null,
+"vendor_sell_price": 23452
+},
+{
+"id": 12639,
+"name": "Stronghold Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 25061
+},
+{
+"id": 12640,
+"name": "Lionheart Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 36930
+},
+{
+"id": 12641,
+"name": "Invulnerable Mail",
+"vendor_buy_price": null,
+"vendor_sell_price": 39455
+},
+{
+"id": 12643,
+"name": "Dense Weightstone",
+"vendor_buy_price": null,
+"vendor_sell_price": 75
+},
+{
+"id": 12644,
+"name": "Dense Grinding Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 12645,
+"name": "Thorium Shield Spike",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 12655,
+"name": "Enchanted Thorium Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 12662,
+"name": "Demonic Rune",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 12753,
+"name": "Skin of Shadow",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 12773,
+"name": "Ornate Thorium Handaxe",
+"vendor_buy_price": null,
+"vendor_sell_price": 33080
+},
+{
+"id": 12774,
+"name": "Dawn's Edge",
+"vendor_buy_price": null,
+"vendor_sell_price": 36044
+},
+{
+"id": 12775,
+"name": "Huge Thorium Battleaxe",
+"vendor_buy_price": null,
+"vendor_sell_price": 39949
+},
+{
+"id": 12776,
+"name": "Enchanted Battlehammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 48125
+},
+{
+"id": 12777,
+"name": "Blazing Rapier",
+"vendor_buy_price": null,
+"vendor_sell_price": 38648
+},
+{
+"id": 12781,
+"name": "Serenity",
+"vendor_buy_price": null,
+"vendor_sell_price": 42721
+},
+{
+"id": 12782,
+"name": "Corruption",
+"vendor_buy_price": null,
+"vendor_sell_price": 56808
+},
+{
+"id": 12783,
+"name": "Heartseeker",
+"vendor_buy_price": null,
+"vendor_sell_price": 52397
+},
+{
+"id": 12784,
+"name": "Arcanite Reaper",
+"vendor_buy_price": null,
+"vendor_sell_price": 65736
+},
+{
+"id": 12790,
+"name": "Arcanite Champion",
+"vendor_buy_price": null,
+"vendor_sell_price": 67161
+},
+{
+"id": 12792,
+"name": "Volcanic Hammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 39255
+},
+{
+"id": 12794,
+"name": "Masterwork Stormhammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 50676
+},
+{
+"id": 12796,
+"name": "Hammer of the Titans",
+"vendor_buy_price": null,
+"vendor_sell_price": 63825
+},
+{
+"id": 12797,
+"name": "Frostguard",
+"vendor_buy_price": null,
+"vendor_sell_price": 51252
+},
+{
+"id": 12798,
+"name": "Annihilator",
+"vendor_buy_price": null,
+"vendor_sell_price": 51438
+},
+{
+"id": 12799,
+"name": "Large Opal",
+"vendor_buy_price": null,
+"vendor_sell_price": 7000
+},
+{
+"id": 12800,
+"name": "Azerothian Diamond",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 12803,
+"name": "Living Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 12804,
+"name": "Powerful Mojo",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 12808,
+"name": "Essence of Undeath",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 12809,
+"name": "Guardian Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 12810,
+"name": "Enchanted Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 12811,
+"name": "Righteous Orb",
+"vendor_buy_price": null,
+"vendor_sell_price": 20000
+},
+{
+"id": 13422,
+"name": "Stonescale Eel",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 13423,
+"name": "Stonescale Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 13442,
+"name": "Mighty Rage Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 13443,
+"name": "Superior Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 13444,
+"name": "Major Mana Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 13445,
+"name": "Elixir of Superior Defense",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 13446,
+"name": "Major Healing Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 13447,
+"name": "Elixir of the Sages",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13452,
+"name": "Elixir of the Mongoose",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13453,
+"name": "Elixir of Brute Force",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13454,
+"name": "Greater Arcane Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13455,
+"name": "Greater Stoneshield Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13456,
+"name": "Greater Frost Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13457,
+"name": "Greater Fire Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13458,
+"name": "Greater Nature Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13459,
+"name": "Greater Shadow Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13461,
+"name": "Greater Arcane Protection Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13462,
+"name": "Purification Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 13463,
+"name": "Dreamfoil",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 13464,
+"name": "Golden Sansam",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 13465,
+"name": "Mountain Silversage",
+"vendor_buy_price": null,
+"vendor_sell_price": 150
+},
+{
+"id": 13466,
+"name": "Plaguebloom",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 13467,
+"name": "Icecap",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 13468,
+"name": "Black Lotus",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 13506,
+"name": "Potion of Petrification",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13510,
+"name": "Flask of the Titans",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13511,
+"name": "Flask of Distilled Wisdom",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13512,
+"name": "Flask of Supreme Power",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13513,
+"name": "Flask of Chromatic Resistance",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 13754,
+"name": "Raw Glossy Mightfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 13755,
+"name": "Winter Squid",
+"vendor_buy_price": null,
+"vendor_sell_price": 7
+},
+{
+"id": 13756,
+"name": "Raw Summer Bass",
+"vendor_buy_price": null,
+"vendor_sell_price": 9
+},
+{
+"id": 13758,
+"name": "Raw Redgill",
+"vendor_buy_price": null,
+"vendor_sell_price": 4
+},
+{
+"id": 13759,
+"name": "Raw Nightfin Snapper",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 13760,
+"name": "Raw Sunscale Salmon",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 13851,
+"name": "Hot Wolf Ribs",
+"vendor_buy_price": null,
+"vendor_sell_price": 312
+},
+{
+"id": 13856,
+"name": "Runecloth Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 5112
+},
+{
+"id": 13857,
+"name": "Runecloth Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 10878
+},
+{
+"id": 13858,
+"name": "Runecloth Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 10917
+},
+{
+"id": 13860,
+"name": "Runecloth Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 8741
+},
+{
+"id": 13863,
+"name": "Runecloth Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 6617
+},
+{
+"id": 13864,
+"name": "Runecloth Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 9553
+},
+{
+"id": 13865,
+"name": "Runecloth Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 13555
+},
+{
+"id": 13866,
+"name": "Runecloth Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 11358
+},
+{
+"id": 13867,
+"name": "Runecloth Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 12138
+},
+{
+"id": 13868,
+"name": "Frostweave Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 9665
+},
+{
+"id": 13869,
+"name": "Frostweave Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 9702
+},
+{
+"id": 13870,
+"name": "Frostweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 5471
+},
+{
+"id": 13871,
+"name": "Frostweave Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 13436
+},
+{
+"id": 13888,
+"name": "Darkclaw Lobster",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 13889,
+"name": "Raw Whitescale Salmon",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 13893,
+"name": "Large Raw Mightfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 13926,
+"name": "Golden Pearl",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 13927,
+"name": "Cooked Glossy Mightfish",
+"vendor_buy_price": null,
+"vendor_sell_price": 8
+},
+{
+"id": 13928,
+"name": "Grilled Squid",
+"vendor_buy_price": null,
+"vendor_sell_price": 8
+},
+{
+"id": 13929,
+"name": "Hot Smoked Bass",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 13930,
+"name": "Filet of Redgill",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 13931,
+"name": "Nightfin Soup",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 13932,
+"name": "Poached Sunscale Salmon",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 13933,
+"name": "Lobster Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 14
+},
+{
+"id": 13934,
+"name": "Mightfish Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 18
+},
+{
+"id": 13935,
+"name": "Baked Salmon",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 14042,
+"name": "Cindercloth Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 10561
+},
+{
+"id": 14043,
+"name": "Cindercloth Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 5955
+},
+{
+"id": 14044,
+"name": "Cindercloth Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 9503
+},
+{
+"id": 14045,
+"name": "Cindercloth Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 13481
+},
+{
+"id": 14046,
+"name": "Runecloth Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 14047,
+"name": "Runecloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 400
+},
+{
+"id": 14048,
+"name": "Bolt of Runecloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 14100,
+"name": "Brightcloth Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 12089
+},
+{
+"id": 14101,
+"name": "Brightcloth Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 6066
+},
+{
+"id": 14103,
+"name": "Brightcloth Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 9716
+},
+{
+"id": 14104,
+"name": "Brightcloth Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 15484
+},
+{
+"id": 14106,
+"name": "Felcloth Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 17434
+},
+{
+"id": 14107,
+"name": "Felcloth Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 13141
+},
+{
+"id": 14108,
+"name": "Felcloth Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 11112
+},
+{
+"id": 14111,
+"name": "Felcloth Hood",
+"vendor_buy_price": null,
+"vendor_sell_price": 10775
+},
+{
+"id": 14112,
+"name": "Felcloth Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 12596
+},
+{
+"id": 14128,
+"name": "Wizardweave Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 16093
+},
+{
+"id": 14130,
+"name": "Wizardweave Turban",
+"vendor_buy_price": null,
+"vendor_sell_price": 12330
+},
+{
+"id": 14132,
+"name": "Wizardweave Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 12441
+},
+{
+"id": 14134,
+"name": "Cloak of Fire",
+"vendor_buy_price": null,
+"vendor_sell_price": 11280
+},
+{
+"id": 14136,
+"name": "Robe of Winter Night",
+"vendor_buy_price": null,
+"vendor_sell_price": 17025
+},
+{
+"id": 14137,
+"name": "Mooncloth Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 18113
+},
+{
+"id": 14138,
+"name": "Mooncloth Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 20042
+},
+{
+"id": 14139,
+"name": "Mooncloth Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 15297
+},
+{
+"id": 14140,
+"name": "Mooncloth Circlet",
+"vendor_buy_price": null,
+"vendor_sell_price": 15565
+},
+{
+"id": 14141,
+"name": "Ghostweave Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 12859
+},
+{
+"id": 14142,
+"name": "Ghostweave Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 6087
+},
+{
+"id": 14143,
+"name": "Ghostweave Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 5763
+},
+{
+"id": 14144,
+"name": "Ghostweave Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 14374
+},
+{
+"id": 14146,
+"name": "Gloves of Spell Mastery",
+"vendor_buy_price": null,
+"vendor_sell_price": 13132
+},
+{
+"id": 14152,
+"name": "Robe of the Archmage",
+"vendor_buy_price": null,
+"vendor_sell_price": 26866
+},
+{
+"id": 14153,
+"name": "Robe of the Void",
+"vendor_buy_price": null,
+"vendor_sell_price": 26965
+},
+{
+"id": 14154,
+"name": "Truefaith Vestments",
+"vendor_buy_price": null,
+"vendor_sell_price": 27066
+},
+{
+"id": 14155,
+"name": "Mooncloth Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 20000
+},
+{
+"id": 14156,
+"name": "Bottomless Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 40000
+},
+{
+"id": 14227,
+"name": "Ironweb Spider Silk",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 14256,
+"name": "Felcloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 14341,
+"name": "Rune Thread",
+"vendor_buy_price": 4830,
+"vendor_sell_price": 1250
+},
+{
+"id": 14342,
+"name": "Mooncloth",
+"vendor_buy_price": null,
+"vendor_sell_price": 4000
+},
+{
+"id": 14343,
+"name": "Small Brilliant Shard",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 14344,
+"name": "Large Brilliant Shard",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 14529,
+"name": "Runecloth Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 425
+},
+{
+"id": 14530,
+"name": "Heavy Runecloth Bandage",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 15045,
+"name": "Green Dragonscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 19938
+},
+{
+"id": 15046,
+"name": "Green Dragonscale Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 22482
+},
+{
+"id": 15047,
+"name": "Red Dragonscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 28812
+},
+{
+"id": 15048,
+"name": "Blue Dragonscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 24409
+},
+{
+"id": 15049,
+"name": "Blue Dragonscale Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 20543
+},
+{
+"id": 15050,
+"name": "Black Dragonscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 26071
+},
+{
+"id": 15051,
+"name": "Black Dragonscale Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 21736
+},
+{
+"id": 15052,
+"name": "Black Dragonscale Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 28964
+},
+{
+"id": 15053,
+"name": "Volcanic Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 17275
+},
+{
+"id": 15054,
+"name": "Volcanic Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 14559
+},
+{
+"id": 15055,
+"name": "Volcanic Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 15470
+},
+{
+"id": 15056,
+"name": "Stormshroud Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 20966
+},
+{
+"id": 15057,
+"name": "Stormshroud Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 18728
+},
+{
+"id": 15058,
+"name": "Stormshroud Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 17631
+},
+{
+"id": 15059,
+"name": "Living Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 24776
+},
+{
+"id": 15060,
+"name": "Living Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 21277
+},
+{
+"id": 15061,
+"name": "Living Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 13803
+},
+{
+"id": 15062,
+"name": "Devilsaur Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 25709
+},
+{
+"id": 15063,
+"name": "Devilsaur Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 11701
+},
+{
+"id": 15064,
+"name": "Warbear Harness",
+"vendor_buy_price": null,
+"vendor_sell_price": 19717
+},
+{
+"id": 15065,
+"name": "Warbear Woolies",
+"vendor_buy_price": null,
+"vendor_sell_price": 22233
+},
+{
+"id": 15066,
+"name": "Ironfeather Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 23650
+},
+{
+"id": 15067,
+"name": "Ironfeather Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 12758
+},
+{
+"id": 15068,
+"name": "Frostsaber Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 20359
+},
+{
+"id": 15069,
+"name": "Frostsaber Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 17013
+},
+{
+"id": 15070,
+"name": "Frostsaber Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 9504
+},
+{
+"id": 15071,
+"name": "Frostsaber Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 11443
+},
+{
+"id": 15072,
+"name": "Chimeric Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 16234
+},
+{
+"id": 15073,
+"name": "Chimeric Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 11530
+},
+{
+"id": 15074,
+"name": "Chimeric Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 6867
+},
+{
+"id": 15075,
+"name": "Chimeric Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 18449
+},
+{
+"id": 15076,
+"name": "Heavy Scorpid Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 16604
+},
+{
+"id": 15077,
+"name": "Heavy Scorpid Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 7615
+},
+{
+"id": 15078,
+"name": "Heavy Scorpid Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 9649
+},
+{
+"id": 15079,
+"name": "Heavy Scorpid Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 21760
+},
+{
+"id": 15080,
+"name": "Heavy Scorpid Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 18230
+},
+{
+"id": 15081,
+"name": "Heavy Scorpid Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 19566
+},
+{
+"id": 15082,
+"name": "Heavy Scorpid Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 10375
+},
+{
+"id": 15083,
+"name": "Wicked Leather Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 6872
+},
+{
+"id": 15084,
+"name": "Wicked Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 7311
+},
+{
+"id": 15085,
+"name": "Wicked Leather Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 21952
+},
+{
+"id": 15086,
+"name": "Wicked Leather Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 13154
+},
+{
+"id": 15087,
+"name": "Wicked Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 17892
+},
+{
+"id": 15088,
+"name": "Wicked Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 9901
+},
+{
+"id": 15090,
+"name": "Runic Leather Armor",
+"vendor_buy_price": null,
+"vendor_sell_price": 20514
+},
+{
+"id": 15091,
+"name": "Runic Leather Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 7195
+},
+{
+"id": 15092,
+"name": "Runic Leather Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 7656
+},
+{
+"id": 15093,
+"name": "Runic Leather Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 8368
+},
+{
+"id": 15094,
+"name": "Runic Leather Headband",
+"vendor_buy_price": null,
+"vendor_sell_price": 14155
+},
+{
+"id": 15095,
+"name": "Runic Leather Pants",
+"vendor_buy_price": null,
+"vendor_sell_price": 20885
+},
+{
+"id": 15096,
+"name": "Runic Leather Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 16161
+},
+{
+"id": 15138,
+"name": "Onyxia Scale Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 15198
+},
+{
+"id": 15407,
+"name": "Cured Rugged Hide",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 15408,
+"name": "Heavy Scorpid Scale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 15409,
+"name": "Refined Deeprock Salt",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 15410,
+"name": "Scale of Onyxia",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 15412,
+"name": "Green Dragonscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 15414,
+"name": "Red Dragonscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 15415,
+"name": "Blue Dragonscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 15416,
+"name": "Black Dragonscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 15417,
+"name": "Devilsaur Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 15419,
+"name": "Warbear Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 15564,
+"name": "Rugged Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 15802,
+"name": "Mooncloth Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 11648
+},
+{
+"id": 15846,
+"name": "Salt Shaker",
+"vendor_buy_price": null,
+"vendor_sell_price": 7500
+},
+{
+"id": 15869,
+"name": "Silver Skeleton Key",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 15870,
+"name": "Golden Skeleton Key",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 15871,
+"name": "Truesilver Skeleton Key",
+"vendor_buy_price": null,
+"vendor_sell_price": 625
+},
+{
+"id": 15872,
+"name": "Arcanite Skeleton Key",
+"vendor_buy_price": null,
+"vendor_sell_price": 625
+},
+{
+"id": 15992,
+"name": "Dense Blasting Powder",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 15993,
+"name": "Thorium Grenade",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 15994,
+"name": "Thorium Widget",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 15995,
+"name": "Thorium Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 19739
+},
+{
+"id": 15996,
+"name": "Lifelike Mechanical Toad",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 15997,
+"name": "Thorium Shells",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 15999,
+"name": "Spellpower Goggles Xtreme Plus",
+"vendor_buy_price": null,
+"vendor_sell_price": 9003
+},
+{
+"id": 16000,
+"name": "Thorium Tube",
+"vendor_buy_price": null,
+"vendor_sell_price": 3750
+},
+{
+"id": 16004,
+"name": "Dark Iron Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 29152
+},
+{
+"id": 16005,
+"name": "Dark Iron Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 16006,
+"name": "Delicate Arcanite Converter",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 16007,
+"name": "Flawless Arcanite Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 39231
+},
+{
+"id": 16008,
+"name": "Master Engineer's Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 11739
+},
+{
+"id": 16009,
+"name": "Voice Amplification Modulator",
+"vendor_buy_price": null,
+"vendor_sell_price": 5930
+},
+{
+"id": 16022,
+"name": "Arcanite Dragonling",
+"vendor_buy_price": null,
+"vendor_sell_price": 40000
+},
+{
+"id": 16023,
+"name": "Masterwork Target Dummy",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 16040,
+"name": "Arcane Bomb",
+"vendor_buy_price": null,
+"vendor_sell_price": 4000
+},
+{
+"id": 16202,
+"name": "Lesser Eternal Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 16203,
+"name": "Greater Eternal Essence",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 16204,
+"name": "Illusion Dust",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 16206,
+"name": "Arcanite Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 16207,
+"name": "Runed Arcanite Rod",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 16766,
+"name": "Undermine Clam Chowder",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 16979,
+"name": "Flarecore Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 13894
+},
+{
+"id": 16980,
+"name": "Flarecore Mantle",
+"vendor_buy_price": null,
+"vendor_sell_price": 20632
+},
+{
+"id": 16982,
+"name": "Corehound Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 24397
+},
+{
+"id": 16983,
+"name": "Molten Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 25709
+},
+{
+"id": 16984,
+"name": "Black Dragonscale Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 31533
+},
+{
+"id": 16988,
+"name": "Fiery Chain Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 29333
+},
+{
+"id": 16989,
+"name": "Fiery Chain Girdle",
+"vendor_buy_price": null,
+"vendor_sell_price": 18610
+},
+{
+"id": 17010,
+"name": "Fiery Core",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 17011,
+"name": "Lava Core",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 17012,
+"name": "Core Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 17013,
+"name": "Dark Iron Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 46272
+},
+{
+"id": 17014,
+"name": "Dark Iron Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 22242
+},
+{
+"id": 17015,
+"name": "Dark Iron Reaver",
+"vendor_buy_price": null,
+"vendor_sell_price": 53430
+},
+{
+"id": 17016,
+"name": "Dark Iron Destroyer",
+"vendor_buy_price": null,
+"vendor_sell_price": 53627
+},
+{
+"id": 17034,
+"name": "Maple Seed",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 17035,
+"name": "Stranglethorn Seed",
+"vendor_buy_price": null,
+"vendor_sell_price": 100
+},
+{
+"id": 17056,
+"name": "Light Feather",
+"vendor_buy_price": null,
+"vendor_sell_price": 7
+},
+{
+"id": 17193,
+"name": "Sulfuron Hammer",
+"vendor_buy_price": null,
+"vendor_sell_price": 95427
+},
+{
+"id": 17194,
+"name": "Holiday Spices",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 17196,
+"name": "Holiday Spirits",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 17197,
+"name": "Gingerbread Cookie",
+"vendor_buy_price": null,
+"vendor_sell_price": 10
+},
+{
+"id": 17198,
+"name": "Egg Nog",
+"vendor_buy_price": null,
+"vendor_sell_price": 9
+},
+{
+"id": 17202,
+"name": "Snowball",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 17203,
+"name": "Sulfuron Ingot",
+"vendor_buy_price": null,
+"vendor_sell_price": 100000
+},
+{
+"id": 17222,
+"name": "Spider Sausage",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 17704,
+"name": "Edge of Winter",
+"vendor_buy_price": null,
+"vendor_sell_price": 9178
+},
+{
+"id": 17708,
+"name": "Elixir of Frost Power",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 17716,
+"name": "Snowmaster 9000",
+"vendor_buy_price": null,
+"vendor_sell_price": 7500
+},
+{
+"id": 17721,
+"name": "Gloves of the Greatfather",
+"vendor_buy_price": null,
+"vendor_sell_price": 2268
+},
+{
+"id": 17723,
+"name": "Green Holiday Shirt",
+"vendor_buy_price": null,
+"vendor_sell_price": 750
+},
+{
+"id": 17771,
+"name": "Elementium Bar",
+"vendor_buy_price": null,
+"vendor_sell_price": 100000
+},
+{
+"id": 18045,
+"name": "Tender Wolf Steak",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 18168,
+"name": "Force Reactive Disk",
+"vendor_buy_price": null,
+"vendor_sell_price": 47292
+},
+{
+"id": 18232,
+"name": "Field Repair Bot 74A",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 18238,
+"name": "Shadowskin Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 3321
+},
+{
+"id": 18240,
+"name": "Ogre Tannin",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 18251,
+"name": "Core Armor Kit",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 18253,
+"name": "Major Rejuvenation Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 18254,
+"name": "Runn Tum Tuber Surprise",
+"vendor_buy_price": null,
+"vendor_sell_price": 18
+},
+{
+"id": 18255,
+"name": "Runn Tum Tuber",
+"vendor_buy_price": null,
+"vendor_sell_price": 15
+},
+{
+"id": 18256,
+"name": "Imbued Vial",
+"vendor_buy_price": 3804,
+"vendor_sell_price": 1000
+},
+{
+"id": 18258,
+"name": "Gordok Ogre Suit",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 18262,
+"name": "Elemental Sharpening Stone",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 18263,
+"name": "Flarecore Wraps",
+"vendor_buy_price": null,
+"vendor_sell_price": 14690
+},
+{
+"id": 18282,
+"name": "Core Marksman Rifle",
+"vendor_buy_price": null,
+"vendor_sell_price": 55617
+},
+{
+"id": 18283,
+"name": "Biznicks 247x128 Accurascope",
+"vendor_buy_price": null,
+"vendor_sell_price": 25000
+},
+{
+"id": 18294,
+"name": "Elixir of Greater Water Breathing",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 18405,
+"name": "Belt of the Archmage",
+"vendor_buy_price": null,
+"vendor_sell_price": 13747
+},
+{
+"id": 18407,
+"name": "Felcloth Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 10386
+},
+{
+"id": 18408,
+"name": "Inferno Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 10422
+},
+{
+"id": 18409,
+"name": "Mooncloth Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 10460
+},
+{
+"id": 18413,
+"name": "Cloak of Warding",
+"vendor_buy_price": null,
+"vendor_sell_price": 15916
+},
+{
+"id": 18486,
+"name": "Mooncloth Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 20939
+},
+{
+"id": 18504,
+"name": "Girdle of Insight",
+"vendor_buy_price": null,
+"vendor_sell_price": 13171
+},
+{
+"id": 18506,
+"name": "Mongoose Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 19897
+},
+{
+"id": 18508,
+"name": "Swift Flight Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 16031
+},
+{
+"id": 18509,
+"name": "Chromatic Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 21451
+},
+{
+"id": 18510,
+"name": "Hide of the Wild",
+"vendor_buy_price": null,
+"vendor_sell_price": 19477
+},
+{
+"id": 18511,
+"name": "Shifting Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 19553
+},
+{
+"id": 18512,
+"name": "Larval Acid",
+"vendor_buy_price": null,
+"vendor_sell_price": 4000
+},
+{
+"id": 18562,
+"name": "Elementium Ore",
+"vendor_buy_price": null,
+"vendor_sell_price": 100000
+},
+{
+"id": 18567,
+"name": "Elemental Flux",
+"vendor_buy_price": null,
+"vendor_sell_price": 37500
+},
+{
+"id": 18587,
+"name": "Goblin Jumper Cables XL",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 18588,
+"name": "Ez-Thro Dynamite II",
+"vendor_buy_price": null,
+"vendor_sell_price": 200
+},
+{
+"id": 18594,
+"name": "Powerful Seaforium Charge",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 18631,
+"name": "Truesilver Transformer",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 18634,
+"name": "Gyrofreeze Ice Reflector",
+"vendor_buy_price": null,
+"vendor_sell_price": 12500
+},
+{
+"id": 18637,
+"name": "Major Recombobulator",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 18638,
+"name": "Hyper-Radiant Flame Reflector",
+"vendor_buy_price": null,
+"vendor_sell_price": 12500
+},
+{
+"id": 18639,
+"name": "Ultra-Flash Shadow Reflector",
+"vendor_buy_price": null,
+"vendor_sell_price": 12500
+},
+{
+"id": 18641,
+"name": "Dense Dynamite",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 18645,
+"name": "Gnomish Alarm-o-Bot",
+"vendor_buy_price": null,
+"vendor_sell_price": 3000
+},
+{
+"id": 18660,
+"name": "World Enlarger",
+"vendor_buy_price": null,
+"vendor_sell_price": 7500
+},
+{
+"id": 18662,
+"name": "Heavy Leather Ball",
+"vendor_buy_price": null,
+"vendor_sell_price": 5
+},
+{
+"id": 18948,
+"name": "Barbaric Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 1589
+},
+{
+"id": 18984,
+"name": "Dimensional Ripper - Everlook",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 18986,
+"name": "Ultrasafe Transporter: Gadgetzan",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 19026,
+"name": "Snake Burst Firework",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 19043,
+"name": "Heavy Timbermaw Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 13291
+},
+{
+"id": 19044,
+"name": "Might of the Timbermaw",
+"vendor_buy_price": null,
+"vendor_sell_price": 11116
+},
+{
+"id": 19047,
+"name": "Wisdom of the Timbermaw",
+"vendor_buy_price": null,
+"vendor_sell_price": 9232
+},
+{
+"id": 19048,
+"name": "Heavy Timbermaw Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 24376
+},
+{
+"id": 19049,
+"name": "Timbermaw Brawlers",
+"vendor_buy_price": null,
+"vendor_sell_price": 13531
+},
+{
+"id": 19050,
+"name": "Mantle of the Timbermaw",
+"vendor_buy_price": null,
+"vendor_sell_price": 16295
+},
+{
+"id": 19051,
+"name": "Girdle of the Dawn",
+"vendor_buy_price": null,
+"vendor_sell_price": 16483
+},
+{
+"id": 19052,
+"name": "Dawn Treaders",
+"vendor_buy_price": null,
+"vendor_sell_price": 17621
+},
+{
+"id": 19056,
+"name": "Argent Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 12941
+},
+{
+"id": 19057,
+"name": "Gloves of the Dawn",
+"vendor_buy_price": null,
+"vendor_sell_price": 17744
+},
+{
+"id": 19058,
+"name": "Golden Mantle of the Dawn",
+"vendor_buy_price": null,
+"vendor_sell_price": 18977
+},
+{
+"id": 19059,
+"name": "Argent Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 15238
+},
+{
+"id": 19148,
+"name": "Dark Iron Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 35881
+},
+{
+"id": 19149,
+"name": "Lava Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 17185
+},
+{
+"id": 19156,
+"name": "Flarecore Robe",
+"vendor_buy_price": null,
+"vendor_sell_price": 28236
+},
+{
+"id": 19157,
+"name": "Chromatic Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 22350
+},
+{
+"id": 19162,
+"name": "Corehound Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 19474
+},
+{
+"id": 19163,
+"name": "Molten Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 19544
+},
+{
+"id": 19164,
+"name": "Dark Iron Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 27616
+},
+{
+"id": 19165,
+"name": "Flarecore Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 31491
+},
+{
+"id": 19166,
+"name": "Black Amnesty",
+"vendor_buy_price": null,
+"vendor_sell_price": 75133
+},
+{
+"id": 19167,
+"name": "Blackfury",
+"vendor_buy_price": null,
+"vendor_sell_price": 94248
+},
+{
+"id": 19168,
+"name": "Blackguard",
+"vendor_buy_price": null,
+"vendor_sell_price": 71993
+},
+{
+"id": 19169,
+"name": "Nightfall",
+"vendor_buy_price": null,
+"vendor_sell_price": 90341
+},
+{
+"id": 19170,
+"name": "Ebon Hand",
+"vendor_buy_price": null,
+"vendor_sell_price": 72552
+},
+{
+"id": 19440,
+"name": "Powerful Anti-Venom",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 19441,
+"name": "Huge Venom Sac",
+"vendor_buy_price": null,
+"vendor_sell_price": 1500
+},
+{
+"id": 19682,
+"name": "Bloodvine Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 20986
+},
+{
+"id": 19683,
+"name": "Bloodvine Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 21065
+},
+{
+"id": 19684,
+"name": "Bloodvine Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 15856
+},
+{
+"id": 19685,
+"name": "Primal Batskin Jerkin",
+"vendor_buy_price": null,
+"vendor_sell_price": 26526
+},
+{
+"id": 19686,
+"name": "Primal Batskin Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 13312
+},
+{
+"id": 19687,
+"name": "Primal Batskin Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 13361
+},
+{
+"id": 19688,
+"name": "Blood Tiger Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 26819
+},
+{
+"id": 19689,
+"name": "Blood Tiger Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 20188
+},
+{
+"id": 19690,
+"name": "Bloodsoul Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 33265
+},
+{
+"id": 19691,
+"name": "Bloodsoul Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 25148
+},
+{
+"id": 19692,
+"name": "Bloodsoul Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 16749
+},
+{
+"id": 19693,
+"name": "Darksoul Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 35490
+},
+{
+"id": 19694,
+"name": "Darksoul Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 35628
+},
+{
+"id": 19695,
+"name": "Darksoul Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 26773
+},
+{
+"id": 19726,
+"name": "Bloodvine",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 19767,
+"name": "Primal Bat Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 19768,
+"name": "Primal Tiger Leather",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 19774,
+"name": "Souldarite",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 19998,
+"name": "Bloodvine Lens",
+"vendor_buy_price": null,
+"vendor_sell_price": 19457
+},
+{
+"id": 19999,
+"name": "Bloodvine Goggles",
+"vendor_buy_price": null,
+"vendor_sell_price": 15625
+},
+{
+"id": 20002,
+"name": "Greater Dreamless Sleep Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20004,
+"name": "Mighty Troll's Blood Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20007,
+"name": "Mageblood Elixir",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20008,
+"name": "Living Action Potion",
+"vendor_buy_price": null,
+"vendor_sell_price": 600
+},
+{
+"id": 20039,
+"name": "Dark Iron Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 38754
+},
+{
+"id": 20074,
+"name": "Heavy Crocolisk Stew",
+"vendor_buy_price": null,
+"vendor_sell_price": 300
+},
+{
+"id": 20295,
+"name": "Blue Dragonscale Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 31083
+},
+{
+"id": 20296,
+"name": "Green Dragonscale Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 11205
+},
+{
+"id": 20380,
+"name": "Dreamscale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 43614
+},
+{
+"id": 20381,
+"name": "Dreamscale",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 20424,
+"name": "Sandworm Meat",
+"vendor_buy_price": null,
+"vendor_sell_price": 175
+},
+{
+"id": 20452,
+"name": "Smoked Desert Dumplings",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 20476,
+"name": "Sandstalker Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 15292
+},
+{
+"id": 20477,
+"name": "Sandstalker Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 15755
+},
+{
+"id": 20478,
+"name": "Sandstalker Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 31624
+},
+{
+"id": 20479,
+"name": "Spitfire Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 31734
+},
+{
+"id": 20480,
+"name": "Spitfire Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 15924
+},
+{
+"id": 20481,
+"name": "Spitfire Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 15980
+},
+{
+"id": 20498,
+"name": "Silithid Chitin",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20500,
+"name": "Light Silithid Carapace",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 20501,
+"name": "Heavy Silithid Carapace",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 20520,
+"name": "Dark Rune",
+"vendor_buy_price": null,
+"vendor_sell_price": 2000
+},
+{
+"id": 20537,
+"name": "Runed Stygian Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 15963
+},
+{
+"id": 20538,
+"name": "Runed Stygian Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 21361
+},
+{
+"id": 20539,
+"name": "Runed Stygian Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 10717
+},
+{
+"id": 20549,
+"name": "Darkrune Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 18192
+},
+{
+"id": 20550,
+"name": "Darkrune Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 36308
+},
+{
+"id": 20551,
+"name": "Darkrune Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 27279
+},
+{
+"id": 20575,
+"name": "Black Whelp Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 743
+},
+{
+"id": 20725,
+"name": "Nexus Crystal",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 20744,
+"name": "Minor Wizard Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 500
+},
+{
+"id": 20745,
+"name": "Minor Mana Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20746,
+"name": "Lesser Wizard Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20747,
+"name": "Lesser Mana Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20748,
+"name": "Brilliant Mana Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20749,
+"name": "Brilliant Wizard Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 20750,
+"name": "Wizard Oil",
+"vendor_buy_price": null,
+"vendor_sell_price": 1000
+},
+{
+"id": 21023,
+"name": "Dirge's Kickin' Chimaerok Chops",
+"vendor_buy_price": null,
+"vendor_sell_price": 250
+},
+{
+"id": 21024,
+"name": "Chimaerok Tenderloin",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 21071,
+"name": "Raw Sagefish",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 21072,
+"name": "Smoked Sagefish",
+"vendor_buy_price": null,
+"vendor_sell_price": 40
+},
+{
+"id": 21153,
+"name": "Raw Greater Sagefish",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 21154,
+"name": "Festival Dress",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 21217,
+"name": "Sagefish Delight",
+"vendor_buy_price": null,
+"vendor_sell_price": 125
+},
+{
+"id": 21277,
+"name": "Tranquil Mechanical Yeti",
+"vendor_buy_price": null,
+"vendor_sell_price": 1250
+},
+{
+"id": 21278,
+"name": "Stormshroud Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 9126
+},
+{
+"id": 21340,
+"name": "Soul Pouch",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 21341,
+"name": "Felcloth Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 20000
+},
+{
+"id": 21342,
+"name": "Core Felcloth Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 80000
+},
+{
+"id": 21542,
+"name": "Festival Suit",
+"vendor_buy_price": null,
+"vendor_sell_price": 1
+},
+{
+"id": 21546,
+"name": "Elixir of Greater Firepower",
+"vendor_buy_price": null,
+"vendor_sell_price": 35
+},
+{
+"id": 21557,
+"name": "Small Red Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 21558,
+"name": "Small Blue Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 21559,
+"name": "Small Green Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 6
+},
+{
+"id": 21569,
+"name": "Firework Launcher",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 21570,
+"name": "Cluster Launcher",
+"vendor_buy_price": null,
+"vendor_sell_price": 0
+},
+{
+"id": 21571,
+"name": "Blue Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 21574,
+"name": "Green Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 21576,
+"name": "Red Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 21589,
+"name": "Large Blue Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 21590,
+"name": "Large Green Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 21592,
+"name": "Large Red Rocket",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 21714,
+"name": "Large Blue Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 21716,
+"name": "Large Green Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 21718,
+"name": "Large Red Rocket Cluster",
+"vendor_buy_price": null,
+"vendor_sell_price": 50
+},
+{
+"id": 22191,
+"name": "Obsidian Mail Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 47549
+},
+{
+"id": 22194,
+"name": "Black Grasp of the Destroyer",
+"vendor_buy_price": null,
+"vendor_sell_price": 23455
+},
+{
+"id": 22195,
+"name": "Light Obsidian Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 17221
+},
+{
+"id": 22196,
+"name": "Thick Obsidian Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 56466
+},
+{
+"id": 22197,
+"name": "Heavy Obsidian Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 18915
+},
+{
+"id": 22198,
+"name": "Jagged Obsidian Shield",
+"vendor_buy_price": null,
+"vendor_sell_price": 47188
+},
+{
+"id": 22202,
+"name": "Small Obsidian Shard",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 22203,
+"name": "Large Obsidian Shard",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 22246,
+"name": "Enchanted Mageweave Pouch",
+"vendor_buy_price": null,
+"vendor_sell_price": 2500
+},
+{
+"id": 22248,
+"name": "Enchanted Runecloth Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 22249,
+"name": "Big Bag of Enchantment",
+"vendor_buy_price": null,
+"vendor_sell_price": 30000
+},
+{
+"id": 22251,
+"name": "Cenarion Herb Bag",
+"vendor_buy_price": null,
+"vendor_sell_price": 10000
+},
+{
+"id": 22252,
+"name": "Satchel of Cenarius",
+"vendor_buy_price": null,
+"vendor_sell_price": 30000
+},
+{
+"id": 22383,
+"name": "Sageblade",
+"vendor_buy_price": null,
+"vendor_sell_price": 73223
+},
+{
+"id": 22384,
+"name": "Persuader",
+"vendor_buy_price": null,
+"vendor_sell_price": 72503
+},
+{
+"id": 22385,
+"name": "Titanic Leggings",
+"vendor_buy_price": null,
+"vendor_sell_price": 44234
+},
+{
+"id": 22644,
+"name": "Crunchy Spider Leg",
+"vendor_buy_price": null,
+"vendor_sell_price": 12
+},
+{
+"id": 22645,
+"name": "Crunchy Spider Surprise",
+"vendor_buy_price": null,
+"vendor_sell_price": 25
+},
+{
+"id": 22652,
+"name": "Glacial Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 33356
+},
+{
+"id": 22654,
+"name": "Glacial Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 16804
+},
+{
+"id": 22655,
+"name": "Glacial Wrists",
+"vendor_buy_price": null,
+"vendor_sell_price": 16865
+},
+{
+"id": 22658,
+"name": "Glacial Cloak",
+"vendor_buy_price": null,
+"vendor_sell_price": 25580
+},
+{
+"id": 22660,
+"name": "Gaea's Embrace",
+"vendor_buy_price": null,
+"vendor_sell_price": 17213
+},
+{
+"id": 22661,
+"name": "Polar Tunic",
+"vendor_buy_price": null,
+"vendor_sell_price": 43100
+},
+{
+"id": 22662,
+"name": "Polar Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 21628
+},
+{
+"id": 22663,
+"name": "Polar Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 22267
+},
+{
+"id": 22664,
+"name": "Icy Scale Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 48533
+},
+{
+"id": 22665,
+"name": "Icy Scale Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 24360
+},
+{
+"id": 22666,
+"name": "Icy Scale Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 24455
+},
+{
+"id": 22669,
+"name": "Icebane Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 57715
+},
+{
+"id": 22670,
+"name": "Icebane Gauntlets",
+"vendor_buy_price": null,
+"vendor_sell_price": 29130
+},
+{
+"id": 22671,
+"name": "Icebane Bracers",
+"vendor_buy_price": null,
+"vendor_sell_price": 29240
+},
+{
+"id": 22682,
+"name": "Frozen Rune",
+"vendor_buy_price": null,
+"vendor_sell_price": 20000
+},
+{
+"id": 22728,
+"name": "Steam Tonk Controller",
+"vendor_buy_price": null,
+"vendor_sell_price": 5000
+},
+{
+"id": 22756,
+"name": "Sylvan Vest",
+"vendor_buy_price": null,
+"vendor_sell_price": 23205
+},
+{
+"id": 22757,
+"name": "Sylvan Crown",
+"vendor_buy_price": null,
+"vendor_sell_price": 17465
+},
+{
+"id": 22758,
+"name": "Sylvan Shoulders",
+"vendor_buy_price": null,
+"vendor_sell_price": 17528
+},
+{
+"id": 22759,
+"name": "Bramblewood Helm",
+"vendor_buy_price": null,
+"vendor_sell_price": 20424
+},
+{
+"id": 22760,
+"name": "Bramblewood Boots",
+"vendor_buy_price": null,
+"vendor_sell_price": 20503
+},
+{
+"id": 22761,
+"name": "Bramblewood Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 13719
+},
+{
+"id": 22762,
+"name": "Ironvine Breastplate",
+"vendor_buy_price": null,
+"vendor_sell_price": 38562
+},
+{
+"id": 22763,
+"name": "Ironvine Gloves",
+"vendor_buy_price": null,
+"vendor_sell_price": 19465
+},
+{
+"id": 22764,
+"name": "Ironvine Belt",
+"vendor_buy_price": null,
+"vendor_sell_price": 19537
+}
+]

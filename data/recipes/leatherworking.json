@@ -1,0 +1,6533 @@
+{
+ "profession": "leatherworking",
+ "source": "wow-classic-items 2.0.1 (MIT)",
+ "recipes": [
+  {
+   "id": "leatherworking-2302",
+   "name": "Handstitched Leather Boots",
+   "product_item_id": 2302,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 2
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7277",
+   "name": "Handstitched Leather Bracers",
+   "product_item_id": 7277,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 2
+    },
+    {
+     "item_id": 2320,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7276",
+   "name": "Handstitched Leather Cloak",
+   "product_item_id": 7276,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 2
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5957",
+   "name": "Handstitched Leather Vest",
+   "product_item_id": 5957,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 3
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2304",
+   "name": "Light Armor Kit",
+   "product_item_id": 2304,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2318",
+   "name": "Light Leather",
+   "product_item_id": 2318,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2934,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2303",
+   "name": "Handstitched Leather Pants",
+   "product_item_id": 2303,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 15,
+   "yellow_at": 40,
+   "green_at": 55,
+   "grey_at": 70,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 4
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4237",
+   "name": "Handstitched Leather Belt",
+   "product_item_id": 4237,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 25,
+   "yellow_at": 50,
+   "green_at": 65,
+   "grey_at": 80,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7278",
+   "name": "Light Leather Quiver",
+   "product_item_id": 7278,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 30,
+   "yellow_at": 55,
+   "green_at": 70,
+   "grey_at": 85,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 4
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7279",
+   "name": "Small Leather Ammo Pouch",
+   "product_item_id": 7279,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 30,
+   "yellow_at": 55,
+   "green_at": 70,
+   "grey_at": 85,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 3
+    },
+    {
+     "item_id": 2320,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4231",
+   "name": "Cured Light Hide",
+   "product_item_id": 4231,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 60,
+   "green_at": 75,
+   "grey_at": 90,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 783,
+     "qty": 1
+    },
+    {
+     "item_id": 4289,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7280",
+   "name": "Rugged Leather Pants",
+   "product_item_id": 7280,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 60,
+   "green_at": 75,
+   "grey_at": 90,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 5
+    },
+    {
+     "item_id": 2320,
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2300",
+   "name": "Embossed Leather Vest",
+   "product_item_id": 2300,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 40,
+   "yellow_at": 65,
+   "green_at": 80,
+   "grey_at": 95,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 8
+    },
+    {
+     "item_id": 2320,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5081",
+   "name": "Kodo Hide Bag",
+   "product_item_id": 5081,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 40,
+   "yellow_at": 65,
+   "green_at": 80,
+   "grey_at": 95,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 5082,
+     "qty": 3
+    },
+    {
+     "item_id": 2318,
+     "qty": 4
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2309",
+   "name": "Embossed Leather Boots",
+   "product_item_id": 2309,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 55,
+   "yellow_at": 80,
+   "green_at": 95,
+   "grey_at": 110,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 8
+    },
+    {
+     "item_id": 2320,
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4239",
+   "name": "Embossed Leather Gloves",
+   "product_item_id": 4239,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 55,
+   "yellow_at": 80,
+   "green_at": 95,
+   "grey_at": 110,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 3
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2310",
+   "name": "Embossed Leather Cloak",
+   "product_item_id": 2310,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 60,
+   "yellow_at": 85,
+   "green_at": 100,
+   "grey_at": 115,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 5
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2311",
+   "name": "White Leather Jerkin",
+   "product_item_id": 2311,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 60,
+   "yellow_at": 85,
+   "green_at": 100,
+   "grey_at": 115,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 8
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    },
+    {
+     "item_id": 2324,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7281",
+   "name": "Light Leather Bracers",
+   "product_item_id": 7281,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 70,
+   "yellow_at": 95,
+   "green_at": 110,
+   "grey_at": 125,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2320,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4242",
+   "name": "Embossed Leather Pants",
+   "product_item_id": 4242,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 75,
+   "yellow_at": 100,
+   "green_at": 115,
+   "grey_at": 130,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2312",
+   "name": "Fine Leather Gloves",
+   "product_item_id": 2312,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 75,
+   "yellow_at": 100,
+   "green_at": 115,
+   "grey_at": 130,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2318,
+     "qty": 4
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4246",
+   "name": "Fine Leather Belt",
+   "product_item_id": 4246,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 80,
+   "yellow_at": 105,
+   "green_at": 120,
+   "grey_at": 135,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2308",
+   "name": "Fine Leather Cloak",
+   "product_item_id": 2308,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 85,
+   "yellow_at": 110,
+   "green_at": 125,
+   "grey_at": 140,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 10
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4243",
+   "name": "Fine Leather Tunic",
+   "product_item_id": 4243,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 85,
+   "yellow_at": 110,
+   "green_at": 125,
+   "grey_at": 140,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4231,
+     "qty": 3
+    },
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2320,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-6466",
+   "name": "Deviate Scale Cloak",
+   "product_item_id": 6466,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 6470,
+     "qty": 4
+    },
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2307",
+   "name": "Fine Leather Boots",
+   "product_item_id": 2307,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 7
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-6709",
+   "name": "Moonglow Vest",
+   "product_item_id": 6709,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2320,
+     "qty": 4
+    },
+    {
+     "item_id": 5498,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5780",
+   "name": "Murloc Scale Belt",
+   "product_item_id": 5780,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 5784,
+     "qty": 8
+    },
+    {
+     "item_id": 2318,
+     "qty": 6
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7282",
+   "name": "Light Leather Pants",
+   "product_item_id": 7282,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 95,
+   "yellow_at": 120,
+   "green_at": 135,
+   "grey_at": 150,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 10
+    },
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5781",
+   "name": "Murloc Scale Breastplate",
+   "product_item_id": 5781,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 95,
+   "yellow_at": 120,
+   "green_at": 135,
+   "grey_at": 150,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 5784,
+     "qty": 12
+    },
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2318,
+     "qty": 8
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7283",
+   "name": "Black Whelp Cloak",
+   "product_item_id": 7283,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7286,
+     "qty": 12
+    },
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20575",
+   "name": "Black Whelp Tunic",
+   "product_item_id": 20575,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 7286,
+     "qty": 8
+    },
+    {
+     "item_id": 4231,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4233",
+   "name": "Cured Medium Hide",
+   "product_item_id": 4233,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4232,
+     "qty": 1
+    },
+    {
+     "item_id": 4289,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2315",
+   "name": "Dark Leather Boots",
+   "product_item_id": 2315,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2317",
+   "name": "Dark Leather Tunic",
+   "product_item_id": 2317,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 6
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4244",
+   "name": "Hillman's Leather Vest",
+   "product_item_id": 4244,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4243,
+     "qty": 1
+    },
+    {
+     "item_id": 4231,
+     "qty": 2
+    },
+    {
+     "item_id": 2320,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2313",
+   "name": "Medium Armor Kit",
+   "product_item_id": 2313,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 2320,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2319",
+   "name": "Medium Leather",
+   "product_item_id": 2319,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2318,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-6467",
+   "name": "Deviate Scale Gloves",
+   "product_item_id": 6467,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 130,
+   "green_at": 145,
+   "grey_at": 160,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 6470,
+     "qty": 5
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5958",
+   "name": "Fine Leather Pants",
+   "product_item_id": 5958,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 130,
+   "green_at": 145,
+   "grey_at": 160,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 2997,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2316",
+   "name": "Dark Leather Cloak",
+   "product_item_id": 2316,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5961",
+   "name": "Dark Leather Pants",
+   "product_item_id": 5961,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 140,
+   "green_at": 155,
+   "grey_at": 170,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 12
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-6468",
+   "name": "Deviate Scale Belt",
+   "product_item_id": 6468,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 140,
+   "green_at": 155,
+   "grey_at": 170,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 6471,
+     "qty": 6
+    },
+    {
+     "item_id": 6470,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4248",
+   "name": "Dark Leather Gloves",
+   "product_item_id": 4248,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 5373,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4250",
+   "name": "Hillman's Belt",
+   "product_item_id": 4250,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 3383,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7285",
+   "name": "Nimble Leather Gloves",
+   "product_item_id": 7285,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2457,
+     "qty": 1
+    },
+    {
+     "item_id": 2319,
+     "qty": 6
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7284",
+   "name": "Red Whelp Gloves",
+   "product_item_id": 7284,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7287,
+     "qty": 6
+    },
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-2314",
+   "name": "Toughened Leather Armor",
+   "product_item_id": 2314,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 10
+    },
+    {
+     "item_id": 4231,
+     "qty": 6
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4249",
+   "name": "Dark Leather Belt",
+   "product_item_id": 4249,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4246,
+     "qty": 1
+    },
+    {
+     "item_id": 4233,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7348",
+   "name": "Fletcher's Gloves",
+   "product_item_id": 7348,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 4233,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4251",
+   "name": "Hillman's Shoulders",
+   "product_item_id": 4251,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4233,
+     "qty": 1
+    },
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7352",
+   "name": "Earthen Leather Shoulders",
+   "product_item_id": 7352,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 6
+    },
+    {
+     "item_id": 7067,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7349",
+   "name": "Herbalist's Gloves",
+   "product_item_id": 7349,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 8
+    },
+    {
+     "item_id": 3356,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4253",
+   "name": "Toughened Leather Gloves",
+   "product_item_id": 4253,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 4
+    },
+    {
+     "item_id": 4233,
+     "qty": 2
+    },
+    {
+     "item_id": 3389,
+     "qty": 2
+    },
+    {
+     "item_id": 3182,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4252",
+   "name": "Dark Leather Shoulders",
+   "product_item_id": 4252,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 140,
+   "yellow_at": 165,
+   "green_at": 180,
+   "grey_at": 195,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 12
+    },
+    {
+     "item_id": 3390,
+     "qty": 1
+    },
+    {
+     "item_id": 4340,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7358",
+   "name": "Pilferer's Gloves",
+   "product_item_id": 7358,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 140,
+   "yellow_at": 165,
+   "green_at": 180,
+   "grey_at": 195,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 10
+    },
+    {
+     "item_id": 5373,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7359",
+   "name": "Heavy Earthen Gloves",
+   "product_item_id": 7359,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 145,
+   "yellow_at": 170,
+   "green_at": 185,
+   "grey_at": 200,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 12
+    },
+    {
+     "item_id": 7067,
+     "qty": 2
+    },
+    {
+     "item_id": 2997,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4247",
+   "name": "Hillman's Leather Gloves",
+   "product_item_id": 4247,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 145,
+   "yellow_at": 170,
+   "green_at": 185,
+   "grey_at": 200,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 14
+    },
+    {
+     "item_id": 2321,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4254",
+   "name": "Barbaric Gloves",
+   "product_item_id": 4254,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 6
+    },
+    {
+     "item_id": 5637,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4236",
+   "name": "Cured Heavy Hide",
+   "product_item_id": 4236,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4235,
+     "qty": 1
+    },
+    {
+     "item_id": 4289,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4265",
+   "name": "Heavy Armor Kit",
+   "product_item_id": 4265,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 5
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4234",
+   "name": "Heavy Leather",
+   "product_item_id": 4234,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2319,
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7372",
+   "name": "Heavy Leather Ammo Pouch",
+   "product_item_id": 7372,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18662",
+   "name": "Heavy Leather Ball",
+   "product_item_id": 18662,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7371",
+   "name": "Heavy Quiver",
+   "product_item_id": 7371,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-3719",
+   "name": "Hillman's Cloak",
+   "product_item_id": 3719,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 5
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18948",
+   "name": "Barbaric Bracers",
+   "product_item_id": 18948,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 5498,
+     "qty": 4
+    },
+    {
+     "item_id": 4461,
+     "qty": 1
+    },
+    {
+     "item_id": 5637,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4255",
+   "name": "Green Leather Armor",
+   "product_item_id": 4255,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 9
+    },
+    {
+     "item_id": 2605,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4257",
+   "name": "Green Leather Belt",
+   "product_item_id": 4257,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4236,
+     "qty": 1
+    },
+    {
+     "item_id": 4234,
+     "qty": 5
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    },
+    {
+     "item_id": 7071,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5962",
+   "name": "Guardian Pants",
+   "product_item_id": 5962,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 12
+    },
+    {
+     "item_id": 4305,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7373",
+   "name": "Dusky Leather Leggings",
+   "product_item_id": 7373,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 2325,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4456",
+   "name": "Raptor Hide Belt",
+   "product_item_id": 4456,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 4461,
+     "qty": 4
+    },
+    {
+     "item_id": 4234,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4455",
+   "name": "Raptor Hide Harness",
+   "product_item_id": 4455,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 4461,
+     "qty": 6
+    },
+    {
+     "item_id": 4234,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5963",
+   "name": "Barbaric Leggings",
+   "product_item_id": 5963,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    },
+    {
+     "item_id": 1206,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4258",
+   "name": "Guardian Belt",
+   "product_item_id": 4258,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 4
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    },
+    {
+     "item_id": 7071,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5782",
+   "name": "Thick Murloc Armor",
+   "product_item_id": 5782,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 5785,
+     "qty": 12
+    },
+    {
+     "item_id": 4236,
+     "qty": 1
+    },
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 2321,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5964",
+   "name": "Barbaric Shoulders",
+   "product_item_id": 5964,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 4236,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7374",
+   "name": "Dusky Leather Armor",
+   "product_item_id": 7374,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 3824,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7375",
+   "name": "Green Whelp Armor",
+   "product_item_id": 7375,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7392,
+     "qty": 4
+    },
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4256",
+   "name": "Guardian Armor",
+   "product_item_id": 4256,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 12
+    },
+    {
+     "item_id": 3824,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7377",
+   "name": "Frost Leather Cloak",
+   "product_item_id": 7377,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 6
+    },
+    {
+     "item_id": 7067,
+     "qty": 2
+    },
+    {
+     "item_id": 7070,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4259",
+   "name": "Green Leather Bracers",
+   "product_item_id": 4259,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 6
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7378",
+   "name": "Dusky Bracers",
+   "product_item_id": 7378,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 16
+    },
+    {
+     "item_id": 2325,
+     "qty": 1
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4262",
+   "name": "Gem-studded Leather Belt",
+   "product_item_id": 4262,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 4236,
+     "qty": 4
+    },
+    {
+     "item_id": 5500,
+     "qty": 1
+    },
+    {
+     "item_id": 1529,
+     "qty": 1
+    },
+    {
+     "item_id": 3864,
+     "qty": 1
+    },
+    {
+     "item_id": 2321,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5965",
+   "name": "Guardian Cloak",
+   "product_item_id": 5965,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 14
+    },
+    {
+     "item_id": 4305,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5739",
+   "name": "Barbaric Harness",
+   "product_item_id": 5739,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 14
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    },
+    {
+     "item_id": 7071,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-17721",
+   "name": "Gloves of the Greatfather",
+   "product_item_id": 17721,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 7067,
+     "qty": 4
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7386",
+   "name": "Green Whelp Bracers",
+   "product_item_id": 7386,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 7392,
+     "qty": 6
+    },
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5966",
+   "name": "Guardian Gloves",
+   "product_item_id": 5966,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 4
+    },
+    {
+     "item_id": 4236,
+     "qty": 1
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-5783",
+   "name": "Murloc Scale Bracers",
+   "product_item_id": 5783,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 5785,
+     "qty": 16
+    },
+    {
+     "item_id": 4236,
+     "qty": 1
+    },
+    {
+     "item_id": 4234,
+     "qty": 14
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7387",
+   "name": "Dusky Belt",
+   "product_item_id": 7387,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 4305,
+     "qty": 2
+    },
+    {
+     "item_id": 2325,
+     "qty": 2
+    },
+    {
+     "item_id": 7071,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4260",
+   "name": "Guardian Leather Bracers",
+   "product_item_id": 4260,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 6
+    },
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4264",
+   "name": "Barbaric Belt",
+   "product_item_id": 4264,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 6
+    },
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4096,
+     "qty": 2
+    },
+    {
+     "item_id": 5633,
+     "qty": 1
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    },
+    {
+     "item_id": 7071,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8174",
+   "name": "Comfortable Leather Hat",
+   "product_item_id": 8174,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 12
+    },
+    {
+     "item_id": 4236,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8172",
+   "name": "Cured Thick Hide",
+   "product_item_id": 8172,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8169,
+     "qty": 1
+    },
+    {
+     "item_id": 8150,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7390",
+   "name": "Dusky Boots",
+   "product_item_id": 7390,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 8
+    },
+    {
+     "item_id": 10285,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18238",
+   "name": "Shadowskin Gloves",
+   "product_item_id": 18238,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 6
+    },
+    {
+     "item_id": 10285,
+     "qty": 8
+    },
+    {
+     "item_id": 4236,
+     "qty": 4
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-7391",
+   "name": "Swift Boots",
+   "product_item_id": 7391,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 10
+    },
+    {
+     "item_id": 2459,
+     "qty": 2
+    },
+    {
+     "item_id": 4337,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8173",
+   "name": "Thick Armor Kit",
+   "product_item_id": 8173,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 5
+    },
+    {
+     "item_id": 4291,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-4304",
+   "name": "Thick Leather",
+   "product_item_id": 4304,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4234,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8176",
+   "name": "Nightscape Headband",
+   "product_item_id": 8176,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 5
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8175",
+   "name": "Nightscape Tunic",
+   "product_item_id": 8175,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 7
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8187",
+   "name": "Turtle Scale Gloves",
+   "product_item_id": 8187,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 6
+    },
+    {
+     "item_id": 8167,
+     "qty": 8
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8192",
+   "name": "Nightscape Shoulders",
+   "product_item_id": 8192,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 8
+    },
+    {
+     "item_id": 4338,
+     "qty": 6
+    },
+    {
+     "item_id": 4291,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8198",
+   "name": "Turtle Scale Bracers",
+   "product_item_id": 8198,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 8
+    },
+    {
+     "item_id": 8167,
+     "qty": 12
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8189",
+   "name": "Turtle Scale Breastplate",
+   "product_item_id": 8189,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 6
+    },
+    {
+     "item_id": 8167,
+     "qty": 12
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8200",
+   "name": "Big Voodoo Robe",
+   "product_item_id": 8200,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8151,
+     "qty": 4
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8201",
+   "name": "Big Voodoo Mask",
+   "product_item_id": 8201,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 8
+    },
+    {
+     "item_id": 8151,
+     "qty": 6
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8205",
+   "name": "Tough Scorpid Bracers",
+   "product_item_id": 8205,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8154,
+     "qty": 4
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8203",
+   "name": "Tough Scorpid Breastplate",
+   "product_item_id": 8203,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 12
+    },
+    {
+     "item_id": 8154,
+     "qty": 12
+    },
+    {
+     "item_id": 4291,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8210",
+   "name": "Wild Leather Shoulders",
+   "product_item_id": 8210,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8153,
+     "qty": 1
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8347",
+   "name": "Dragonscale Gauntlets",
+   "product_item_id": 8347,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 24
+    },
+    {
+     "item_id": 8165,
+     "qty": 12
+    },
+    {
+     "item_id": 8343,
+     "qty": 4
+    },
+    {
+     "item_id": 8172,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8217",
+   "name": "Quickdraw Quiver",
+   "product_item_id": 8217,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 12
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    },
+    {
+     "item_id": 8949,
+     "qty": 1
+    },
+    {
+     "item_id": 4291,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8218",
+   "name": "Thick Leather Ammo Pouch",
+   "product_item_id": 8218,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    },
+    {
+     "item_id": 8951,
+     "qty": 1
+    },
+    {
+     "item_id": 4291,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8204",
+   "name": "Tough Scorpid Gloves",
+   "product_item_id": 8204,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 6
+    },
+    {
+     "item_id": 8154,
+     "qty": 8
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8214",
+   "name": "Wild Leather Helmet",
+   "product_item_id": 8214,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8153,
+     "qty": 2
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8211",
+   "name": "Wild Leather Vest",
+   "product_item_id": 8211,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 12
+    },
+    {
+     "item_id": 8153,
+     "qty": 2
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8345",
+   "name": "Wolfshead Helm",
+   "product_item_id": 8345,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 18
+    },
+    {
+     "item_id": 8153,
+     "qty": 12
+    },
+    {
+     "item_id": 8172,
+     "qty": 4
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8346",
+   "name": "Gauntlets of the Sea",
+   "product_item_id": 8346,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 20
+    },
+    {
+     "item_id": 7079,
+     "qty": 4
+    },
+    {
+     "item_id": 8172,
+     "qty": 1
+    },
+    {
+     "item_id": 8343,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8193",
+   "name": "Nightscape Pants",
+   "product_item_id": 8193,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 4291,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8191",
+   "name": "Turtle Scale Helm",
+   "product_item_id": 8191,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 8167,
+     "qty": 24
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8197",
+   "name": "Nightscape Boots",
+   "product_item_id": 8197,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 16
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8209",
+   "name": "Tough Scorpid Boots",
+   "product_item_id": 8209,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 12
+    },
+    {
+     "item_id": 8154,
+     "qty": 12
+    },
+    {
+     "item_id": 4291,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8185",
+   "name": "Turtle Scale Leggings",
+   "product_item_id": 8185,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 8167,
+     "qty": 28
+    },
+    {
+     "item_id": 8343,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8216",
+   "name": "Big Voodoo Cloak",
+   "product_item_id": 8216,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 8152,
+     "qty": 4
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8202",
+   "name": "Big Voodoo Pants",
+   "product_item_id": 8202,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8152,
+     "qty": 6
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8207",
+   "name": "Tough Scorpid Shoulders",
+   "product_item_id": 8207,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 12
+    },
+    {
+     "item_id": 8154,
+     "qty": 16
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8206",
+   "name": "Tough Scorpid Leggings",
+   "product_item_id": 8206,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 8154,
+     "qty": 8
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8213",
+   "name": "Wild Leather Boots",
+   "product_item_id": 8213,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 14
+    },
+    {
+     "item_id": 8153,
+     "qty": 4
+    },
+    {
+     "item_id": 8172,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15407",
+   "name": "Cured Rugged Hide",
+   "product_item_id": 15407,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8171,
+     "qty": 1
+    },
+    {
+     "item_id": 15409,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8349",
+   "name": "Feathered Breastplate",
+   "product_item_id": 8349,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 25
+    },
+    {
+     "item_id": 17056,
+     "qty": 20
+    },
+    {
+     "item_id": 7971,
+     "qty": 2
+    },
+    {
+     "item_id": 8172,
+     "qty": 4
+    },
+    {
+     "item_id": 8343,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8348",
+   "name": "Helm of Fire",
+   "product_item_id": 8348,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 30
+    },
+    {
+     "item_id": 7077,
+     "qty": 8
+    },
+    {
+     "item_id": 8172,
+     "qty": 2
+    },
+    {
+     "item_id": 8343,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15564",
+   "name": "Rugged Armor Kit",
+   "product_item_id": 15564,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8170",
+   "name": "Rugged Leather",
+   "product_item_id": 8170,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8208",
+   "name": "Tough Scorpid Helm",
+   "product_item_id": 8208,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 10
+    },
+    {
+     "item_id": 8154,
+     "qty": 20
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8215",
+   "name": "Wild Leather Cloak",
+   "product_item_id": 8215,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 16
+    },
+    {
+     "item_id": 8153,
+     "qty": 6
+    },
+    {
+     "item_id": 8172,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8212",
+   "name": "Wild Leather Leggings",
+   "product_item_id": 8212,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 16
+    },
+    {
+     "item_id": 8153,
+     "qty": 6
+    },
+    {
+     "item_id": 8172,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-8367",
+   "name": "Dragonscale Breastplate",
+   "product_item_id": 8367,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 40
+    },
+    {
+     "item_id": 8165,
+     "qty": 30
+    },
+    {
+     "item_id": 8343,
+     "qty": 4
+    },
+    {
+     "item_id": 8172,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15077",
+   "name": "Heavy Scorpid Bracers",
+   "product_item_id": 15077,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 4
+    },
+    {
+     "item_id": 15408,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15045",
+   "name": "Green Dragonscale Breastplate",
+   "product_item_id": 15045,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 15412,
+     "qty": 25
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15083",
+   "name": "Wicked Leather Gauntlets",
+   "product_item_id": 15083,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 2325,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15074",
+   "name": "Chimeric Gloves",
+   "product_item_id": 15074,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 12803,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15076",
+   "name": "Heavy Scorpid Vest",
+   "product_item_id": 15076,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 15408,
+     "qty": 6
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15084",
+   "name": "Wicked Leather Bracers",
+   "product_item_id": 15084,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 2325,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15046",
+   "name": "Green Dragonscale Leggings",
+   "product_item_id": 15046,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 15412,
+     "qty": 25
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15067",
+   "name": "Ironfeather Shoulders",
+   "product_item_id": 15067,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 24
+    },
+    {
+     "item_id": 17056,
+     "qty": 40
+    },
+    {
+     "item_id": 1529,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15061",
+   "name": "Living Shoulders",
+   "product_item_id": 15061,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15091",
+   "name": "Runic Leather Gauntlets",
+   "product_item_id": 15091,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 10
+    },
+    {
+     "item_id": 14047,
+     "qty": 6
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15054",
+   "name": "Volcanic Leggings",
+   "product_item_id": 15054,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 7078,
+     "qty": 1
+    },
+    {
+     "item_id": 7075,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15073",
+   "name": "Chimeric Boots",
+   "product_item_id": 15073,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 4
+    },
+    {
+     "item_id": 12803,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15071",
+   "name": "Frostsaber Boots",
+   "product_item_id": 15071,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 4
+    },
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15078",
+   "name": "Heavy Scorpid Gauntlets",
+   "product_item_id": 15078,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 15408,
+     "qty": 8
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15092",
+   "name": "Runic Leather Bracers",
+   "product_item_id": 15092,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 7971,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15057",
+   "name": "Stormshroud Pants",
+   "product_item_id": 15057,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 16
+    },
+    {
+     "item_id": 7082,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15064",
+   "name": "Warbear Harness",
+   "product_item_id": 15064,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 28
+    },
+    {
+     "item_id": 15419,
+     "qty": 12
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15072",
+   "name": "Chimeric Leggings",
+   "product_item_id": 15072,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 12803,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20296",
+   "name": "Green Dragonscale Gauntlets",
+   "product_item_id": 20296,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 15412,
+     "qty": 30
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15082",
+   "name": "Heavy Scorpid Belt",
+   "product_item_id": 15082,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 15408,
+     "qty": 8
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15093",
+   "name": "Runic Leather Belt",
+   "product_item_id": 15093,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 10
+    },
+    {
+     "item_id": 14047,
+     "qty": 10
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15086",
+   "name": "Wicked Leather Headband",
+   "product_item_id": 15086,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 2325,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15048",
+   "name": "Blue Dragonscale Breastplate",
+   "product_item_id": 15048,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 28
+    },
+    {
+     "item_id": 15415,
+     "qty": 30
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15069",
+   "name": "Frostsaber Leggings",
+   "product_item_id": 15069,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18258",
+   "name": "Gordok Ogre Suit",
+   "product_item_id": 18258,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 4
+    },
+    {
+     "item_id": 14048,
+     "qty": 2
+    },
+    {
+     "item_id": 18240,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15079",
+   "name": "Heavy Scorpid Leggings",
+   "product_item_id": 15079,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 15408,
+     "qty": 12
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15060",
+   "name": "Living Leggings",
+   "product_item_id": 15060,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 16
+    },
+    {
+     "item_id": 12803,
+     "qty": 6
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15056",
+   "name": "Stormshroud Armor",
+   "product_item_id": 15056,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 16
+    },
+    {
+     "item_id": 7082,
+     "qty": 3
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15053",
+   "name": "Volcanic Breastplate",
+   "product_item_id": 15053,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 7078,
+     "qty": 1
+    },
+    {
+     "item_id": 7076,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15065",
+   "name": "Warbear Woolies",
+   "product_item_id": 15065,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 24
+    },
+    {
+     "item_id": 15419,
+     "qty": 14
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15050",
+   "name": "Black Dragonscale Breastplate",
+   "product_item_id": 15050,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 25
+    },
+    {
+     "item_id": 15416,
+     "qty": 25
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15075",
+   "name": "Chimeric Vest",
+   "product_item_id": 15075,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 10
+    },
+    {
+     "item_id": 12803,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19052",
+   "name": "Dawn Treaders",
+   "product_item_id": 19052,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 30
+    },
+    {
+     "item_id": 12809,
+     "qty": 2
+    },
+    {
+     "item_id": 7080,
+     "qty": 4
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15063",
+   "name": "Devilsaur Gauntlets",
+   "product_item_id": 15063,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 30
+    },
+    {
+     "item_id": 15417,
+     "qty": 8
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15066",
+   "name": "Ironfeather Breastplate",
+   "product_item_id": 15066,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 35
+    },
+    {
+     "item_id": 17056,
+     "qty": 40
+    },
+    {
+     "item_id": 1529,
+     "qty": 1
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19044",
+   "name": "Might of the Timbermaw",
+   "product_item_id": 19044,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 30
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15094",
+   "name": "Runic Leather Headband",
+   "product_item_id": 15094,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 14
+    },
+    {
+     "item_id": 14047,
+     "qty": 10
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15087",
+   "name": "Wicked Leather Pants",
+   "product_item_id": 15087,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 2325,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15049",
+   "name": "Blue Dragonscale Shoulders",
+   "product_item_id": 15049,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 28
+    },
+    {
+     "item_id": 15415,
+     "qty": 30
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-16982",
+   "name": "Corehound Boots",
+   "product_item_id": 16982,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17012,
+     "qty": 20
+    },
+    {
+     "item_id": 17010,
+     "qty": 6
+    },
+    {
+     "item_id": 17011,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15070",
+   "name": "Frostsaber Gloves",
+   "product_item_id": 15070,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 6
+    },
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15080",
+   "name": "Heavy Scorpid Helm",
+   "product_item_id": 15080,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 8
+    },
+    {
+     "item_id": 15408,
+     "qty": 12
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15058",
+   "name": "Stormshroud Shoulders",
+   "product_item_id": 15058,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 7082,
+     "qty": 3
+    },
+    {
+     "item_id": 14227,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-16984",
+   "name": "Black Dragonscale Boots",
+   "product_item_id": 16984,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 15416,
+     "qty": 18
+    },
+    {
+     "item_id": 17010,
+     "qty": 3
+    },
+    {
+     "item_id": 17011,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15052",
+   "name": "Black Dragonscale Leggings",
+   "product_item_id": 15052,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 25
+    },
+    {
+     "item_id": 15416,
+     "qty": 25
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15051",
+   "name": "Black Dragonscale Shoulders",
+   "product_item_id": 15051,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 15416,
+     "qty": 15
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19688",
+   "name": "Blood Tiger Breastplate",
+   "product_item_id": 19688,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 19768,
+     "qty": 25
+    },
+    {
+     "item_id": 15407,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19689",
+   "name": "Blood Tiger Shoulders",
+   "product_item_id": 19689,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 19768,
+     "qty": 25
+    },
+    {
+     "item_id": 15407,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20295",
+   "name": "Blue Dragonscale Leggings",
+   "product_item_id": 20295,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 28
+    },
+    {
+     "item_id": 15415,
+     "qty": 36
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22761",
+   "name": "Bramblewood Belt",
+   "product_item_id": 22761,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 4
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22760",
+   "name": "Bramblewood Boots",
+   "product_item_id": 22760,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 6
+    },
+    {
+     "item_id": 18512,
+     "qty": 2
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22759",
+   "name": "Bramblewood Helm",
+   "product_item_id": 22759,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 19726,
+     "qty": 2
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18509",
+   "name": "Chromatic Cloak",
+   "product_item_id": 18509,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 25
+    },
+    {
+     "item_id": 12607,
+     "qty": 4
+    },
+    {
+     "item_id": 15416,
+     "qty": 12
+    },
+    {
+     "item_id": 15414,
+     "qty": 12
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19157",
+   "name": "Chromatic Gauntlets",
+   "product_item_id": 19157,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17010,
+     "qty": 3
+    },
+    {
+     "item_id": 17011,
+     "qty": 2
+    },
+    {
+     "item_id": 17012,
+     "qty": 8
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18251",
+   "name": "Core Armor Kit",
+   "product_item_id": 18251,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 17012,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19162",
+   "name": "Corehound Belt",
+   "product_item_id": 19162,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17010,
+     "qty": 4
+    },
+    {
+     "item_id": 17012,
+     "qty": 12
+    },
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15062",
+   "name": "Devilsaur Leggings",
+   "product_item_id": 15062,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 30
+    },
+    {
+     "item_id": 15417,
+     "qty": 14
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20380",
+   "name": "Dreamscale Breastplate",
+   "product_item_id": 20380,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 20381,
+     "qty": 3
+    },
+    {
+     "item_id": 12803,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15068",
+   "name": "Frostsaber Tunic",
+   "product_item_id": 15068,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18504",
+   "name": "Girdle of Insight",
+   "product_item_id": 18504,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 12804,
+     "qty": 12
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19058",
+   "name": "Golden Mantle of the Dawn",
+   "product_item_id": 19058,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 8
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 12809,
+     "qty": 4
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15081",
+   "name": "Heavy Scorpid Shoulders",
+   "product_item_id": 15081,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 14
+    },
+    {
+     "item_id": 15408,
+     "qty": 14
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18510",
+   "name": "Hide of the Wild",
+   "product_item_id": 18510,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 30
+    },
+    {
+     "item_id": 18512,
+     "qty": 5
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22665",
+   "name": "Icy Scale Bracers",
+   "product_item_id": 22665,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 4
+    },
+    {
+     "item_id": 15408,
+     "qty": 16
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22664",
+   "name": "Icy Scale Breastplate",
+   "product_item_id": 22664,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 7
+    },
+    {
+     "item_id": 15408,
+     "qty": 24
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 4
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22666",
+   "name": "Icy Scale Gauntlets",
+   "product_item_id": 22666,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 5
+    },
+    {
+     "item_id": 15408,
+     "qty": 16
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 3
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19149",
+   "name": "Lava Belt",
+   "product_item_id": 19149,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 2
+    },
+    {
+     "item_id": 17012,
+     "qty": 2
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15059",
+   "name": "Living Breastplate",
+   "product_item_id": 15059,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 16
+    },
+    {
+     "item_id": 12803,
+     "qty": 8
+    },
+    {
+     "item_id": 14342,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19163",
+   "name": "Molten Belt",
+   "product_item_id": 19163,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17010,
+     "qty": 2
+    },
+    {
+     "item_id": 17011,
+     "qty": 2
+    },
+    {
+     "item_id": 17012,
+     "qty": 2
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-16983",
+   "name": "Molten Helm",
+   "product_item_id": 16983,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17012,
+     "qty": 12
+    },
+    {
+     "item_id": 17010,
+     "qty": 3
+    },
+    {
+     "item_id": 17011,
+     "qty": 3
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18506",
+   "name": "Mongoose Boots",
+   "product_item_id": 18506,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 7082,
+     "qty": 6
+    },
+    {
+     "item_id": 11754,
+     "qty": 4
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15138",
+   "name": "Onyxia Scale Cloak",
+   "product_item_id": 15138,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 15410,
+     "qty": 1
+    },
+    {
+     "item_id": 14044,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22663",
+   "name": "Polar Bracers",
+   "product_item_id": 22663,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 4
+    },
+    {
+     "item_id": 12810,
+     "qty": 12
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22662",
+   "name": "Polar Gloves",
+   "product_item_id": 22662,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 5
+    },
+    {
+     "item_id": 12810,
+     "qty": 12
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 3
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-22661",
+   "name": "Polar Tunic",
+   "product_item_id": 22661,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 7
+    },
+    {
+     "item_id": 12810,
+     "qty": 16
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 4
+    },
+    {
+     "item_id": 14227,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19687",
+   "name": "Primal Batskin Bracers",
+   "product_item_id": 19687,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 19767,
+     "qty": 8
+    },
+    {
+     "item_id": 15407,
+     "qty": 3
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19686",
+   "name": "Primal Batskin Gloves",
+   "product_item_id": 19686,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 19767,
+     "qty": 10
+    },
+    {
+     "item_id": 15407,
+     "qty": 4
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19685",
+   "name": "Primal Batskin Jerkin",
+   "product_item_id": 19685,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 19767,
+     "qty": 14
+    },
+    {
+     "item_id": 15407,
+     "qty": 5
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15047",
+   "name": "Red Dragonscale Breastplate",
+   "product_item_id": 15047,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 40
+    },
+    {
+     "item_id": 15414,
+     "qty": 30
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15090",
+   "name": "Runic Leather Armor",
+   "product_item_id": 15090,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 22
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    },
+    {
+     "item_id": 14047,
+     "qty": 16
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15095",
+   "name": "Runic Leather Pants",
+   "product_item_id": 15095,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 18
+    },
+    {
+     "item_id": 14047,
+     "qty": 12
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15096",
+   "name": "Runic Leather Shoulders",
+   "product_item_id": 15096,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 16
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    },
+    {
+     "item_id": 14047,
+     "qty": 18
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20476",
+   "name": "Sandstalker Bracers",
+   "product_item_id": 20476,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20501,
+     "qty": 1
+    },
+    {
+     "item_id": 20498,
+     "qty": 20
+    },
+    {
+     "item_id": 18512,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20478",
+   "name": "Sandstalker Breastplate",
+   "product_item_id": 20478,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20501,
+     "qty": 3
+    },
+    {
+     "item_id": 20498,
+     "qty": 40
+    },
+    {
+     "item_id": 18512,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20477",
+   "name": "Sandstalker Gauntlets",
+   "product_item_id": 20477,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20501,
+     "qty": 2
+    },
+    {
+     "item_id": 20498,
+     "qty": 30
+    },
+    {
+     "item_id": 18512,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18511",
+   "name": "Shifting Cloak",
+   "product_item_id": 18511,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 10
+    },
+    {
+     "item_id": 12753,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20481",
+   "name": "Spitfire Bracers",
+   "product_item_id": 20481,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20500,
+     "qty": 1
+    },
+    {
+     "item_id": 20498,
+     "qty": 20
+    },
+    {
+     "item_id": 7078,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20479",
+   "name": "Spitfire Breastplate",
+   "product_item_id": 20479,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20500,
+     "qty": 3
+    },
+    {
+     "item_id": 20498,
+     "qty": 40
+    },
+    {
+     "item_id": 7078,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-20480",
+   "name": "Spitfire Gauntlets",
+   "product_item_id": 20480,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 20500,
+     "qty": 2
+    },
+    {
+     "item_id": 20498,
+     "qty": 30
+    },
+    {
+     "item_id": 7078,
+     "qty": 2
+    },
+    {
+     "item_id": 15407,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-21278",
+   "name": "Stormshroud Gloves",
+   "product_item_id": 21278,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 6
+    },
+    {
+     "item_id": 7082,
+     "qty": 4
+    },
+    {
+     "item_id": 14227,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-18508",
+   "name": "Swift Flight Bracers",
+   "product_item_id": 18508,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 12
+    },
+    {
+     "item_id": 18512,
+     "qty": 8
+    },
+    {
+     "item_id": 15407,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-19049",
+   "name": "Timbermaw Brawlers",
+   "product_item_id": 19049,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12810,
+     "qty": 8
+    },
+    {
+     "item_id": 12804,
+     "qty": 6
+    },
+    {
+     "item_id": 12803,
+     "qty": 6
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14227,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15055",
+   "name": "Volcanic Shoulders",
+   "product_item_id": 15055,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 10
+    },
+    {
+     "item_id": 7078,
+     "qty": 1
+    },
+    {
+     "item_id": 7076,
+     "qty": 1
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15085",
+   "name": "Wicked Leather Armor",
+   "product_item_id": 15085,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 20
+    },
+    {
+     "item_id": 15407,
+     "qty": 2
+    },
+    {
+     "item_id": 14256,
+     "qty": 2
+    },
+    {
+     "item_id": 2325,
+     "qty": 4
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "leatherworking-15088",
+   "name": "Wicked Leather Belt",
+   "product_item_id": 15088,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 14
+    },
+    {
+     "item_id": 2325,
+     "qty": 2
+    },
+    {
+     "item_id": 14341,
+     "qty": 2
+    }
+   ]
+  }
+ ]
+}

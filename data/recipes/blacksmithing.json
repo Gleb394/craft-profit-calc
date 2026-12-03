@@ -1,0 +1,6710 @@
+{
+ "profession": "blacksmithing",
+ "source": "wow-classic-items 2.0.1 (MIT)",
+ "recipes": [
+  {
+   "id": "blacksmithing-2853",
+   "name": "Copper Bracers",
+   "product_item_id": 2853,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2852",
+   "name": "Copper Chain Pants",
+   "product_item_id": 2852,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-10421",
+   "name": "Rough Copper Vest",
+   "product_item_id": 10421,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2862",
+   "name": "Rough Sharpening Stone",
+   "product_item_id": 2862,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2835,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3239",
+   "name": "Rough Weightstone",
+   "product_item_id": 3239,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2835,
+     "qty": 1
+    },
+    {
+     "item_id": 2589,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2844",
+   "name": "Copper Mace",
+   "product_item_id": 2844,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 15,
+   "yellow_at": 40,
+   "green_at": 55,
+   "grey_at": 70,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 1
+    },
+    {
+     "item_id": 2589,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2845",
+   "name": "Copper Axe",
+   "product_item_id": 2845,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 20,
+   "yellow_at": 45,
+   "green_at": 60,
+   "grey_at": 75,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 1
+    },
+    {
+     "item_id": 2589,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3469",
+   "name": "Copper Chain Boots",
+   "product_item_id": 3469,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 20,
+   "yellow_at": 45,
+   "green_at": 60,
+   "grey_at": 75,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2847",
+   "name": "Copper Shortsword",
+   "product_item_id": 2847,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 25,
+   "yellow_at": 50,
+   "green_at": 65,
+   "grey_at": 80,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 1
+    },
+    {
+     "item_id": 2589,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3470",
+   "name": "Rough Grinding Stone",
+   "product_item_id": 3470,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 25,
+   "yellow_at": 50,
+   "green_at": 65,
+   "grey_at": 80,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2835,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7955",
+   "name": "Copper Claymore",
+   "product_item_id": 7955,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 30,
+   "yellow_at": 55,
+   "green_at": 70,
+   "grey_at": 85,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 10
+    },
+    {
+     "item_id": 2880,
+     "qty": 2
+    },
+    {
+     "item_id": 3470,
+     "qty": 1
+    },
+    {
+     "item_id": 2318,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7166",
+   "name": "Copper Dagger",
+   "product_item_id": 7166,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 30,
+   "yellow_at": 55,
+   "green_at": 70,
+   "grey_at": 85,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 1
+    },
+    {
+     "item_id": 3470,
+     "qty": 1
+    },
+    {
+     "item_id": 2318,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3488",
+   "name": "Copper Battle Axe",
+   "product_item_id": 3488,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 60,
+   "green_at": 75,
+   "grey_at": 90,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 12
+    },
+    {
+     "item_id": 2880,
+     "qty": 2
+    },
+    {
+     "item_id": 774,
+     "qty": 2
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    },
+    {
+     "item_id": 2318,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2851",
+   "name": "Copper Chain Belt",
+   "product_item_id": 2851,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 60,
+   "green_at": 75,
+   "grey_at": 90,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3471",
+   "name": "Copper Chain Vest",
+   "product_item_id": 3471,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 60,
+   "green_at": 75,
+   "grey_at": 90,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 8
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3472",
+   "name": "Runed Copper Gauntlets",
+   "product_item_id": 3472,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 40,
+   "yellow_at": 65,
+   "green_at": 80,
+   "grey_at": 95,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 8
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3473",
+   "name": "Runed Copper Pants",
+   "product_item_id": 3473,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 45,
+   "yellow_at": 70,
+   "green_at": 85,
+   "grey_at": 100,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 8
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    },
+    {
+     "item_id": 3470,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3474",
+   "name": "Gemmed Copper Gauntlets",
+   "product_item_id": 3474,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 60,
+   "yellow_at": 85,
+   "green_at": 100,
+   "grey_at": 115,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 8
+    },
+    {
+     "item_id": 818,
+     "qty": 1
+    },
+    {
+     "item_id": 774,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2863",
+   "name": "Coarse Sharpening Stone",
+   "product_item_id": 2863,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 65,
+   "yellow_at": 90,
+   "green_at": 105,
+   "grey_at": 120,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2836,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3240",
+   "name": "Coarse Weightstone",
+   "product_item_id": 3240,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 65,
+   "yellow_at": 90,
+   "green_at": 105,
+   "grey_at": 120,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2836,
+     "qty": 1
+    },
+    {
+     "item_id": 2592,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6214",
+   "name": "Heavy Copper Maul",
+   "product_item_id": 6214,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 65,
+   "yellow_at": 90,
+   "green_at": 105,
+   "grey_at": 120,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 12
+    },
+    {
+     "item_id": 2880,
+     "qty": 2
+    },
+    {
+     "item_id": 2318,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2857",
+   "name": "Runed Copper Belt",
+   "product_item_id": 2857,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 70,
+   "yellow_at": 95,
+   "green_at": 110,
+   "grey_at": 125,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3489",
+   "name": "Thick War Axe",
+   "product_item_id": 3489,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 70,
+   "yellow_at": 95,
+   "green_at": 110,
+   "grey_at": 125,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 10
+    },
+    {
+     "item_id": 2880,
+     "qty": 2
+    },
+    {
+     "item_id": 2842,
+     "qty": 2
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    },
+    {
+     "item_id": 2318,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3478",
+   "name": "Coarse Grinding Stone",
+   "product_item_id": 3478,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 75,
+   "yellow_at": 100,
+   "green_at": 115,
+   "grey_at": 130,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2836,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2864",
+   "name": "Runed Copper Breastplate",
+   "product_item_id": 2864,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 80,
+   "yellow_at": 105,
+   "green_at": 120,
+   "grey_at": 135,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 12
+    },
+    {
+     "item_id": 1210,
+     "qty": 1
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2854",
+   "name": "Runed Copper Bracers",
+   "product_item_id": 2854,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 10
+    },
+    {
+     "item_id": 3470,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3487",
+   "name": "Heavy Copper Broadsword",
+   "product_item_id": 3487,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 95,
+   "yellow_at": 120,
+   "green_at": 135,
+   "grey_at": 150,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 14
+    },
+    {
+     "item_id": 2880,
+     "qty": 2
+    },
+    {
+     "item_id": 818,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6350",
+   "name": "Rough Bronze Boots",
+   "product_item_id": 6350,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 95,
+   "yellow_at": 120,
+   "green_at": 135,
+   "grey_at": 150,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    },
+    {
+     "item_id": 3470,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6731",
+   "name": "Ironforge Breastplate",
+   "product_item_id": 6731,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 2840,
+     "qty": 16
+    },
+    {
+     "item_id": 818,
+     "qty": 2
+    },
+    {
+     "item_id": 3470,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6338",
+   "name": "Silver Rod",
+   "product_item_id": 6338,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2842,
+     "qty": 1
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-15869",
+   "name": "Silver Skeleton Key",
+   "product_item_id": 15869,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2842,
+     "qty": 1
+    },
+    {
+     "item_id": 3470,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3848",
+   "name": "Big Bronze Knife",
+   "product_item_id": 3848,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 130,
+   "green_at": 145,
+   "grey_at": 160,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 4
+    },
+    {
+     "item_id": 3470,
+     "qty": 2
+    },
+    {
+     "item_id": 818,
+     "qty": 1
+    },
+    {
+     "item_id": 2319,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2866",
+   "name": "Rough Bronze Cuirass",
+   "product_item_id": 2866,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 130,
+   "green_at": 145,
+   "grey_at": 160,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 7
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2865",
+   "name": "Rough Bronze Leggings",
+   "product_item_id": 2865,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 130,
+   "green_at": 145,
+   "grey_at": 160,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2848",
+   "name": "Bronze Mace",
+   "product_item_id": 2848,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    },
+    {
+     "item_id": 2880,
+     "qty": 4
+    },
+    {
+     "item_id": 2319,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-5540",
+   "name": "Pearl-handled Dagger",
+   "product_item_id": 5540,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 5498,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3480",
+   "name": "Rough Bronze Shoulders",
+   "product_item_id": 3480,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 5
+    },
+    {
+     "item_id": 3478,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2849",
+   "name": "Bronze Axe",
+   "product_item_id": 2849,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 140,
+   "green_at": 155,
+   "grey_at": 170,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 7
+    },
+    {
+     "item_id": 2880,
+     "qty": 4
+    },
+    {
+     "item_id": 2319,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2850",
+   "name": "Bronze Shortsword",
+   "product_item_id": 2850,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 5
+    },
+    {
+     "item_id": 2880,
+     "qty": 4
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2868",
+   "name": "Patterned Bronze Bracers",
+   "product_item_id": 2868,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 5
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7956",
+   "name": "Bronze Warhammer",
+   "product_item_id": 7956,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 8
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 2319,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3490",
+   "name": "Deadly Bronze Poniard",
+   "product_item_id": 3490,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 4
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 2459,
+     "qty": 1
+    },
+    {
+     "item_id": 1210,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3486",
+   "name": "Heavy Grinding Stone",
+   "product_item_id": 3486,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2838,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2871",
+   "name": "Heavy Sharpening Stone",
+   "product_item_id": 2871,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2838,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3241",
+   "name": "Heavy Weightstone",
+   "product_item_id": 3241,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2838,
+     "qty": 1
+    },
+    {
+     "item_id": 2592,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3481",
+   "name": "Silvered Bronze Shoulders",
+   "product_item_id": 3481,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 8
+    },
+    {
+     "item_id": 2842,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7957",
+   "name": "Bronze Greatsword",
+   "product_item_id": 7957,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 12
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3491",
+   "name": "Heavy Bronze Mace",
+   "product_item_id": 3491,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 8
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 1206,
+     "qty": 1
+    },
+    {
+     "item_id": 1210,
+     "qty": 1
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3482",
+   "name": "Silvered Bronze Boots",
+   "product_item_id": 3482,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 6
+    },
+    {
+     "item_id": 2842,
+     "qty": 1
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2869",
+   "name": "Silvered Bronze Breastplate",
+   "product_item_id": 2869,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 10
+    },
+    {
+     "item_id": 2842,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7958",
+   "name": "Bronze Battle Axe",
+   "product_item_id": 7958,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 14
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3483",
+   "name": "Silvered Bronze Gauntlets",
+   "product_item_id": 3483,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 8
+    },
+    {
+     "item_id": 2842,
+     "qty": 1
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-5541",
+   "name": "Iridescent Hammer",
+   "product_item_id": 5541,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 140,
+   "yellow_at": 165,
+   "green_at": 180,
+   "grey_at": 195,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 10
+    },
+    {
+     "item_id": 3466,
+     "qty": 1
+    },
+    {
+     "item_id": 5500,
+     "qty": 1
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3484",
+   "name": "Green Iron Boots",
+   "product_item_id": 3484,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 145,
+   "yellow_at": 170,
+   "green_at": 185,
+   "grey_at": 200,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 6
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3492",
+   "name": "Mighty Iron Hammer",
+   "product_item_id": 3492,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 145,
+   "yellow_at": 170,
+   "green_at": 185,
+   "grey_at": 200,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 6
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3391,
+     "qty": 1
+    },
+    {
+     "item_id": 1705,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2319,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-2870",
+   "name": "Shining Silver Breastplate",
+   "product_item_id": 2870,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 145,
+   "yellow_at": 170,
+   "green_at": 185,
+   "grey_at": 200,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 20
+    },
+    {
+     "item_id": 1206,
+     "qty": 2
+    },
+    {
+     "item_id": 1705,
+     "qty": 2
+    },
+    {
+     "item_id": 5500,
+     "qty": 2
+    },
+    {
+     "item_id": 2842,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11128",
+   "name": "Golden Rod",
+   "product_item_id": 11128,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3577,
+     "qty": 1
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-15870",
+   "name": "Golden Skeleton Key",
+   "product_item_id": 15870,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3577,
+     "qty": 1
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3485",
+   "name": "Green Iron Gauntlets",
+   "product_item_id": 3485,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 4
+    },
+    {
+     "item_id": 5498,
+     "qty": 2
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7071",
+   "name": "Iron Buckle",
+   "product_item_id": 7071,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6042",
+   "name": "Iron Shield Spike",
+   "product_item_id": 6042,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 6
+    },
+    {
+     "item_id": 3478,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3842",
+   "name": "Green Iron Leggings",
+   "product_item_id": 3842,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 8
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-10423",
+   "name": "Silvered Bronze Leggings",
+   "product_item_id": 10423,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2841,
+     "qty": 12
+    },
+    {
+     "item_id": 2842,
+     "qty": 4
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3851",
+   "name": "Solid Iron Maul",
+   "product_item_id": 3851,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 8
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    },
+    {
+     "item_id": 2842,
+     "qty": 4
+    },
+    {
+     "item_id": 4234,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7914",
+   "name": "Barbaric Iron Breastplate",
+   "product_item_id": 7914,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 20
+    },
+    {
+     "item_id": 3486,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7913",
+   "name": "Barbaric Iron Shoulders",
+   "product_item_id": 7913,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 8
+    },
+    {
+     "item_id": 5635,
+     "qty": 4
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3840",
+   "name": "Green Iron Shoulders",
+   "product_item_id": 3840,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 7
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3849",
+   "name": "Hardened Iron Shortsword",
+   "product_item_id": 3849,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 6
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    },
+    {
+     "item_id": 1705,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3835",
+   "name": "Green Iron Bracers",
+   "product_item_id": 3835,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 6
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6043",
+   "name": "Iron Counterweight",
+   "product_item_id": 6043,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 4
+    },
+    {
+     "item_id": 3478,
+     "qty": 2
+    },
+    {
+     "item_id": 1705,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3852",
+   "name": "Golden Iron Destroyer",
+   "product_item_id": 3852,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 10
+    },
+    {
+     "item_id": 3577,
+     "qty": 4
+    },
+    {
+     "item_id": 1705,
+     "qty": 2
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3843",
+   "name": "Golden Scale Leggings",
+   "product_item_id": 3843,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 10
+    },
+    {
+     "item_id": 3577,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3836",
+   "name": "Green Iron Helm",
+   "product_item_id": 3836,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 170,
+   "yellow_at": 195,
+   "green_at": 210,
+   "grey_at": 225,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 12
+    },
+    {
+     "item_id": 3864,
+     "qty": 1
+    },
+    {
+     "item_id": 2605,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7915",
+   "name": "Barbaric Iron Helm",
+   "product_item_id": 7915,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 10
+    },
+    {
+     "item_id": 5637,
+     "qty": 2
+    },
+    {
+     "item_id": 5635,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3841",
+   "name": "Golden Scale Shoulders",
+   "product_item_id": 3841,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 6
+    },
+    {
+     "item_id": 3577,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3850",
+   "name": "Jade Serpentblade",
+   "product_item_id": 3850,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 8
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    },
+    {
+     "item_id": 1529,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7916",
+   "name": "Barbaric Iron Boots",
+   "product_item_id": 7916,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 12
+    },
+    {
+     "item_id": 5637,
+     "qty": 4
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12259",
+   "name": "Glinting Steel Dagger",
+   "product_item_id": 12259,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 1206,
+     "qty": 1
+    },
+    {
+     "item_id": 7067,
+     "qty": 1
+    },
+    {
+     "item_id": 4234,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3844",
+   "name": "Green Iron Hauberk",
+   "product_item_id": 3844,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 20
+    },
+    {
+     "item_id": 3486,
+     "qty": 4
+    },
+    {
+     "item_id": 1529,
+     "qty": 2
+    },
+    {
+     "item_id": 1206,
+     "qty": 2
+    },
+    {
+     "item_id": 4255,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3853",
+   "name": "Moonsteel Broadsword",
+   "product_item_id": 3853,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 8
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    },
+    {
+     "item_id": 1705,
+     "qty": 3
+    },
+    {
+     "item_id": 4234,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7917",
+   "name": "Barbaric Iron Gloves",
+   "product_item_id": 7917,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 14
+    },
+    {
+     "item_id": 3486,
+     "qty": 3
+    },
+    {
+     "item_id": 5637,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6040",
+   "name": "Golden Scale Bracers",
+   "product_item_id": 6040,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 5
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3855",
+   "name": "Massive Iron Axe",
+   "product_item_id": 3855,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 14
+    },
+    {
+     "item_id": 3466,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    },
+    {
+     "item_id": 3577,
+     "qty": 4
+    },
+    {
+     "item_id": 4234,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3846",
+   "name": "Polished Steel Boots",
+   "product_item_id": 3846,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 8
+    },
+    {
+     "item_id": 3864,
+     "qty": 1
+    },
+    {
+     "item_id": 1705,
+     "qty": 1
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17704",
+   "name": "Edge of Winter",
+   "product_item_id": 17704,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3829,
+     "qty": 1
+    },
+    {
+     "item_id": 7070,
+     "qty": 2
+    },
+    {
+     "item_id": 7069,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3837",
+   "name": "Golden Scale Coif",
+   "product_item_id": 3837,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 8
+    },
+    {
+     "item_id": 3577,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12260",
+   "name": "Searing Golden Blade",
+   "product_item_id": 12260,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3577,
+     "qty": 4
+    },
+    {
+     "item_id": 7068,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-6041",
+   "name": "Steel Weapon Chain",
+   "product_item_id": 6041,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 8
+    },
+    {
+     "item_id": 3486,
+     "qty": 2
+    },
+    {
+     "item_id": 4234,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3845",
+   "name": "Golden Scale Cuirass",
+   "product_item_id": 3845,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 12
+    },
+    {
+     "item_id": 3577,
+     "qty": 2
+    },
+    {
+     "item_id": 3486,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3854",
+   "name": "Frost Tiger Blade",
+   "product_item_id": 3854,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 12
+    },
+    {
+     "item_id": 1529,
+     "qty": 2
+    },
+    {
+     "item_id": 3829,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3847",
+   "name": "Golden Scale Boots",
+   "product_item_id": 3847,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3577,
+     "qty": 4
+    },
+    {
+     "item_id": 3486,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-9060",
+   "name": "Inlaid Mithril Cylinder",
+   "product_item_id": 9060,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 5
+    },
+    {
+     "item_id": 3577,
+     "qty": 1
+    },
+    {
+     "item_id": 6037,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-3856",
+   "name": "Shadow Crescent Axe",
+   "product_item_id": 3856,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3864,
+     "qty": 2
+    },
+    {
+     "item_id": 3824,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7966",
+   "name": "Solid Grinding Stone",
+   "product_item_id": 7966,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7912,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7964",
+   "name": "Solid Sharpening Stone",
+   "product_item_id": 7964,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7912,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7965",
+   "name": "Solid Weightstone",
+   "product_item_id": 7965,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7912,
+     "qty": 1
+    },
+    {
+     "item_id": 4306,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7963",
+   "name": "Steel Breastplate",
+   "product_item_id": 7963,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 16
+    },
+    {
+     "item_id": 3486,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11144",
+   "name": "Truesilver Rod",
+   "product_item_id": 11144,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6037,
+     "qty": 1
+    },
+    {
+     "item_id": 3486,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-15871",
+   "name": "Truesilver Skeleton Key",
+   "product_item_id": 15871,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6037,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-9366",
+   "name": "Golden Scale Gauntlets",
+   "product_item_id": 9366,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 10
+    },
+    {
+     "item_id": 3577,
+     "qty": 4
+    },
+    {
+     "item_id": 3486,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7919",
+   "name": "Heavy Mithril Gauntlet",
+   "product_item_id": 7919,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 6
+    },
+    {
+     "item_id": 4338,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7918",
+   "name": "Heavy Mithril Shoulder",
+   "product_item_id": 7918,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 8
+    },
+    {
+     "item_id": 4234,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7941",
+   "name": "Heavy Mithril Axe",
+   "product_item_id": 7941,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 3864,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4234,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7921",
+   "name": "Heavy Mithril Pants",
+   "product_item_id": 7921,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7920",
+   "name": "Mithril Scale Pants",
+   "product_item_id": 7920,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7924",
+   "name": "Mithril Scale Bracers",
+   "product_item_id": 7924,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7967",
+   "name": "Mithril Shield Spike",
+   "product_item_id": 7967,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 4
+    },
+    {
+     "item_id": 6037,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7922",
+   "name": "Steel Plate Helm",
+   "product_item_id": 7922,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3859,
+     "qty": 14
+    },
+    {
+     "item_id": 3864,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7942",
+   "name": "Blue Glittering Axe",
+   "product_item_id": 7942,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 16
+    },
+    {
+     "item_id": 7909,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7927",
+   "name": "Ornate Mithril Gloves",
+   "product_item_id": 7927,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 10
+    },
+    {
+     "item_id": 4338,
+     "qty": 6
+    },
+    {
+     "item_id": 6037,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7926",
+   "name": "Ornate Mithril Pants",
+   "product_item_id": 7926,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 220,
+   "yellow_at": 245,
+   "green_at": 260,
+   "grey_at": 275,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 6037,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7928",
+   "name": "Ornate Mithril Shoulder",
+   "product_item_id": 7928,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 6037,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7938",
+   "name": "Truesilver Gauntlets",
+   "product_item_id": 7938,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 10
+    },
+    {
+     "item_id": 6037,
+     "qty": 8
+    },
+    {
+     "item_id": 7909,
+     "qty": 3
+    },
+    {
+     "item_id": 3864,
+     "qty": 3
+    },
+    {
+     "item_id": 5966,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7943",
+   "name": "Wicked Mithril Blade",
+   "product_item_id": 7943,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 6037,
+     "qty": 4
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7945",
+   "name": "Big Black Mace",
+   "product_item_id": 7945,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 16
+    },
+    {
+     "item_id": 7971,
+     "qty": 1
+    },
+    {
+     "item_id": 1210,
+     "qty": 4
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7930",
+   "name": "Heavy Mithril Breastplate",
+   "product_item_id": 7930,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7931",
+   "name": "Mithril Coif",
+   "product_item_id": 7931,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 10
+    },
+    {
+     "item_id": 4338,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7929",
+   "name": "Orcish War Leggings",
+   "product_item_id": 7929,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 7067,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7933",
+   "name": "Heavy Mithril Boots",
+   "product_item_id": 7933,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7932",
+   "name": "Mithril Scale Shoulders",
+   "product_item_id": 7932,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7969",
+   "name": "Mithril Spurs",
+   "product_item_id": 7969,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 4
+    },
+    {
+     "item_id": 7966,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7954",
+   "name": "The Shatterer",
+   "product_item_id": 7954,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 24
+    },
+    {
+     "item_id": 7075,
+     "qty": 4
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 3864,
+     "qty": 5
+    },
+    {
+     "item_id": 1529,
+     "qty": 5
+    },
+    {
+     "item_id": 7966,
+     "qty": 4
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7944",
+   "name": "Dazzling Mithril Rapier",
+   "product_item_id": 7944,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 7909,
+     "qty": 1
+    },
+    {
+     "item_id": 1705,
+     "qty": 2
+    },
+    {
+     "item_id": 1206,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4338,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7935",
+   "name": "Ornate Mithril Breastplate",
+   "product_item_id": 7935,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 16
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 7077,
+     "qty": 1
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7934",
+   "name": "Heavy Mithril Helm",
+   "product_item_id": 7934,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 7909,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7936",
+   "name": "Ornate Mithril Boots",
+   "product_item_id": 7936,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 14
+    },
+    {
+     "item_id": 6037,
+     "qty": 2
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 7909,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7937",
+   "name": "Ornate Mithril Helm",
+   "product_item_id": 7937,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 16
+    },
+    {
+     "item_id": 6037,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7961",
+   "name": "Phantom Blade",
+   "product_item_id": 7961,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 28
+    },
+    {
+     "item_id": 7081,
+     "qty": 6
+    },
+    {
+     "item_id": 6037,
+     "qty": 8
+    },
+    {
+     "item_id": 3823,
+     "qty": 2
+    },
+    {
+     "item_id": 7909,
+     "qty": 6
+    },
+    {
+     "item_id": 7966,
+     "qty": 4
+    },
+    {
+     "item_id": 4304,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7946",
+   "name": "Runed Mithril Hammer",
+   "product_item_id": 7946,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 18
+    },
+    {
+     "item_id": 7075,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7939",
+   "name": "Truesilver Breastplate",
+   "product_item_id": 7939,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 6037,
+     "qty": 12
+    },
+    {
+     "item_id": 7910,
+     "qty": 2
+    },
+    {
+     "item_id": 7971,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7959",
+   "name": "Blight",
+   "product_item_id": 7959,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 28
+    },
+    {
+     "item_id": 7972,
+     "qty": 10
+    },
+    {
+     "item_id": 6037,
+     "qty": 10
+    },
+    {
+     "item_id": 7966,
+     "qty": 6
+    },
+    {
+     "item_id": 4304,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12644",
+   "name": "Dense Grinding Stone",
+   "product_item_id": 12644,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12365,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12404",
+   "name": "Dense Sharpening Stone",
+   "product_item_id": 12404,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12365,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12643",
+   "name": "Dense Weightstone",
+   "product_item_id": 12643,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12365,
+     "qty": 1
+    },
+    {
+     "item_id": 14047,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12405",
+   "name": "Thorium Armor",
+   "product_item_id": 12405,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 16
+    },
+    {
+     "item_id": 12361,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12406",
+   "name": "Thorium Belt",
+   "product_item_id": 12406,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7947",
+   "name": "Ebon Shiv",
+   "product_item_id": 7947,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 12
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 7910,
+     "qty": 2
+    },
+    {
+     "item_id": 7966,
+     "qty": 1
+    },
+    {
+     "item_id": 4304,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12408",
+   "name": "Thorium Bracers",
+   "product_item_id": 12408,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12416",
+   "name": "Radiant Belt",
+   "product_item_id": 12416,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 10
+    },
+    {
+     "item_id": 7077,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-7960",
+   "name": "Truesilver Champion",
+   "product_item_id": 7960,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 30
+    },
+    {
+     "item_id": 6037,
+     "qty": 16
+    },
+    {
+     "item_id": 7910,
+     "qty": 6
+    },
+    {
+     "item_id": 7081,
+     "qty": 4
+    },
+    {
+     "item_id": 7966,
+     "qty": 8
+    },
+    {
+     "item_id": 4304,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11608",
+   "name": "Dark Iron Pulverizer",
+   "product_item_id": 11608,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 18
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12424",
+   "name": "Imperial Plate Belt",
+   "product_item_id": 12424,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 10
+    },
+    {
+     "item_id": 8170,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12428",
+   "name": "Imperial Plate Shoulders",
+   "product_item_id": 12428,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 8170,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11606",
+   "name": "Dark Iron Mail",
+   "product_item_id": 11606,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 10
+    },
+    {
+     "item_id": 7077,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12425",
+   "name": "Imperial Plate Bracers",
+   "product_item_id": 12425,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12415",
+   "name": "Radiant Breastplate",
+   "product_item_id": 12415,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    },
+    {
+     "item_id": 7077,
+     "qty": 2
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12624",
+   "name": "Wildthorn Mail",
+   "product_item_id": 12624,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12655,
+     "qty": 2
+    },
+    {
+     "item_id": 12803,
+     "qty": 4
+    },
+    {
+     "item_id": 8153,
+     "qty": 4
+    },
+    {
+     "item_id": 12364,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-16206",
+   "name": "Arcanite Rod",
+   "product_item_id": 16206,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 3
+    },
+    {
+     "item_id": 12644,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-15872",
+   "name": "Arcanite Skeleton Key",
+   "product_item_id": 15872,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 1
+    },
+    {
+     "item_id": 12644,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11607",
+   "name": "Dark Iron Sunderer",
+   "product_item_id": 11607,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 26
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12774",
+   "name": "Dawn's Edge",
+   "product_item_id": 12774,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 30
+    },
+    {
+     "item_id": 12655,
+     "qty": 4
+    },
+    {
+     "item_id": 7910,
+     "qty": 4
+    },
+    {
+     "item_id": 12361,
+     "qty": 4
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    },
+    {
+     "item_id": 8170,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12773",
+   "name": "Ornate Thorium Handaxe",
+   "product_item_id": 12773,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 10
+    },
+    {
+     "item_id": 12799,
+     "qty": 2
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    },
+    {
+     "item_id": 8170,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12645",
+   "name": "Thorium Shield Spike",
+   "product_item_id": 12645,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 4
+    },
+    {
+     "item_id": 12644,
+     "qty": 4
+    },
+    {
+     "item_id": 7076,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12777",
+   "name": "Blazing Rapier",
+   "product_item_id": 12777,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 10
+    },
+    {
+     "item_id": 7078,
+     "qty": 4
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    },
+    {
+     "item_id": 12800,
+     "qty": 2
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11605",
+   "name": "Dark Iron Shoulders",
+   "product_item_id": 11605,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 6
+    },
+    {
+     "item_id": 7077,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12776",
+   "name": "Enchanted Battlehammer",
+   "product_item_id": 12776,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12655,
+     "qty": 6
+    },
+    {
+     "item_id": 12364,
+     "qty": 2
+    },
+    {
+     "item_id": 12804,
+     "qty": 4
+    },
+    {
+     "item_id": 8170,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12775",
+   "name": "Huge Thorium Battleaxe",
+   "product_item_id": 12775,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 12644,
+     "qty": 6
+    },
+    {
+     "item_id": 8170,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12409",
+   "name": "Thorium Boots",
+   "product_item_id": 12409,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 8170,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12410",
+   "name": "Thorium Helm",
+   "product_item_id": 12410,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-11604",
+   "name": "Dark Iron Plate",
+   "product_item_id": 11604,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 20
+    },
+    {
+     "item_id": 7077,
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12628",
+   "name": "Demon Forged Breastplate",
+   "product_item_id": 12628,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12662,
+     "qty": 10
+    },
+    {
+     "item_id": 12361,
+     "qty": 4
+    },
+    {
+     "item_id": 7910,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12418",
+   "name": "Radiant Gloves",
+   "product_item_id": 12418,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12781",
+   "name": "Serenity",
+   "product_item_id": 12781,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 6
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 12804,
+     "qty": 4
+    },
+    {
+     "item_id": 12799,
+     "qty": 2
+    },
+    {
+     "item_id": 12361,
+     "qty": 2
+    },
+    {
+     "item_id": 12364,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12782",
+   "name": "Corruption",
+   "product_item_id": 12782,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 12662,
+     "qty": 16
+    },
+    {
+     "item_id": 12808,
+     "qty": 8
+    },
+    {
+     "item_id": 12361,
+     "qty": 2
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    },
+    {
+     "item_id": 8170,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12625",
+   "name": "Dawnbringer Shoulders",
+   "product_item_id": 12625,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12360,
+     "qty": 4
+    },
+    {
+     "item_id": 12364,
+     "qty": 2
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12631",
+   "name": "Fiery Plate Gauntlets",
+   "product_item_id": 12631,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12655,
+     "qty": 6
+    },
+    {
+     "item_id": 7078,
+     "qty": 2
+    },
+    {
+     "item_id": 7910,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19051",
+   "name": "Girdle of the Dawn",
+   "product_item_id": 19051,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 8
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 12811,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19043",
+   "name": "Heavy Timbermaw Belt",
+   "product_item_id": 19043,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 7076,
+     "qty": 3
+    },
+    {
+     "item_id": 12803,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12419",
+   "name": "Radiant Boots",
+   "product_item_id": 12419,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 14
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12792",
+   "name": "Volcanic Hammer",
+   "product_item_id": 12792,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 30
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    },
+    {
+     "item_id": 7910,
+     "qty": 4
+    },
+    {
+     "item_id": 8170,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17014",
+   "name": "Dark Iron Bracers",
+   "product_item_id": 17014,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 4
+    },
+    {
+     "item_id": 17010,
+     "qty": 2
+    },
+    {
+     "item_id": 17011,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-16989",
+   "name": "Fiery Chain Girdle",
+   "product_item_id": 16989,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 6
+    },
+    {
+     "item_id": 17010,
+     "qty": 3
+    },
+    {
+     "item_id": 17011,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12426",
+   "name": "Imperial Plate Boots",
+   "product_item_id": 12426,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12427",
+   "name": "Imperial Plate Helm",
+   "product_item_id": 12427,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12417",
+   "name": "Radiant Circlet",
+   "product_item_id": 12417,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12632",
+   "name": "Storm Gauntlets",
+   "product_item_id": 12632,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12655,
+     "qty": 4
+    },
+    {
+     "item_id": 7080,
+     "qty": 4
+    },
+    {
+     "item_id": 12361,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12798",
+   "name": "Annihilator",
+   "product_item_id": 12798,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 12808,
+     "qty": 10
+    },
+    {
+     "item_id": 12364,
+     "qty": 8
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12790",
+   "name": "Arcanite Champion",
+   "product_item_id": 12790,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 15
+    },
+    {
+     "item_id": 12800,
+     "qty": 8
+    },
+    {
+     "item_id": 12811,
+     "qty": 1
+    },
+    {
+     "item_id": 12799,
+     "qty": 4
+    },
+    {
+     "item_id": 12810,
+     "qty": 8
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12784",
+   "name": "Arcanite Reaper",
+   "product_item_id": 12784,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 20
+    },
+    {
+     "item_id": 12810,
+     "qty": 6
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19166",
+   "name": "Black Amnesty",
+   "product_item_id": 19166,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 3
+    },
+    {
+     "item_id": 17010,
+     "qty": 6
+    },
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 11382,
+     "qty": 1
+    },
+    {
+     "item_id": 11371,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22194",
+   "name": "Black Grasp of the Destroyer",
+   "product_item_id": 22194,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 22203,
+     "qty": 8
+    },
+    {
+     "item_id": 22202,
+     "qty": 24
+    },
+    {
+     "item_id": 12810,
+     "qty": 8
+    },
+    {
+     "item_id": 13512,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19167",
+   "name": "Blackfury",
+   "product_item_id": 19167,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 5
+    },
+    {
+     "item_id": 17010,
+     "qty": 2
+    },
+    {
+     "item_id": 12360,
+     "qty": 16
+    },
+    {
+     "item_id": 11371,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19168",
+   "name": "Blackguard",
+   "product_item_id": 19168,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 6
+    },
+    {
+     "item_id": 17010,
+     "qty": 6
+    },
+    {
+     "item_id": 12360,
+     "qty": 10
+    },
+    {
+     "item_id": 11371,
+     "qty": 6
+    },
+    {
+     "item_id": 12809,
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19690",
+   "name": "Bloodsoul Breastplate",
+   "product_item_id": 19690,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 19774,
+     "qty": 10
+    },
+    {
+     "item_id": 7910,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19692",
+   "name": "Bloodsoul Gauntlets",
+   "product_item_id": 19692,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 19774,
+     "qty": 6
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19691",
+   "name": "Bloodsoul Shoulders",
+   "product_item_id": 19691,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 16
+    },
+    {
+     "item_id": 19774,
+     "qty": 8
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-20039",
+   "name": "Dark Iron Boots",
+   "product_item_id": 20039,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 3
+    },
+    {
+     "item_id": 17010,
+     "qty": 3
+    },
+    {
+     "item_id": 17012,
+     "qty": 4
+    },
+    {
+     "item_id": 11371,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17016",
+   "name": "Dark Iron Destroyer",
+   "product_item_id": 17016,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 18
+    },
+    {
+     "item_id": 17011,
+     "qty": 12
+    },
+    {
+     "item_id": 11382,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19164",
+   "name": "Dark Iron Gauntlets",
+   "product_item_id": 19164,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 3
+    },
+    {
+     "item_id": 17010,
+     "qty": 5
+    },
+    {
+     "item_id": 17012,
+     "qty": 4
+    },
+    {
+     "item_id": 11371,
+     "qty": 4
+    },
+    {
+     "item_id": 11382,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19148",
+   "name": "Dark Iron Helm",
+   "product_item_id": 19148,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 4
+    },
+    {
+     "item_id": 17010,
+     "qty": 2
+    },
+    {
+     "item_id": 11371,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17013",
+   "name": "Dark Iron Leggings",
+   "product_item_id": 17013,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 16
+    },
+    {
+     "item_id": 17010,
+     "qty": 4
+    },
+    {
+     "item_id": 17011,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17015",
+   "name": "Dark Iron Reaver",
+   "product_item_id": 17015,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 16
+    },
+    {
+     "item_id": 17010,
+     "qty": 12
+    },
+    {
+     "item_id": 11382,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-20550",
+   "name": "Darkrune Breastplate",
+   "product_item_id": 20550,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 20520,
+     "qty": 10
+    },
+    {
+     "item_id": 6037,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-20549",
+   "name": "Darkrune Gauntlets",
+   "product_item_id": 20549,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 20520,
+     "qty": 6
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-20551",
+   "name": "Darkrune Helm",
+   "product_item_id": 20551,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 16
+    },
+    {
+     "item_id": 20520,
+     "qty": 8
+    },
+    {
+     "item_id": 6037,
+     "qty": 8
+    },
+    {
+     "item_id": 11754,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19693",
+   "name": "Darksoul Breastplate",
+   "product_item_id": 19693,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 19774,
+     "qty": 14
+    },
+    {
+     "item_id": 12799,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19694",
+   "name": "Darksoul Leggings",
+   "product_item_id": 19694,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 18
+    },
+    {
+     "item_id": 19774,
+     "qty": 12
+    },
+    {
+     "item_id": 12799,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19695",
+   "name": "Darksoul Shoulders",
+   "product_item_id": 19695,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 16
+    },
+    {
+     "item_id": 19774,
+     "qty": 10
+    },
+    {
+     "item_id": 12799,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19170",
+   "name": "Ebon Hand",
+   "product_item_id": 19170,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 4
+    },
+    {
+     "item_id": 17010,
+     "qty": 7
+    },
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 11371,
+     "qty": 8
+    },
+    {
+     "item_id": 12800,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-18262",
+   "name": "Elemental Sharpening Stone",
+   "product_item_id": 18262,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7067,
+     "qty": 2
+    },
+    {
+     "item_id": 12365,
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12618",
+   "name": "Enchanted Thorium Breastplate",
+   "product_item_id": 12618,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 8
+    },
+    {
+     "item_id": 12655,
+     "qty": 24
+    },
+    {
+     "item_id": 7076,
+     "qty": 4
+    },
+    {
+     "item_id": 7080,
+     "qty": 4
+    },
+    {
+     "item_id": 12364,
+     "qty": 2
+    },
+    {
+     "item_id": 12800,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12620",
+   "name": "Enchanted Thorium Helm",
+   "product_item_id": 12620,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 6
+    },
+    {
+     "item_id": 12655,
+     "qty": 16
+    },
+    {
+     "item_id": 7076,
+     "qty": 6
+    },
+    {
+     "item_id": 12799,
+     "qty": 2
+    },
+    {
+     "item_id": 12800,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12619",
+   "name": "Enchanted Thorium Leggings",
+   "product_item_id": 12619,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 10
+    },
+    {
+     "item_id": 12655,
+     "qty": 20
+    },
+    {
+     "item_id": 7080,
+     "qty": 6
+    },
+    {
+     "item_id": 12361,
+     "qty": 2
+    },
+    {
+     "item_id": 12364,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-16988",
+   "name": "Fiery Chain Shoulders",
+   "product_item_id": 16988,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 11371,
+     "qty": 16
+    },
+    {
+     "item_id": 17010,
+     "qty": 4
+    },
+    {
+     "item_id": 17011,
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12797",
+   "name": "Frostguard",
+   "product_item_id": 12797,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 18
+    },
+    {
+     "item_id": 12361,
+     "qty": 8
+    },
+    {
+     "item_id": 12800,
+     "qty": 8
+    },
+    {
+     "item_id": 7080,
+     "qty": 4
+    },
+    {
+     "item_id": 12644,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19057",
+   "name": "Gloves of the Dawn",
+   "product_item_id": 19057,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 6037,
+     "qty": 10
+    },
+    {
+     "item_id": 12811,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12796",
+   "name": "Hammer of the Titans",
+   "product_item_id": 12796,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 50
+    },
+    {
+     "item_id": 12360,
+     "qty": 15
+    },
+    {
+     "item_id": 12809,
+     "qty": 4
+    },
+    {
+     "item_id": 12810,
+     "qty": 6
+    },
+    {
+     "item_id": 7076,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12783",
+   "name": "Heartseeker",
+   "product_item_id": 12783,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 10
+    },
+    {
+     "item_id": 12655,
+     "qty": 10
+    },
+    {
+     "item_id": 12810,
+     "qty": 2
+    },
+    {
+     "item_id": 7910,
+     "qty": 6
+    },
+    {
+     "item_id": 12800,
+     "qty": 6
+    },
+    {
+     "item_id": 12799,
+     "qty": 6
+    },
+    {
+     "item_id": 12644,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22197",
+   "name": "Heavy Obsidian Belt",
+   "product_item_id": 22197,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 22202,
+     "qty": 14
+    },
+    {
+     "item_id": 12655,
+     "qty": 4
+    },
+    {
+     "item_id": 7076,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19048",
+   "name": "Heavy Timbermaw Boots",
+   "product_item_id": 19048,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 4
+    },
+    {
+     "item_id": 7076,
+     "qty": 6
+    },
+    {
+     "item_id": 12803,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12636",
+   "name": "Helm of the Great Chief",
+   "product_item_id": 12636,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12655,
+     "qty": 4
+    },
+    {
+     "item_id": 12799,
+     "qty": 6
+    },
+    {
+     "item_id": 12364,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22671",
+   "name": "Icebane Bracers",
+   "product_item_id": 22671,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 4
+    },
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22669",
+   "name": "Icebane Breastplate",
+   "product_item_id": 22669,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 7
+    },
+    {
+     "item_id": 12359,
+     "qty": 16
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 7080,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22670",
+   "name": "Icebane Gauntlets",
+   "product_item_id": 22670,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 22682,
+     "qty": 5
+    },
+    {
+     "item_id": 12359,
+     "qty": 12
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 7080,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12422",
+   "name": "Imperial Plate Chest",
+   "product_item_id": 12422,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12429",
+   "name": "Imperial Plate Leggings",
+   "product_item_id": 12429,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 24
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12641",
+   "name": "Invulnerable Mail",
+   "product_item_id": 12641,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 30
+    },
+    {
+     "item_id": 12655,
+     "qty": 30
+    },
+    {
+     "item_id": 12364,
+     "qty": 6
+    },
+    {
+     "item_id": 12800,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22764",
+   "name": "Ironvine Belt",
+   "product_item_id": 22764,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 6
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22762",
+   "name": "Ironvine Breastplate",
+   "product_item_id": 22762,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 6
+    },
+    {
+     "item_id": 19726,
+     "qty": 2
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22763",
+   "name": "Ironvine Gloves",
+   "product_item_id": 22763,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 8
+    },
+    {
+     "item_id": 19726,
+     "qty": 1
+    },
+    {
+     "item_id": 12803,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22198",
+   "name": "Jagged Obsidian Shield",
+   "product_item_id": 22198,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 22203,
+     "qty": 8
+    },
+    {
+     "item_id": 22202,
+     "qty": 24
+    },
+    {
+     "item_id": 12655,
+     "qty": 8
+    },
+    {
+     "item_id": 7076,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22195",
+   "name": "Light Obsidian Belt",
+   "product_item_id": 22195,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 22202,
+     "qty": 14
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12640",
+   "name": "Lionheart Helm",
+   "product_item_id": 12640,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 80
+    },
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 12361,
+     "qty": 10
+    },
+    {
+     "item_id": 12800,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12794",
+   "name": "Masterwork Stormhammer",
+   "product_item_id": 12794,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 20
+    },
+    {
+     "item_id": 12364,
+     "qty": 8
+    },
+    {
+     "item_id": 12799,
+     "qty": 8
+    },
+    {
+     "item_id": 7076,
+     "qty": 6
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-19169",
+   "name": "Nightfall",
+   "product_item_id": 19169,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 17011,
+     "qty": 8
+    },
+    {
+     "item_id": 17010,
+     "qty": 5
+    },
+    {
+     "item_id": 12360,
+     "qty": 10
+    },
+    {
+     "item_id": 11371,
+     "qty": 12
+    },
+    {
+     "item_id": 12364,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22191",
+   "name": "Obsidian Mail Tunic",
+   "product_item_id": 22191,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 22203,
+     "qty": 15
+    },
+    {
+     "item_id": 22202,
+     "qty": 36
+    },
+    {
+     "item_id": 12810,
+     "qty": 12
+    },
+    {
+     "item_id": 12809,
+     "qty": 10
+    },
+    {
+     "item_id": 12800,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22384",
+   "name": "Persuader",
+   "product_item_id": 22384,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 15
+    },
+    {
+     "item_id": 11371,
+     "qty": 10
+    },
+    {
+     "item_id": 12808,
+     "qty": 20
+    },
+    {
+     "item_id": 20520,
+     "qty": 20
+    },
+    {
+     "item_id": 15417,
+     "qty": 10
+    },
+    {
+     "item_id": 12753,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12420",
+   "name": "Radiant Leggings",
+   "product_item_id": 12420,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 7077,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12613",
+   "name": "Runic Breastplate",
+   "product_item_id": 12613,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12611",
+   "name": "Runic Plate Boots",
+   "product_item_id": 12611,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 2842,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12612",
+   "name": "Runic Plate Helm",
+   "product_item_id": 12612,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 30
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 6037,
+     "qty": 2
+    },
+    {
+     "item_id": 12364,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12614",
+   "name": "Runic Plate Leggings",
+   "product_item_id": 12614,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 40
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 7910,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12610",
+   "name": "Runic Plate Shoulders",
+   "product_item_id": 12610,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12360,
+     "qty": 2
+    },
+    {
+     "item_id": 3577,
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22383",
+   "name": "Sageblade",
+   "product_item_id": 22383,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 20725,
+     "qty": 2
+    },
+    {
+     "item_id": 13512,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12639",
+   "name": "Stronghold Gauntlets",
+   "product_item_id": 12639,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 15
+    },
+    {
+     "item_id": 12655,
+     "qty": 20
+    },
+    {
+     "item_id": 7076,
+     "qty": 10
+    },
+    {
+     "item_id": 12361,
+     "qty": 4
+    },
+    {
+     "item_id": 12799,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-17193",
+   "name": "Sulfuron Hammer",
+   "product_item_id": 17193,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 17203,
+     "qty": 8
+    },
+    {
+     "item_id": 11371,
+     "qty": 20
+    },
+    {
+     "item_id": 12360,
+     "qty": 50
+    },
+    {
+     "item_id": 7078,
+     "qty": 25
+    },
+    {
+     "item_id": 11382,
+     "qty": 10
+    },
+    {
+     "item_id": 17011,
+     "qty": 10
+    },
+    {
+     "item_id": 17010,
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22196",
+   "name": "Thick Obsidian Breastplate",
+   "product_item_id": 22196,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 22203,
+     "qty": 18
+    },
+    {
+     "item_id": 22202,
+     "qty": 40
+    },
+    {
+     "item_id": 12655,
+     "qty": 12
+    },
+    {
+     "item_id": 7076,
+     "qty": 10
+    },
+    {
+     "item_id": 12364,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12414",
+   "name": "Thorium Leggings",
+   "product_item_id": 12414,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-22385",
+   "name": "Titanic Leggings",
+   "product_item_id": 22385,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12360,
+     "qty": 12
+    },
+    {
+     "item_id": 12655,
+     "qty": 20
+    },
+    {
+     "item_id": 7076,
+     "qty": 10
+    },
+    {
+     "item_id": 13510,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "blacksmithing-12633",
+   "name": "Whitesoul Helm",
+   "product_item_id": 12633,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 20
+    },
+    {
+     "item_id": 12655,
+     "qty": 4
+    },
+    {
+     "item_id": 6037,
+     "qty": 6
+    },
+    {
+     "item_id": 3577,
+     "qty": 6
+    },
+    {
+     "item_id": 12800,
+     "qty": 2
+    }
+   ]
+  }
+ ]
+}

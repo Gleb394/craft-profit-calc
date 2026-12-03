@@ -1,0 +1,277 @@
+[
+ {
+  "item_id": 2447,
+  "profession": "herbalism",
+  "skill_required": 1
+ },
+ {
+  "item_id": 765,
+  "profession": "herbalism",
+  "skill_required": 1
+ },
+ {
+  "item_id": 2449,
+  "profession": "herbalism",
+  "skill_required": 15
+ },
+ {
+  "item_id": 785,
+  "profession": "herbalism",
+  "skill_required": 50
+ },
+ {
+  "item_id": 2452,
+  "profession": "herbalism",
+  "skill_required": 50
+ },
+ {
+  "item_id": 2450,
+  "profession": "herbalism",
+  "skill_required": 70
+ },
+ {
+  "item_id": 3820,
+  "profession": "herbalism",
+  "skill_required": 85
+ },
+ {
+  "item_id": 2453,
+  "profession": "herbalism",
+  "skill_required": 100
+ },
+ {
+  "item_id": 3355,
+  "profession": "herbalism",
+  "skill_required": 115
+ },
+ {
+  "item_id": 3369,
+  "profession": "herbalism",
+  "skill_required": 120
+ },
+ {
+  "item_id": 3356,
+  "profession": "herbalism",
+  "skill_required": 125
+ },
+ {
+  "item_id": 3357,
+  "profession": "herbalism",
+  "skill_required": 150
+ },
+ {
+  "item_id": 3818,
+  "profession": "herbalism",
+  "skill_required": 160
+ },
+ {
+  "item_id": 3821,
+  "profession": "herbalism",
+  "skill_required": 170
+ },
+ {
+  "item_id": 3358,
+  "profession": "herbalism",
+  "skill_required": 185
+ },
+ {
+  "item_id": 3819,
+  "profession": "herbalism",
+  "skill_required": 195
+ },
+ {
+  "item_id": 4625,
+  "profession": "herbalism",
+  "skill_required": 205
+ },
+ {
+  "item_id": 8831,
+  "profession": "herbalism",
+  "skill_required": 210
+ },
+ {
+  "item_id": 8153,
+  "profession": "herbalism",
+  "skill_required": 210
+ },
+ {
+  "item_id": 8836,
+  "profession": "herbalism",
+  "skill_required": 220
+ },
+ {
+  "item_id": 8838,
+  "profession": "herbalism",
+  "skill_required": 230
+ },
+ {
+  "item_id": 8839,
+  "profession": "herbalism",
+  "skill_required": 235
+ },
+ {
+  "item_id": 8845,
+  "profession": "herbalism",
+  "skill_required": 245
+ },
+ {
+  "item_id": 8846,
+  "profession": "herbalism",
+  "skill_required": 250
+ },
+ {
+  "item_id": 13464,
+  "profession": "herbalism",
+  "skill_required": 260
+ },
+ {
+  "item_id": 13463,
+  "profession": "herbalism",
+  "skill_required": 270
+ },
+ {
+  "item_id": 13465,
+  "profession": "herbalism",
+  "skill_required": 280
+ },
+ {
+  "item_id": 13466,
+  "profession": "herbalism",
+  "skill_required": 285
+ },
+ {
+  "item_id": 13467,
+  "profession": "herbalism",
+  "skill_required": 290
+ },
+ {
+  "item_id": 13468,
+  "profession": "herbalism",
+  "skill_required": 300
+ },
+ {
+  "item_id": 2770,
+  "profession": "mining",
+  "skill_required": 1
+ },
+ {
+  "item_id": 2835,
+  "profession": "mining",
+  "skill_required": 1
+ },
+ {
+  "item_id": 2771,
+  "profession": "mining",
+  "skill_required": 65
+ },
+ {
+  "item_id": 2836,
+  "profession": "mining",
+  "skill_required": 65
+ },
+ {
+  "item_id": 2775,
+  "profession": "mining",
+  "skill_required": 75
+ },
+ {
+  "item_id": 2772,
+  "profession": "mining",
+  "skill_required": 125
+ },
+ {
+  "item_id": 2838,
+  "profession": "mining",
+  "skill_required": 125
+ },
+ {
+  "item_id": 2776,
+  "profession": "mining",
+  "skill_required": 155
+ },
+ {
+  "item_id": 3858,
+  "profession": "mining",
+  "skill_required": 175
+ },
+ {
+  "item_id": 7912,
+  "profession": "mining",
+  "skill_required": 175
+ },
+ {
+  "item_id": 7911,
+  "profession": "mining",
+  "skill_required": 230
+ },
+ {
+  "item_id": 11370,
+  "profession": "mining",
+  "skill_required": 230
+ },
+ {
+  "item_id": 10620,
+  "profession": "mining",
+  "skill_required": 245
+ },
+ {
+  "item_id": 12365,
+  "profession": "mining",
+  "skill_required": 245
+ },
+ {
+  "item_id": 2934,
+  "profession": "skinning",
+  "skill_required": 1
+ },
+ {
+  "item_id": 2318,
+  "profession": "skinning",
+  "skill_required": 1
+ },
+ {
+  "item_id": 783,
+  "profession": "skinning",
+  "skill_required": 1
+ },
+ {
+  "item_id": 2319,
+  "profession": "skinning",
+  "skill_required": 100
+ },
+ {
+  "item_id": 4232,
+  "profession": "skinning",
+  "skill_required": 100
+ },
+ {
+  "item_id": 4234,
+  "profession": "skinning",
+  "skill_required": 150
+ },
+ {
+  "item_id": 4235,
+  "profession": "skinning",
+  "skill_required": 150
+ },
+ {
+  "item_id": 4304,
+  "profession": "skinning",
+  "skill_required": 200
+ },
+ {
+  "item_id": 8169,
+  "profession": "skinning",
+  "skill_required": 200
+ },
+ {
+  "item_id": 8170,
+  "profession": "skinning",
+  "skill_required": 250
+ },
+ {
+  "item_id": 8171,
+  "profession": "skinning",
+  "skill_required": 250
+ }
+]

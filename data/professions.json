@@ -1,0 +1,57 @@
+[
+ {
+  "id": "alchemy",
+  "name": "Alchemy",
+  "kind": "crafting"
+ },
+ {
+  "id": "blacksmithing",
+  "name": "Blacksmithing",
+  "kind": "crafting"
+ },
+ {
+  "id": "enchanting",
+  "name": "Enchanting",
+  "kind": "crafting"
+ },
+ {
+  "id": "engineering",
+  "name": "Engineering",
+  "kind": "crafting"
+ },
+ {
+  "id": "leatherworking",
+  "name": "Leatherworking",
+  "kind": "crafting"
+ },
+ {
+  "id": "tailoring",
+  "name": "Tailoring",
+  "kind": "crafting"
+ },
+ {
+  "id": "mining",
+  "name": "Mining",
+  "kind": "gathering"
+ },
+ {
+  "id": "herbalism",
+  "name": "Herbalism",
+  "kind": "gathering"
+ },
+ {
+  "id": "skinning",
+  "name": "Skinning",
+  "kind": "gathering"
+ },
+ {
+  "id": "cooking",
+  "name": "Cooking",
+  "kind": "secondary"
+ },
+ {
+  "id": "first_aid",
+  "name": "First Aid",
+  "kind": "secondary"
+ }
+]

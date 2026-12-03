@@ -1,0 +1,2810 @@
+{
+ "profession": "alchemy",
+ "source": "wow-classic-items 2.0.1 (MIT)",
+ "recipes": [
+  {
+   "id": "alchemy-2454",
+   "name": "Elixir of Lion's Strength",
+   "product_item_id": 2454,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2449,
+     "qty": 1
+    },
+    {
+     "item_id": 765,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-5997",
+   "name": "Elixir of Minor Defense",
+   "product_item_id": 5997,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 765,
+     "qty": 2
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-118",
+   "name": "Minor Healing Potion",
+   "product_item_id": 118,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 26,
+   "green_at": 41,
+   "grey_at": 56,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2447,
+     "qty": 1
+    },
+    {
+     "item_id": 765,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3382",
+   "name": "Weak Troll's Blood Elixir",
+   "product_item_id": 3382,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 15,
+   "yellow_at": 40,
+   "green_at": 55,
+   "grey_at": 70,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2447,
+     "qty": 1
+    },
+    {
+     "item_id": 2449,
+     "qty": 2
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-2455",
+   "name": "Minor Mana Potion",
+   "product_item_id": 2455,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 25,
+   "yellow_at": 50,
+   "green_at": 65,
+   "grey_at": 80,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 785,
+     "qty": 1
+    },
+    {
+     "item_id": 765,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-2456",
+   "name": "Minor Rejuvenation Potion",
+   "product_item_id": 2456,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 40,
+   "yellow_at": 65,
+   "green_at": 80,
+   "grey_at": 95,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 785,
+     "qty": 2
+    },
+    {
+     "item_id": 2447,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-4596",
+   "name": "Discolored Healing Potion",
+   "product_item_id": 4596,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 50,
+   "yellow_at": 75,
+   "green_at": 90,
+   "grey_at": 105,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3164,
+     "qty": 1
+    },
+    {
+     "item_id": 2447,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-2457",
+   "name": "Elixir of Minor Agility",
+   "product_item_id": 2457,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 50,
+   "yellow_at": 75,
+   "green_at": 90,
+   "grey_at": 105,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2452,
+     "qty": 1
+    },
+    {
+     "item_id": 765,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-2458",
+   "name": "Elixir of Minor Fortitude",
+   "product_item_id": 2458,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 50,
+   "yellow_at": 75,
+   "green_at": 90,
+   "grey_at": 105,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2449,
+     "qty": 2
+    },
+    {
+     "item_id": 2447,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-858",
+   "name": "Lesser Healing Potion",
+   "product_item_id": 858,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 55,
+   "yellow_at": 80,
+   "green_at": 95,
+   "grey_at": 110,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 118,
+     "qty": 1
+    },
+    {
+     "item_id": 2450,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-5631",
+   "name": "Rage Potion",
+   "product_item_id": 5631,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 60,
+   "yellow_at": 85,
+   "green_at": 100,
+   "grey_at": 115,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 5635,
+     "qty": 2
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-2459",
+   "name": "Swiftness Potion",
+   "product_item_id": 2459,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 60,
+   "yellow_at": 85,
+   "green_at": 100,
+   "grey_at": 115,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2452,
+     "qty": 1
+    },
+    {
+     "item_id": 2450,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6370",
+   "name": "Blackmouth Oil",
+   "product_item_id": 6370,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 80,
+   "yellow_at": 105,
+   "green_at": 120,
+   "grey_at": 135,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6358,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6662",
+   "name": "Elixir of Giant Growth",
+   "product_item_id": 6662,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 6522,
+     "qty": 1
+    },
+    {
+     "item_id": 2449,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-5996",
+   "name": "Elixir of Water Breathing",
+   "product_item_id": 5996,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 6370,
+     "qty": 2
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3383",
+   "name": "Elixir of Wisdom",
+   "product_item_id": 3383,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 90,
+   "yellow_at": 115,
+   "green_at": 130,
+   "grey_at": 145,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 785,
+     "qty": 1
+    },
+    {
+     "item_id": 2450,
+     "qty": 2
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6051",
+   "name": "Holy Protection Potion",
+   "product_item_id": 6051,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 2453,
+     "qty": 1
+    },
+    {
+     "item_id": 2452,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6372",
+   "name": "Swim Speed Potion",
+   "product_item_id": 6372,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 125,
+   "green_at": 140,
+   "grey_at": 155,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2452,
+     "qty": 1
+    },
+    {
+     "item_id": 6370,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-929",
+   "name": "Healing Potion",
+   "product_item_id": 929,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2453,
+     "qty": 1
+    },
+    {
+     "item_id": 2450,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3384",
+   "name": "Minor Magic Resistance Potion",
+   "product_item_id": 3384,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 110,
+   "yellow_at": 135,
+   "green_at": 150,
+   "grey_at": 165,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 785,
+     "qty": 3
+    },
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3385",
+   "name": "Lesser Mana Potion",
+   "product_item_id": 3385,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 785,
+     "qty": 1
+    },
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3371,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3386",
+   "name": "Potion of Curing",
+   "product_item_id": 3386,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 145,
+   "green_at": 160,
+   "grey_at": 175,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 1288,
+     "qty": 1
+    },
+    {
+     "item_id": 2453,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3388",
+   "name": "Strong Troll's Blood Elixir",
+   "product_item_id": 3388,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 150,
+   "green_at": 165,
+   "grey_at": 180,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2453,
+     "qty": 2
+    },
+    {
+     "item_id": 2450,
+     "qty": 2
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3389",
+   "name": "Elixir of Defense",
+   "product_item_id": 3389,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6371",
+   "name": "Fire Oil",
+   "product_item_id": 6371,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 130,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6359,
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6048",
+   "name": "Shadow Protection Potion",
+   "product_item_id": 6048,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 160,
+   "green_at": 175,
+   "grey_at": 190,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3369,
+     "qty": 1
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6373",
+   "name": "Elixir of Firepower",
+   "product_item_id": 6373,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 140,
+   "yellow_at": 165,
+   "green_at": 180,
+   "grey_at": 195,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6371,
+     "qty": 2
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3390",
+   "name": "Elixir of Lesser Agility",
+   "product_item_id": 3390,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 140,
+   "yellow_at": 165,
+   "green_at": 180,
+   "grey_at": 195,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 2452,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3391",
+   "name": "Elixir of Ogre's Strength",
+   "product_item_id": 3391,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 2449,
+     "qty": 1
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-5634",
+   "name": "Free Action Potion",
+   "product_item_id": 5634,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 150,
+   "yellow_at": 175,
+   "green_at": 190,
+   "grey_at": 205,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 6370,
+     "qty": 2
+    },
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-1710",
+   "name": "Greater Healing Potion",
+   "product_item_id": 1710,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 180,
+   "green_at": 195,
+   "grey_at": 210,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3357,
+     "qty": 1
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3827",
+   "name": "Mana Potion",
+   "product_item_id": 3827,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 160,
+   "yellow_at": 185,
+   "green_at": 200,
+   "grey_at": 215,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6049",
+   "name": "Fire Protection Potion",
+   "product_item_id": 6049,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4402,
+     "qty": 1
+    },
+    {
+     "item_id": 6371,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3823",
+   "name": "Lesser Invisibility Potion",
+   "product_item_id": 3823,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3818,
+     "qty": 1
+    },
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3824",
+   "name": "Shadow Oil",
+   "product_item_id": 3824,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 190,
+   "green_at": 205,
+   "grey_at": 220,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3818,
+     "qty": 4
+    },
+    {
+     "item_id": 3369,
+     "qty": 4
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3825",
+   "name": "Elixir of Fortitude",
+   "product_item_id": 3825,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-5633",
+   "name": "Great Rage Potion",
+   "product_item_id": 5633,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 5637,
+     "qty": 1
+    },
+    {
+     "item_id": 3356,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3826",
+   "name": "Major Troll's Blood Elixir",
+   "product_item_id": 3826,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 205,
+   "green_at": 220,
+   "grey_at": 235,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3357,
+     "qty": 1
+    },
+    {
+     "item_id": 2453,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-8949",
+   "name": "Elixir of Agility",
+   "product_item_id": 8949,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 210,
+   "green_at": 225,
+   "grey_at": 240,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-17708",
+   "name": "Elixir of Frost Power",
+   "product_item_id": 17708,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3819,
+     "qty": 2
+    },
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6050",
+   "name": "Frost Protection Potion",
+   "product_item_id": 6050,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3819,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6052",
+   "name": "Nature Protection Potion",
+   "product_item_id": 6052,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 215,
+   "green_at": 230,
+   "grey_at": 245,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 3357,
+     "qty": 1
+    },
+    {
+     "item_id": 3820,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3828",
+   "name": "Elixir of Detect Lesser Invisibility",
+   "product_item_id": 3828,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 3818,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-8951",
+   "name": "Elixir of Greater Defense",
+   "product_item_id": 8951,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3355,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-10592",
+   "name": "Catseye Elixir",
+   "product_item_id": 10592,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3818,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3829",
+   "name": "Frost Oil",
+   "product_item_id": 3829,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 225,
+   "green_at": 240,
+   "grey_at": 255,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3358,
+     "qty": 4
+    },
+    {
+     "item_id": 3819,
+     "qty": 2
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6149",
+   "name": "Greater Mana Potion",
+   "product_item_id": 6149,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-8956",
+   "name": "Oil of Immolation",
+   "product_item_id": 8956,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 230,
+   "green_at": 245,
+   "grey_at": 260,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4625,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9061",
+   "name": "Goblin Rocket Fuel",
+   "product_item_id": 9061,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 4625,
+     "qty": 1
+    },
+    {
+     "item_id": 9260,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9036",
+   "name": "Magic Resistance Potion",
+   "product_item_id": 9036,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 235,
+   "green_at": 250,
+   "grey_at": 265,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 8831,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-18294",
+   "name": "Elixir of Greater Water Breathing",
+   "product_item_id": 18294,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7972,
+     "qty": 1
+    },
+    {
+     "item_id": 8831,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-4623",
+   "name": "Lesser Stoneshield Potion",
+   "product_item_id": 4623,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "quest",
+   "reagents": [
+    {
+     "item_id": 3858,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 3372,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9030",
+   "name": "Restorative Potion",
+   "product_item_id": 9030,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7067,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3928",
+   "name": "Superior Healing Potion",
+   "product_item_id": 3928,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 240,
+   "green_at": 255,
+   "grey_at": 270,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8838,
+     "qty": 1
+    },
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3577",
+   "name": "Gold Bar",
+   "product_item_id": 3577,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9149",
+   "name": "Philosopher's Stone",
+   "product_item_id": 9149,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3575,
+     "qty": 4
+    },
+    {
+     "item_id": 9262,
+     "qty": 1
+    },
+    {
+     "item_id": 8831,
+     "qty": 4
+    },
+    {
+     "item_id": 4625,
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "alchemy-6037",
+   "name": "Truesilver Bar",
+   "product_item_id": 6037,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3860,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9144",
+   "name": "Wildvine Potion",
+   "product_item_id": 9144,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 250,
+   "green_at": 265,
+   "grey_at": 280,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8153,
+     "qty": 1
+    },
+    {
+     "item_id": 8831,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-12190",
+   "name": "Dreamless Sleep Potion",
+   "product_item_id": 12190,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8831,
+     "qty": 3
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9154",
+   "name": "Elixir of Detect Undead",
+   "product_item_id": 9154,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 255,
+   "green_at": 270,
+   "grey_at": 285,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8836,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9155",
+   "name": "Arcane Elixir",
+   "product_item_id": 9155,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8839,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9179",
+   "name": "Elixir of Greater Intellect",
+   "product_item_id": 9179,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8839,
+     "qty": 1
+    },
+    {
+     "item_id": 3358,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9172",
+   "name": "Invisibility Potion",
+   "product_item_id": 9172,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8845,
+     "qty": 1
+    },
+    {
+     "item_id": 8838,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9197",
+   "name": "Elixir of Dream Vision",
+   "product_item_id": 9197,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8831,
+     "qty": 3
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9187",
+   "name": "Elixir of Greater Agility",
+   "product_item_id": 9187,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8838,
+     "qty": 1
+    },
+    {
+     "item_id": 3821,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9088",
+   "name": "Gift of Arthas",
+   "product_item_id": 9088,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 265,
+   "green_at": 280,
+   "grey_at": 295,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8836,
+     "qty": 1
+    },
+    {
+     "item_id": 8839,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9206",
+   "name": "Elixir of Giants",
+   "product_item_id": 9206,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8838,
+     "qty": 1
+    },
+    {
+     "item_id": 8846,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9210",
+   "name": "Ghost Dye",
+   "product_item_id": 9210,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 270,
+   "green_at": 285,
+   "grey_at": 300,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8845,
+     "qty": 2
+    },
+    {
+     "item_id": 4342,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9224",
+   "name": "Elixir of Demonslaying",
+   "product_item_id": 9224,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 1
+    },
+    {
+     "item_id": 8845,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9233",
+   "name": "Elixir of Detect Demon",
+   "product_item_id": 9233,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-21546",
+   "name": "Elixir of Greater Firepower",
+   "product_item_id": 21546,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 6371,
+     "qty": 3
+    },
+    {
+     "item_id": 4625,
+     "qty": 3
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-9264",
+   "name": "Elixir of Shadow Power",
+   "product_item_id": 9264,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8845,
+     "qty": 3
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-3387",
+   "name": "Limited Invulnerability Potion",
+   "product_item_id": 3387,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8839,
+     "qty": 2
+    },
+    {
+     "item_id": 8845,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13423",
+   "name": "Stonescale Oil",
+   "product_item_id": 13423,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 250,
+   "yellow_at": 275,
+   "green_at": 290,
+   "grey_at": 305,
+   "colors_estimated": true,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 13422,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13442",
+   "name": "Mighty Rage Potion",
+   "product_item_id": 13442,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 3
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13443",
+   "name": "Superior Mana Potion",
+   "product_item_id": 13443,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8838,
+     "qty": 2
+    },
+    {
+     "item_id": 8839,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13445",
+   "name": "Elixir of Superior Defense",
+   "product_item_id": 13445,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 290,
+   "green_at": 305,
+   "grey_at": 320,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 13423,
+     "qty": 2
+    },
+    {
+     "item_id": 8838,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13447",
+   "name": "Elixir of the Sages",
+   "product_item_id": 13447,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 295,
+   "green_at": 310,
+   "grey_at": 325,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-12360",
+   "name": "Arcanite Bar",
+   "product_item_id": 12360,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 1
+    },
+    {
+     "item_id": 12363,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13453",
+   "name": "Elixir of Brute Force",
+   "product_item_id": 13453,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 2
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-7082",
+   "name": "Essence of Air",
+   "product_item_id": 7082,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7080,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-7076",
+   "name": "Essence of Earth",
+   "product_item_id": 7076,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7078,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-7078",
+   "name": "Essence of Fire",
+   "product_item_id": 7078,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 7082,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-12808",
+   "name": "Essence of Undeath",
+   "product_item_id": 12808,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7080,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-7080",
+   "name": "Essence of Water",
+   "product_item_id": 7080,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7076,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-20002",
+   "name": "Greater Dreamless Sleep Potion",
+   "product_item_id": 20002,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 2
+    },
+    {
+     "item_id": 13464,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-12803",
+   "name": "Living Essence",
+   "product_item_id": 12803,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7076,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-20007",
+   "name": "Mageblood Elixir",
+   "product_item_id": 20007,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13446",
+   "name": "Major Healing Potion",
+   "product_item_id": 13446,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 275,
+   "yellow_at": 300,
+   "green_at": 315,
+   "grey_at": 330,
+   "colors_estimated": true,
+   "source": "recipe",
+   "reagents": [
+    {
+     "item_id": 13464,
+     "qty": 2
+    },
+    {
+     "item_id": 13465,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13452",
+   "name": "Elixir of the Mongoose",
+   "product_item_id": 13452,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13465,
+     "qty": 2
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13455",
+   "name": "Greater Stoneshield Potion",
+   "product_item_id": 13455,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 305,
+   "green_at": 320,
+   "grey_at": 335,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13423,
+     "qty": 2
+    },
+    {
+     "item_id": 10620,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13454",
+   "name": "Greater Arcane Elixir",
+   "product_item_id": 13454,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 3
+    },
+    {
+     "item_id": 13465,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-20008",
+   "name": "Living Action Potion",
+   "product_item_id": 20008,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 13467,
+     "qty": 2
+    },
+    {
+     "item_id": 13465,
+     "qty": 2
+    },
+    {
+     "item_id": 10286,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13462",
+   "name": "Purification Potion",
+   "product_item_id": 13462,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 310,
+   "green_at": 325,
+   "grey_at": 340,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13467,
+     "qty": 2
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13461",
+   "name": "Greater Arcane Protection Potion",
+   "product_item_id": 13461,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 11176,
+     "qty": 1
+    },
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13457",
+   "name": "Greater Fire Protection Potion",
+   "product_item_id": 13457,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7068,
+     "qty": 1
+    },
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13456",
+   "name": "Greater Frost Protection Potion",
+   "product_item_id": 13456,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7070,
+     "qty": 1
+    },
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13458",
+   "name": "Greater Nature Protection Potion",
+   "product_item_id": 13458,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 7067,
+     "qty": 1
+    },
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13459",
+   "name": "Greater Shadow Protection Potion",
+   "product_item_id": 13459,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 3824,
+     "qty": 1
+    },
+    {
+     "item_id": 13463,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-20004",
+   "name": "Mighty Troll's Blood Elixir",
+   "product_item_id": 20004,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 315,
+   "green_at": 330,
+   "grey_at": 345,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 1
+    },
+    {
+     "item_id": 13466,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13444",
+   "name": "Major Mana Potion",
+   "product_item_id": 13444,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 320,
+   "green_at": 335,
+   "grey_at": 350,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 3
+    },
+    {
+     "item_id": 13467,
+     "qty": 2
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-7068",
+   "name": "Elemental Fire",
+   "product_item_id": 7068,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 7077,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13513",
+   "name": "Flask of Chromatic Resistance",
+   "product_item_id": 13513,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13467,
+     "qty": 7
+    },
+    {
+     "item_id": 13465,
+     "qty": 3
+    },
+    {
+     "item_id": 13468,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13511",
+   "name": "Flask of Distilled Wisdom",
+   "product_item_id": 13511,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 7
+    },
+    {
+     "item_id": 13467,
+     "qty": 3
+    },
+    {
+     "item_id": 13468,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13512",
+   "name": "Flask of Supreme Power",
+   "product_item_id": 13512,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13463,
+     "qty": 7
+    },
+    {
+     "item_id": 13465,
+     "qty": 3
+    },
+    {
+     "item_id": 13468,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13510",
+   "name": "Flask of the Titans",
+   "product_item_id": 13510,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 8846,
+     "qty": 7
+    },
+    {
+     "item_id": 13423,
+     "qty": 3
+    },
+    {
+     "item_id": 13468,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-18253",
+   "name": "Major Rejuvenation Potion",
+   "product_item_id": 18253,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 10286,
+     "qty": 1
+    },
+    {
+     "item_id": 13464,
+     "qty": 4
+    },
+    {
+     "item_id": 13463,
+     "qty": 4
+    },
+    {
+     "item_id": 18256,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "alchemy-13506",
+   "name": "Potion of Petrification",
+   "product_item_id": 13506,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 300,
+   "yellow_at": 325,
+   "green_at": 340,
+   "grey_at": 355,
+   "colors_estimated": true,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 13423,
+     "qty": 7
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}
