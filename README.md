@@ -102,10 +102,10 @@ docker compose version
 sudo usermod -aG docker $USER   # then log out and back in, so sudo isn't needed for docker
 ```
 
-**2. Get the code:**
+**2. Get the code** over SSH. The server needs an SSH key added to your GitHub account, so check that first with `ssh -T git@github.com`:
 
 ```bash
-git clone https://github.com/Gleb394/craft-profit-calc.git
+git clone git@github.com:Gleb394/craft-profit-calc.git
 cd craft-profit-calc
 ```
 
