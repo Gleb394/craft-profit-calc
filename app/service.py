@@ -6,8 +6,11 @@ repeat taps are instant.
 """
 from __future__ import annotations
 
+import json
+import logging
 import threading
 import time
+from pathlib import Path
 from collections import OrderedDict
 
 from app import db
@@ -16,20 +19,40 @@ from app.config import settings
 
 _lock = threading.Lock()
 _catalog: Catalog | None = None
-_catalog_loaded = 0.0
-CATALOG_TTL = 600   # reload recipes/names every 10 minutes, so new Russian names show up
+_catalog_checked = 0.0
+_catalog_sig: tuple | None = None
+CATALOG_CHECK = 60   # every minute, check (cheaply) whether recipes or Russian names changed
+log = logging.getLogger(__name__)
+
+
+def load_vendors(path: Path | None = None) -> dict[int, list[dict]]:
+    path = path or Path(settings.data_dir) / "vendors.json"
+    try:
+        raw = json.loads(path.read_text())
+    except FileNotFoundError:
+        return {}
+    except ValueError as e:
+        log.warning("bad %s: %s", path, e)
+        return {}
+    return {int(k): v for k, v in raw.items() if v}
 _markets: dict[str, tuple[int, MarketView]] = {}
 _results: OrderedDict = OrderedDict()
 _MAX_RESULTS = 200
 
 
 def catalog() -> Catalog:
-    global _catalog, _catalog_loaded
+    """Recipes, items and names; reloaded as soon as the database's copy changes."""
+    global _catalog, _catalog_checked, _catalog_sig
     with _lock:
-        if _catalog is None or time.monotonic() - _catalog_loaded > CATALOG_TTL:
-            _catalog = Catalog.from_rows(db.fetch_catalog_rows())
-            _catalog_loaded = time.monotonic()
-            _results.clear()
+        now = time.monotonic()
+        if _catalog is None or now - _catalog_checked > CATALOG_CHECK:
+            _catalog_checked = now
+            sig = db.catalog_signature()
+            if _catalog is None or sig != _catalog_sig:
+                cat = Catalog.from_rows(db.fetch_catalog_rows())
+                cat.vendors = load_vendors()
+                _catalog, _catalog_sig = cat, sig
+                _results.clear()
         return _catalog
 
 
@@ -73,7 +96,8 @@ def market_view(market_id: str) -> tuple[int, MarketView] | None:
     view = MarketView(
         prices={i: int(r["price"]) for i, r in prices.items()},
         popularity={i: float(r["score"]) for i, r in pop.items()},
-        ah_cut=float(m["ah_cut"]), deposit=settings.deposit_copper, seen_at=latest["taken_at"])
+        ah_cut=float(m["ah_cut"]), deposit=settings.deposit_copper, seen_at=latest["taken_at"],
+        usual=db.market_usual(market_id), faction=m.get("faction"))
     with _lock:
         _markets[market_id] = (latest["id"], view)
     return latest["id"], view

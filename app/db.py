@@ -117,6 +117,16 @@ def fetch_catalog_rows() -> dict[str, list[dict]]:
         }
 
 
+def catalog_signature() -> tuple:
+    """Cheap fingerprint of the catalog: changes when recipes or Russian names change."""
+    with pool().connection() as conn:
+        r = conn.execute(
+            """SELECT (SELECT count(*) FROM item) AS items, (SELECT count(name_ru) FROM item) AS ru,
+                      (SELECT count(*) FROM recipe) AS recipes,
+                      (SELECT count(*) FROM recipe_reagent) AS reagents""").fetchone()
+    return (r["items"], r["ru"], r["recipes"], r["reagents"])
+
+
 def item_name_index() -> dict[str, int]:
     """Lower-cased English and Russian item names -> item id (for imports)."""
     with pool().connection() as conn:
@@ -275,6 +285,20 @@ def market_prices(market_id: str, hours: int = 24) -> dict[int, dict]:
                GROUP BY p.item_id""",
             {"m": market_id, "h": hours}).fetchall()
     return {r["item_id"]: r for r in rows}
+
+
+def market_usual(market_id: str, days: int = 7) -> dict[int, int]:
+    """Per item: the usual price over the last `days` (median of each scan's low-quartile price)."""
+    with pool().connection() as conn:
+        rows = conn.execute(
+            """SELECT p.item_id, percentile_cont(0.5) WITHIN GROUP (ORDER BY p.p25_buyout)::bigint AS price
+               FROM price_snapshot p JOIN scrape s ON s.id = p.scrape_id
+               WHERE s.market_id = %(m)s
+                 AND s.taken_at > (SELECT max(taken_at) FROM scrape WHERE market_id = %(m)s)
+                                  - make_interval(days => %(d)s)
+               GROUP BY p.item_id""",
+            {"m": market_id, "d": days}).fetchall()
+    return {r["item_id"]: int(r["price"]) for r in rows if r["price"] is not None}
 
 
 def save_popularity(market_id: str, rows: list[tuple[int, float, float, float]]) -> None:

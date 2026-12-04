@@ -126,8 +126,8 @@ def main() -> None:
         fill_russian_names()
         return
     settings.import_dir.mkdir(parents=True, exist_ok=True)
+    fill_russian_names()   # names first, so the bot never shows English while the first check runs
     run_once()
-    fill_russian_names()
     if args.once:
         return
     sched = BlockingScheduler(timezone="UTC")

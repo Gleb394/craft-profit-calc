@@ -72,7 +72,7 @@ def test_bot_rendering(app_db):
                     assert fmt.deal_line(n, d, calc, lang)
     rows, _ = service.results(profile, "a", "p")
     card = fmt.recipe_card(rows[0], calc, meta["seen_at"], "EU-111", "en")
-    assert "Profit" in card and "Reagent cost" in card
+    assert "Profit" in card and "Reagents:" in card
     card_ru = fmt.recipe_card(rows[0], calc, meta["seen_at"], "EU-111", "ru")
     assert "Прибыль" in card_ru and "Алхимия" in card_ru
     gather, _ = service.results(profile, "g", "f")
@@ -198,3 +198,38 @@ def test_seed_reagents_complete(app_db):
     rec = cat.recipes["cooking-2888"]
     assert dict(rec.reagents) == {2886: 1, 2894: 1}
     assert cat.items[2894]["vendor_buy_price"] == 50
+
+
+def test_vendor_card(app_db):
+    """Rhapsody Malt: Russian name, vendor and AH price, who sells it and where, pricey warning."""
+    from app import service
+    from app.bot import format as fmt
+    from app.calc.profit import Calculator, MarketView, Profile
+    service._catalog = None
+    cat = service.catalog()
+    assert cat.sellers(2894, "alliance") and not cat.sellers(2894, "horde")
+    rec = cat.recipes["cooking-2888"]
+    prices = {2886: 10000, 2894: 300, rec.product: 30000}
+    for faction in ("alliance", "horde"):
+        calc = Calculator(cat, MarketView(prices=prices, popularity={}, faction=faction),
+                          Profile(skills={"cooking": 25}))
+        deal = calc.evaluate(rec)
+        card = fmt.recipe_card(deal, calc, None, "EU PvP", "ru")
+        assert "Болтливое пиво" in card and "Rhapsody" not in card
+        assert "Кулинария · с" in card and "Выучить:" in card
+        if faction == "alliance":
+            assert "<b>торговец 50м</b>" in card and "аукцион 3с ⚠️ дорого на аукционе" in card
+            assert "Белм (Дун Морог)" in card
+        else:   # no Horde vendor sells it: buy on the AH
+            assert "<b>аукцион 3с</b>" in card and "торговец 50м" not in card
+
+
+def test_catalog_reloads_when_names_change(app_db):
+    from app import service
+    service._catalog = None
+    cat = service.catalog()
+    with app_db.pool().connection() as conn:
+        conn.execute("UPDATE item SET name_ru = NULL WHERE id = 2894")
+    service._catalog_checked = 0
+    assert service.catalog() is not cat and "name_ru" in service.catalog().items[2894]
+    assert not service.catalog().items[2894]["name_ru"]

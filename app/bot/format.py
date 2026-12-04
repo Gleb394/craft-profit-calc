@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from html import escape
 
 from app.bot.i18n import TEXT, prof_name, t
+from app.bot.zones import zone_name
 from app.calc.profit import Calculator, Deal, GatherDeal
 
 COLOR_ICON = {"orange": "🟧", "yellow": "🟨", "green": "🟩", "grey": "⬜"}
@@ -23,9 +24,9 @@ def money(copper: float | int | None, signed: bool = False, lang: str = "en") ->
     parts = []
     if g:
         parts.append(f"{g:,}{gs}".replace(",", " "))
-    if s or (g and cc):
+    if s:
         parts.append(f"{s}{ss}")
-    if cc and not g:
+    if cc and not (g and s):
         parts.append(f"{cc}{cs}")
     return sign + (" ".join(parts) or f"0{cs}")
 
@@ -79,49 +80,98 @@ def _prof(cat, prof_id: str, lang: str) -> str:
     return prof_name(cat.professions.get(prof_id, {"id": prof_id, "name": prof_id}), lang)
 
 
-def _where(c, calc: Calculator, lang: str) -> str:
-    cat = calc.cat
-    if c.method == "craft" and c.recipe_id in cat.recipes:
-        return f"{t(lang, 'method.craft')} ({escape(cat.recipe_name(cat.recipes[c.recipe_id], lang))})"
-    if c.method == "gather" and c.note.startswith("free:"):
-        return t(lang, "method.gather_free", prof=escape(_prof(cat, c.note[5:], lang)))
+PROF_EMOJI = {"alchemy": "⚗️", "blacksmithing": "⚒️", "enchanting": "✨", "engineering": "⚙️",
+              "leatherworking": "🧤", "tailoring": "🧵", "mining": "⛏️", "herbalism": "🌿",
+              "skinning": "🔪", "cooking": "🍳", "first_aid": "🩹", "fishing": "🎣"}
+PRICEY = 1.5          # AH price this many times the vendor's or the usual price gets a warning
+MAX_SELLERS = 2
+
+
+def _options(line, calc: Calculator, lang: str) -> list[str]:
+    """Every way to get one reagent, cheapest (the one we used) first, the chosen one in bold."""
+    cat, c, item = calc.cat, line.cost, line.item_id
+    ah = calc.market.prices.get(item)
+    vendor = calc.vendor_price(item)
+    opts: list[tuple[int, str, str]] = []           # (price, method, text)
     if c.method == "gather":
-        return t(lang, "method.gather_ah")
-    return t(lang, f"method.{c.method}")
+        text = (t(lang, "card.opt_gather", prof=escape(_prof(cat, c.note[5:], lang)))
+                if c.note.startswith("free:") else t(lang, "card.opt_gather_ah"))
+        opts.append((c.unit or 0, "gather", text))
+    if c.method == "craft" and c.recipe_id in cat.recipes:
+        opts.append((c.unit, "craft", t(lang, "card.opt_craft", price=money(c.unit, lang=lang))))
+    if vendor:
+        opts.append((vendor, "vendor", t(lang, "card.opt_vendor", price=money(vendor, lang=lang))))
+    if ah is not None:
+        text = t(lang, "card.opt_ah", price=money(ah, lang=lang))
+        usual = calc.market.usual.get(item)
+        if vendor and ah > vendor * PRICEY:
+            text += " " + t(lang, "card.pricey")
+        elif usual and ah > usual * PRICEY:
+            text += " " + t(lang, "card.pricey_usual", usual=money(usual, lang=lang))
+        opts.append((ah, "ah", text))
+    elif vendor or c.method in ("craft", "gather"):
+        opts.append((10 ** 12, "none", t(lang, "card.no_ah")))
+    opts.sort(key=lambda o: (o[1] != c.method, o[0]))
+    return [f"<b>{o[2]}</b>" if o[1] == c.method else o[2] for o in opts]
+
+
+def _sellers(item_id: int, calc: Calculator, lang: str) -> str | None:
+    known = calc.cat.vendors.get(item_id)
+    if not known:
+        return None
+    rows = calc.cat.sellers(item_id, calc.market.faction)
+    if not rows:
+        return None
+    rows = sorted(rows, key=lambda v: (zone_name(v.get("zone"), lang) is None, -(v.get("popularity") or 0)))
+    parts = []
+    for v in rows[:MAX_SELLERS]:
+        zone = zone_name(v.get("zone"), lang)
+        parts.append(escape(v["npc"]) + (f" ({escape(zone)})" if zone else ""))
+    text = t(lang, "card.sellers", list=", ".join(parts))
+    if len(rows) > MAX_SELLERS:
+        text += t(lang, "card.more_sellers", n=len(rows) - MAX_SELLERS)
+    return text
 
 
 def recipe_card(d: Deal, calc: Calculator, seen_at: datetime | None, market_name: str, lang: str = "en") -> str:
     cat = calc.cat
     r = d.recipe
     made = f"{r.qty_min:g}" if r.qty_min == r.qty_max else f"{r.qty_min:g}–{r.qty_max:g}"
-    source = t(lang, f"source.{r.source}") if f"source.{r.source}" in TEXT else r.source
+    learn = t(lang, f"learn.{r.source}") if f"learn.{r.source}" in TEXT else escape(str(r.source))
     lines = [
         f"<b>{escape(cat.recipe_name(r, lang))}</b>",
-        t(lang, "card.learn", prof=escape(_prof(cat, r.profession, lang)), learn=r.learn, source=source, made=made),
-        t(lang, "card.color", icon=COLOR_ICON[d.color], color=t(lang, f"color.{d.color}"))
+        t(lang, "card.head", emoji=PROF_EMOJI.get(r.profession, "🛠"), prof=escape(_prof(cat, r.profession, lang)),
+          learn=r.learn, icon=COLOR_ICON[d.color], skill=t(lang, f"skill.{d.color}"))
         + (t(lang, "card.estimated") if r.colors_estimated else ""),
+        t(lang, "card.learn_where", source=learn) + (t(lang, "card.makes", made=made) if made != "1" else ""),
         "",
         t(lang, "card.reagents"),
     ]
     for line in d.reagents:
         c = line.cost
-        ah = calc.market.prices.get(line.item_id)
-        alt = t(lang, "card.ah_alt", price=money(ah, lang=lang)) if ah is not None and c.method != "ah" else ""
-        each = t(lang, "card.each", unit=money(c.unit, lang=lang), where=_where(c, calc, lang), alt=alt)
-        lines.append(f"• {line.qty} × {escape(cat.item_name(line.item_id, lang))}: "
-                     f"{money(line.total, lang=lang)} ({each})")
-    lines += [
-        "",
-        t(lang, "card.cost", cost=money(d.cost, lang=lang)),
-        t(lang, "card.sale", unit=money(d.sale_unit, lang=lang), qty=f"{d.qty:g}", gross=money(d.gross, lang=lang))
-        + (t(lang, "card.vendor_only") if d.sold_on == "vendor" else ""),
-    ]
+        name = escape(cat.item_name(line.item_id, lang))
+        head = f"• {line.qty} × {name} — <b>{money(line.total, lang=lang)}</b>"
+        if line.qty > 1:
+            head += f" ({t(lang, 'card.per_unit', unit=money(c.unit, lang=lang))})"
+        lines.append(head)
+        lines.append("   " + " · ".join(_options(line, calc, lang)))
+        if c.method == "vendor" or calc.vendor_price(line.item_id):
+            sellers = _sellers(line.item_id, calc, lang)
+            if sellers:
+                lines.append("   " + sellers)
     if d.sold_on == "ah":
-        lines.append(t(lang, "card.cut", pct=f"{calc.market.ah_cut:.0%}", cut=money(d.cut, lang=lang)))
-    lines.append(t(lang, "card.profit", profit=money(d.profit, signed=True, lang=lang), margin=pct(d.margin)))
+        sale = (t(lang, "card.sale", gross=money(d.gross, lang=lang)) if d.qty == 1 else
+                t(lang, "card.sale_qty", unit=money(d.sale_unit, lang=lang), qty=f"{d.qty:g}",
+                  gross=money(d.gross, lang=lang)))
+        sale += t(lang, "card.cut", pct=f"{calc.market.ah_cut:.0%}", cut=money(d.cut, lang=lang))
+    else:
+        sale = (t(lang, "card.sale_qty", unit=money(d.sale_unit, lang=lang), qty=f"{d.qty:g}",
+                  gross=money(d.gross, lang=lang)) + t(lang, "card.vendor_only"))
+    profit = t(lang, "card.profit", profit=money(d.profit, signed=True, lang=lang), margin=pct(d.margin))
     if d.sold_on == "ah":
-        lines.append(t(lang, "card.demand", label=popularity_label(d.popularity, lang), score=f"{d.popularity:.2f}"))
-    lines += ["", t(lang, "card.footer", market=escape(market_name), age=age(seen_at, lang))]
+        profit += t(lang, "card.demand", label=popularity_label(d.popularity, lang))
+    lines += ["", t(lang, "card.cost", cost=money(d.cost, lang=lang)), sale, profit,
+              "", t(lang, "card.footer", market=escape(market_name), age=age(seen_at, lang))]
     return "\n".join(lines)
 
 

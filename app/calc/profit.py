@@ -56,6 +56,7 @@ class Catalog:
     by_product: dict[int, list[Recipe]] = field(default_factory=dict)
     by_reagent: dict[int, list[Recipe]] = field(default_factory=dict)
     nodes: dict[int, list[tuple[str, int]]] = field(default_factory=dict)
+    vendors: dict[int, list[dict]] = field(default_factory=dict)   # item -> NPCs that sell it
 
     @classmethod
     def from_rows(cls, rows: dict[str, list[dict]]) -> "Catalog":
@@ -81,6 +82,15 @@ class Catalog:
             cat.nodes.setdefault(n["item_id"], []).append((n["profession_id"], n["skill_required"]))
         return cat
 
+    def sellers(self, item_id: int, faction: str | None) -> list[dict]:
+        """NPCs selling the item that this faction can buy from (all of them for a neutral house)."""
+        rows = self.vendors.get(item_id) or []
+        if faction == "alliance":
+            return [v for v in rows if v.get("a", True)]
+        if faction == "horde":
+            return [v for v in rows if v.get("h", True)]
+        return list(rows)
+
     def item_name(self, item_id: int, lang: str = "en") -> str:
         item = self.items.get(item_id) or {}
         if lang == "ru" and item.get("name_ru"):
@@ -100,6 +110,8 @@ class MarketView:
     ah_cut: float = 0.05
     deposit: int = 0
     seen_at: datetime | None = None
+    usual: dict[int, int] = field(default_factory=dict)   # 7-day usual AH price per unit
+    faction: str | None = None                             # alliance | horde | neutral
 
 
 @dataclass(frozen=True)
@@ -190,6 +202,15 @@ class Calculator:
         return None
 
     # -- costs
+    def vendor_price(self, item_id: int) -> int | None:
+        """Vendor price, if a vendor your faction can use sells it (when we know who sells it)."""
+        price = (self.cat.items.get(item_id) or {}).get("vendor_buy_price")
+        if not price:
+            return None
+        if self.cat.vendors.get(item_id) and not self.cat.sellers(item_id, self.market.faction):
+            return None
+        return price
+
     def unit_cost(self, item_id: int, depth: int = 0, stack: frozenset[int] = frozenset()) -> Cost:
         key = (item_id, depth)
         if key in self._memo:
@@ -203,7 +224,7 @@ class Calculator:
             else:
                 value = ah if ah is not None else (self.cat.items.get(item_id) or {}).get("vendor_sell_price", 0)
                 options.append(Cost(value, "gather", note="valued"))
-        vendor = (self.cat.items.get(item_id) or {}).get("vendor_buy_price")
+        vendor = self.vendor_price(item_id)
         if vendor:
             options.append(Cost(vendor, "vendor"))
         if ah is not None:
