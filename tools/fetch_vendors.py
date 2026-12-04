@@ -3,8 +3,8 @@
     python tools/fetch_vendors.py            # all items with a vendor price in data/items.json
     python tools/fetch_vendors.py 2894 3371  # just these items
 
-Reads the "Sold by" list of each item's Wowhead page (Russian, WoW Forever first,
-then Classic). Run it on a machine that can reach wowhead.com, once per patch;
+Reads the "Sold by" list of each item's Wowhead page (Russian, Classic: Wowhead's
+Forever pages refuse scripts). Run it on a machine that can reach wowhead.com, once per patch;
 it makes one request per item, a second apart.
 
 Output: {"2894": [{"npc": "...", "zone": 1519, "a": true, "h": false, "cost": 50}, ...]}
@@ -22,32 +22,45 @@ import httpx
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-URLS = ["https://www.wowhead.com/forever/ru/item={id}", "https://www.wowhead.com/classic/ru/item={id}"]
+URLS = ["https://www.wowhead.com/classic/ru/item={id}"]   # the /forever/ pages answer 403
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) craft-profit-calc/1.0 (one-off recipe data build)",
       "Accept-Language": "ru,en;q=0.5"}
-LISTVIEW = re.compile(r"new Listview\(\{(?P<head>[^{}]*?id:\s*'sold-by'.*?)data:\s*(?P<data>\[.*?\])\s*\}\);", re.S)
+SOLD_BY = re.compile(r"id:\s*['\"]sold-by['\"]")
+DATA_RE = re.compile(r"\bdata:\s*\[")
+
+
+def _friendly(react: list, i: int) -> bool:
+    v = react[i] if len(react) > i else None
+    return v is not None and v >= 0
+
+
+def _cost(raw) -> int | None:
+    # "cost": [52] or [[52]] or [52, [...], [...]] -> copper
+    while isinstance(raw, list) and raw:
+        raw = raw[0]
+    return raw if isinstance(raw, int) else None
 
 
 def parse(html: str) -> list[dict]:
-    m = LISTVIEW.search(html)
+    m = SOLD_BY.search(html)
     if not m:
         return []
-    raw = m.group("data")
+    d = DATA_RE.search(html, m.end())
+    if not d:
+        return []
+    raw = html[d.end() - 1:]
     try:
-        rows = json.loads(raw)
+        rows, _ = json.JSONDecoder().raw_decode(raw)
     except json.JSONDecodeError:
         # older pages use JS object syntax: quote the bare keys and retry
-        rows = json.loads(re.sub(r"([{,])\s*([A-Za-z_][A-Za-z0-9_]*)\s*:", r'\1"\2":', raw))
+        end = raw.find("});")
+        rows = json.loads(re.sub(r"([{,])\s*([A-Za-z_][A-Za-z0-9_]*)\s*:", r'\1"\2":', raw[:end].rstrip().rstrip(",")))
     out = []
     for r in rows:
-        react = r.get("react") or [0, 0]
+        react = r.get("react") or []
         loc = r.get("location") or []
-        cost = None
-        if isinstance(r.get("cost"), list) and r["cost"]:
-            cost = r["cost"][0] if isinstance(r["cost"][0], int) else None
-        out.append({"npc": r.get("name", "?"), "zone": loc[0] if loc else None,
-                    "a": (react[0] if react else 0) >= 0, "h": (react[1] if len(react) > 1 else 0) >= 0,
-                    "cost": cost})
+        out.append({"npc": r.get("name", "?"), "id": r.get("id"), "zone": loc[0] if loc else None,
+                    "a": _friendly(react, 0), "h": _friendly(react, 1), "cost": _cost(r.get("cost"))})
     return out
 
 
