@@ -1,18 +1,19 @@
 {
  "profession": "cooking",
- "source": "wow-classic-items 2.0.1 (MIT)",
+ "source": "game client data via wago.tools; older entries from wow-classic-items",
  "recipes": [
   {
    "id": "cooking-2679",
+   "spell_id": 2538,
    "name": "Charred Wolf Meat",
    "product_item_id": 2679,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 0,
-   "yellow_at": 25,
-   "green_at": 40,
-   "grey_at": 55,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -23,15 +24,16 @@
   },
   {
    "id": "cooking-2681",
+   "spell_id": 2540,
    "name": "Roasted Boar Meat",
    "product_item_id": 2681,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 0,
-   "yellow_at": 25,
-   "green_at": 40,
-   "grey_at": 55,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -41,16 +43,37 @@
    ]
   },
   {
+   "id": "cooking-279981",
+   "spell_id": 1229737,
+   "name": "Basic Campfire Kit",
+   "product_item_id": 279981,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 1,
+   "green_at": 3,
+   "grey_at": 5,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    }
+   ]
+  },
+  {
    "id": "cooking-6290",
+   "spell_id": 7751,
    "name": "Brilliant Smallfish",
    "product_item_id": 6290,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -61,34 +84,40 @@
   },
   {
    "id": "cooking-12224",
+   "spell_id": 15935,
    "name": "Crispy Bat Wing",
    "product_item_id": 12224,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 12223,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-17197",
+   "spell_id": 21143,
    "name": "Gingerbread Cookie",
    "product_item_id": 17197,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -103,34 +132,40 @@
   },
   {
    "id": "cooking-6888",
+   "spell_id": 8604,
    "name": "Herb Baked Egg",
    "product_item_id": 6888,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 6889,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-787",
+   "spell_id": 7752,
    "name": "Slitherskin Mackerel",
    "product_item_id": 787,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 45,
+   "green_at": 65,
+   "grey_at": 85,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -141,15 +176,16 @@
   },
   {
    "id": "cooking-5472",
+   "spell_id": 6412,
    "name": "Kaldorei Spider Kabob",
    "product_item_id": 5472,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 10,
-   "yellow_at": 35,
-   "green_at": 50,
-   "grey_at": 65,
-   "colors_estimated": true,
+   "yellow_at": 50,
+   "green_at": 70,
+   "grey_at": 90,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
@@ -159,35 +195,170 @@
    ]
   },
   {
+   "id": "cooking-249865",
+   "spell_id": 1249957,
+   "name": "Peace Tea",
+   "product_item_id": 249865,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 10,
+   "yellow_at": 30,
+   "green_at": 37,
+   "grey_at": 45,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 159,
+     "qty": 1
+    },
+    {
+     "item_id": 2447,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-263509",
+   "spell_id": 1270633,
+   "name": "Skywall Souffle",
+   "product_item_id": 263509,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 10,
+   "yellow_at": 30,
+   "green_at": 37,
+   "grey_at": 45,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6889,
+     "qty": 2
+    },
+    {
+     "item_id": 10284,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-2680",
+   "spell_id": 2539,
    "name": "Spiced Wolf Meat",
    "product_item_id": 2680,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 10,
-   "yellow_at": 35,
-   "green_at": 50,
-   "grey_at": 65,
-   "colors_estimated": true,
+   "yellow_at": 50,
+   "green_at": 70,
+   "grey_at": 90,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
      "item_id": 2672,
      "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249871",
+   "spell_id": 1249963,
+   "name": "Venomous Smoothie",
+   "product_item_id": 249871,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 10,
+   "yellow_at": 30,
+   "green_at": 37,
+   "grey_at": 45,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 159,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    },
+    {
+     "item_id": 1475,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250079",
+   "spell_id": 1250156,
+   "name": "Tasty Raptor Bites",
+   "product_item_id": 250079,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 15,
+   "yellow_at": 35,
+   "green_at": 55,
+   "grey_at": 75,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3685,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-263512",
+   "spell_id": 1270635,
+   "name": "Pincer Bites",
+   "product_item_id": 263512,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 20,
+   "yellow_at": 40,
+   "green_at": 47,
+   "grey_at": 55,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2675,
+     "qty": 1
+    },
+    {
+     "item_id": 10284,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-5473",
+   "spell_id": 6413,
    "name": "Scorpid Surprise",
    "product_item_id": 5473,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 20,
-   "yellow_at": 45,
-   "green_at": 60,
-   "grey_at": 75,
-   "colors_estimated": true,
+   "yellow_at": 60,
+   "green_at": 80,
+   "grey_at": 100,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -198,34 +369,40 @@
   },
   {
    "id": "cooking-2888",
+   "spell_id": 2795,
    "name": "Beer Basted Boar Ribs",
    "product_item_id": 2888,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 25,
-   "yellow_at": 50,
-   "green_at": 65,
-   "grey_at": 80,
-   "colors_estimated": true,
+   "yellow_at": 60,
+   "green_at": 80,
+   "grey_at": 100,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 2886,
+     "qty": 1
+    },
+    {
+     "item_id": 2894,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-17198",
+   "spell_id": 21144,
    "name": "Egg Nog",
    "product_item_id": 17198,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 35,
-   "yellow_at": 60,
-   "green_at": 75,
-   "grey_at": 90,
-   "colors_estimated": true,
+   "yellow_at": 75,
+   "green_at": 95,
+   "grey_at": 115,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -248,34 +425,40 @@
   },
   {
    "id": "cooking-5474",
+   "spell_id": 6414,
    "name": "Roasted Kodo Meat",
    "product_item_id": 5474,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 35,
-   "yellow_at": 60,
-   "green_at": 75,
-   "grey_at": 90,
-   "colors_estimated": true,
+   "yellow_at": 75,
+   "green_at": 95,
+   "grey_at": 115,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 5467,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-6890",
+   "spell_id": 8607,
    "name": "Smoked Bear Meat",
    "product_item_id": 6890,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 40,
-   "yellow_at": 65,
-   "green_at": 80,
-   "grey_at": 95,
-   "colors_estimated": true,
+   "yellow_at": 80,
+   "green_at": 100,
+   "grey_at": 120,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -286,15 +469,16 @@
   },
   {
    "id": "cooking-5525",
+   "spell_id": 6499,
    "name": "Boiled Clams",
    "product_item_id": 5525,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -309,15 +493,16 @@
   },
   {
    "id": "cooking-2684",
+   "spell_id": 2541,
    "name": "Coyote Steak",
    "product_item_id": 2684,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -328,72 +513,88 @@
   },
   {
    "id": "cooking-5476",
+   "spell_id": 6415,
    "name": "Fillet of Frenzy",
    "product_item_id": 5476,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 5468,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-724",
+   "spell_id": 2542,
    "name": "Goretusk Liver Pie",
    "product_item_id": 724,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 723,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-6316",
+   "spell_id": 7754,
    "name": "Loch Frenzy Delight",
    "product_item_id": 6316,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 6317,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-4592",
+   "spell_id": 7753,
    "name": "Longjaw Mud Snapper",
    "product_item_id": 4592,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -404,15 +605,16 @@
   },
   {
    "id": "cooking-5095",
+   "spell_id": 7827,
    "name": "Rainbow Fin Albacore",
    "product_item_id": 5095,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -423,34 +625,40 @@
   },
   {
    "id": "cooking-5477",
+   "spell_id": 6416,
    "name": "Strider Stew",
    "product_item_id": 5477,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 50,
-   "yellow_at": 75,
-   "green_at": 90,
-   "grey_at": 105,
-   "colors_estimated": true,
+   "yellow_at": 90,
+   "green_at": 110,
+   "grey_at": 130,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 5469,
+     "qty": 1
+    },
+    {
+     "item_id": 4536,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3220",
+   "spell_id": 3371,
    "name": "Blood Sausage",
    "product_item_id": 3220,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 60,
-   "yellow_at": 85,
-   "green_at": 100,
-   "grey_at": 115,
-   "colors_estimated": true,
+   "yellow_at": 100,
+   "green_at": 120,
+   "grey_at": 140,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -468,35 +676,42 @@
    ]
   },
   {
-   "id": "cooking-22645",
-   "name": "Crunchy Spider Surprise",
-   "product_item_id": 22645,
+   "id": "cooking-250080",
+   "spell_id": 1250157,
+   "name": "Breakfast Omelette",
+   "product_item_id": 250080,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 60,
-   "yellow_at": 85,
-   "green_at": 100,
-   "grey_at": 115,
-   "colors_estimated": true,
-   "source": "quest",
+   "yellow_at": 80,
+   "green_at": 87,
+   "grey_at": 95,
+   "colors_estimated": false,
+   "source": "trainer",
    "reagents": [
     {
-     "item_id": 22644,
+     "item_id": 6889,
      "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 4
     }
-   ]
+   ],
+   "learn_estimated": true
   },
   {
    "id": "cooking-7676",
+   "spell_id": 9513,
    "name": "Thistle Tea",
    "product_item_id": 7676,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 60,
-   "yellow_at": 85,
-   "green_at": 100,
-   "grey_at": 115,
-   "colors_estimated": true,
+   "yellow_at": 100,
+   "green_at": 120,
+   "grey_at": 140,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -511,34 +726,61 @@
   },
   {
    "id": "cooking-2683",
+   "spell_id": 2544,
    "name": "Crab Cake",
    "product_item_id": 2683,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 75,
-   "yellow_at": 100,
-   "green_at": 115,
-   "grey_at": 130,
-   "colors_estimated": true,
+   "yellow_at": 115,
+   "green_at": 135,
+   "grey_at": 155,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
      "item_id": 2674,
      "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-279961",
+   "spell_id": 1283400,
+   "name": "Journeyman Campfire Kit",
+   "product_item_id": 279961,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 75,
+   "yellow_at": 95,
+   "green_at": 95,
+   "grey_at": 95,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-733",
+   "spell_id": 2543,
    "name": "Westfall Stew",
    "product_item_id": 733,
-   "product_qty_min": 5,
-   "product_qty_max": 5,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
    "learn_skill": 75,
-   "yellow_at": 100,
-   "green_at": 115,
-   "grey_at": 130,
-   "colors_estimated": true,
+   "yellow_at": 115,
+   "green_at": 135,
+   "grey_at": 155,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -557,110 +799,190 @@
   },
   {
    "id": "cooking-3662",
+   "spell_id": 3370,
    "name": "Crocolisk Steak",
    "product_item_id": 3662,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 80,
-   "yellow_at": 105,
-   "green_at": 120,
-   "grey_at": 135,
-   "colors_estimated": true,
+   "yellow_at": 120,
+   "green_at": 140,
+   "grey_at": 160,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 2924,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-2687",
+   "spell_id": 2546,
    "name": "Dry Pork Ribs",
    "product_item_id": 2687,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 80,
-   "yellow_at": 105,
-   "green_at": 120,
-   "grey_at": 135,
-   "colors_estimated": true,
+   "yellow_at": 120,
+   "green_at": 140,
+   "grey_at": 160,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
      "item_id": 2677,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-21072",
+   "spell_id": 25704,
    "name": "Smoked Sagefish",
    "product_item_id": 21072,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 80,
-   "yellow_at": 105,
-   "green_at": 120,
-   "grey_at": 135,
-   "colors_estimated": true,
+   "yellow_at": 120,
+   "green_at": 140,
+   "grey_at": 160,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 21071,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-2682",
+   "spell_id": 2545,
    "name": "Cooked Crab Claw",
    "product_item_id": 2682,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 85,
-   "yellow_at": 110,
-   "green_at": 125,
-   "grey_at": 140,
-   "colors_estimated": true,
+   "yellow_at": 125,
+   "green_at": 145,
+   "grey_at": 165,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 2675,
      "qty": 1
-    }
-   ]
-  },
-  {
-   "id": "cooking-6657",
-   "name": "Savory Deviate Delight",
-   "product_item_id": 6657,
-   "product_qty_min": 1,
-   "product_qty_max": 1,
-   "learn_skill": 85,
-   "yellow_at": 110,
-   "green_at": 125,
-   "grey_at": 140,
-   "colors_estimated": true,
-   "source": "drop",
-   "reagents": [
+    },
     {
-     "item_id": 6522,
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249866",
+   "spell_id": 1249958,
+   "name": "Royal Tea",
+   "product_item_id": 249866,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 85,
+   "yellow_at": 105,
+   "green_at": 115,
+   "grey_at": 125,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1179,
+     "qty": 1
+    },
+    {
+     "item_id": 785,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-6657",
+   "spell_id": 8238,
+   "name": "Savory Deviate Delight",
+   "product_item_id": 6657,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 85,
+   "yellow_at": 125,
+   "green_at": 145,
+   "grey_at": 165,
+   "colors_estimated": false,
+   "source": "drop",
+   "reagents": [
+    {
+     "item_id": 6522,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "cooking-249872",
+   "spell_id": 1249964,
+   "name": "Slimy Smoothie",
+   "product_item_id": 249872,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 85,
+   "yellow_at": 105,
+   "green_at": 112,
+   "grey_at": 120,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1179,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 2
+    },
+    {
+     "item_id": 3174,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-5526",
+   "spell_id": 6501,
    "name": "Clam Chowder",
    "product_item_id": 5526,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 90,
-   "yellow_at": 115,
-   "green_at": 130,
-   "grey_at": 145,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 150,
+   "grey_at": 170,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -670,20 +992,25 @@
     {
      "item_id": 1179,
      "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
     }
    ]
   },
   {
    "id": "cooking-5478",
+   "spell_id": 6417,
    "name": "Dig Rat Stew",
    "product_item_id": 5478,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 90,
-   "yellow_at": 115,
-   "green_at": 130,
-   "grey_at": 145,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 150,
+   "grey_at": 170,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
@@ -694,34 +1021,65 @@
   },
   {
    "id": "cooking-3663",
+   "spell_id": 3372,
    "name": "Murloc Fin Soup",
    "product_item_id": 3663,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 90,
-   "yellow_at": 115,
-   "green_at": 130,
-   "grey_at": 145,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 150,
+   "grey_at": 170,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 1468,
      "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-250077",
+   "spell_id": 1250154,
+   "name": "Twice-Spiced Raptor Slice",
+   "product_item_id": 250077,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 95,
+   "yellow_at": 115,
+   "green_at": 132,
+   "grey_at": 150,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12184,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-4593",
+   "spell_id": 7755,
    "name": "Bristle Whisker Catfish",
    "product_item_id": 4593,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 100,
-   "yellow_at": 125,
-   "green_at": 140,
-   "grey_at": 155,
-   "colors_estimated": true,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -732,34 +1090,40 @@
   },
   {
    "id": "cooking-5479",
+   "spell_id": 6418,
    "name": "Crispy Lizard Tail",
    "product_item_id": 5479,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 100,
-   "yellow_at": 125,
-   "green_at": 140,
-   "grey_at": 155,
-   "colors_estimated": true,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 5470,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-1082",
+   "spell_id": 2547,
    "name": "Redridge Goulash",
    "product_item_id": 1082,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 100,
-   "yellow_at": 125,
-   "green_at": 140,
-   "grey_at": 155,
-   "colors_estimated": true,
+   "yellow_at": 135,
+   "green_at": 155,
+   "grey_at": 175,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -774,300 +1138,538 @@
   },
   {
    "id": "cooking-1017",
+   "spell_id": 2549,
    "name": "Seasoned Wolf Kabob",
    "product_item_id": 1017,
    "product_qty_min": 3,
    "product_qty_max": 3,
    "learn_skill": 100,
-   "yellow_at": 125,
-   "green_at": 140,
-   "grey_at": 155,
-   "colors_estimated": true,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 1015,
      "qty": 2
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-251525",
+   "spell_id": 1252566,
+   "name": "Savory Whimsyfin Delight",
+   "product_item_id": 251525,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 105,
+   "yellow_at": 125,
+   "green_at": 145,
+   "grey_at": 165,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 251524,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-3726",
+   "spell_id": 3397,
    "name": "Big Bear Steak",
    "product_item_id": 3726,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 110,
-   "yellow_at": 135,
-   "green_at": 150,
-   "grey_at": 165,
-   "colors_estimated": true,
+   "yellow_at": 150,
+   "green_at": 170,
+   "grey_at": 190,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3730,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3666",
+   "spell_id": 3377,
    "name": "Gooey Spider Cake",
    "product_item_id": 3666,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 110,
-   "yellow_at": 135,
-   "green_at": 150,
-   "grey_at": 165,
-   "colors_estimated": true,
+   "yellow_at": 150,
+   "green_at": 170,
+   "grey_at": 190,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 2251,
      "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
     }
    ]
   },
   {
    "id": "cooking-5480",
+   "spell_id": 6419,
    "name": "Lean Venison",
    "product_item_id": 5480,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 110,
-   "yellow_at": 135,
-   "green_at": 150,
-   "grey_at": 165,
-   "colors_estimated": true,
+   "yellow_at": 150,
+   "green_at": 170,
+   "grey_at": 190,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 5471,
      "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 4
     }
    ]
   },
   {
    "id": "cooking-2685",
+   "spell_id": 2548,
    "name": "Succulent Pork Ribs",
    "product_item_id": 2685,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 110,
-   "yellow_at": 135,
+   "yellow_at": 130,
    "green_at": 150,
-   "grey_at": 165,
-   "colors_estimated": true,
+   "grey_at": 170,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 2677,
      "qty": 2
-    }
-   ]
-  },
-  {
-   "id": "cooking-3664",
-   "name": "Crocolisk Gumbo",
-   "product_item_id": 3664,
-   "product_qty_min": 1,
-   "product_qty_max": 1,
-   "learn_skill": 120,
-   "yellow_at": 145,
-   "green_at": 160,
-   "grey_at": 175,
-   "colors_estimated": true,
-   "source": "vendor",
-   "reagents": [
+    },
     {
-     "item_id": 3667,
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249873",
+   "spell_id": 1249965,
+   "name": "Mrrggl Smrrthle",
+   "product_item_id": 249873,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 135,
+   "green_at": 140,
+   "grey_at": 145,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1205,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 2
+    },
+    {
+     "item_id": 1468,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-3664",
+   "spell_id": 3373,
+   "name": "Crocolisk Gumbo",
+   "product_item_id": 3664,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 160,
+   "green_at": 180,
+   "grey_at": 200,
+   "colors_estimated": false,
+   "source": "vendor",
+   "reagents": [
+    {
+     "item_id": 3667,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "cooking-279957",
+   "spell_id": 1262978,
+   "name": "Cookie's Feast",
+   "product_item_id": 279957,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 125,
+   "yellow_at": 145,
+   "green_at": 145,
+   "grey_at": 145,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12037,
+     "qty": 2
+    },
+    {
+     "item_id": 12204,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-5527",
+   "spell_id": 6500,
    "name": "Goblin Deviled Clams",
    "product_item_id": 5527,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 125,
-   "yellow_at": 150,
-   "green_at": 165,
-   "grey_at": 180,
-   "colors_estimated": true,
+   "yellow_at": 165,
+   "green_at": 185,
+   "grey_at": 205,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
      "item_id": 5504,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3727",
+   "spell_id": 3398,
    "name": "Hot Lion Chops",
    "product_item_id": 3727,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 125,
-   "yellow_at": 150,
-   "green_at": 165,
-   "grey_at": 180,
-   "colors_estimated": true,
+   "yellow_at": 175,
+   "green_at": 195,
+   "grey_at": 215,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3731,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-12209",
+   "spell_id": 15853,
    "name": "Lean Wolf Steak",
    "product_item_id": 12209,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 125,
-   "yellow_at": 150,
-   "green_at": 165,
-   "grey_at": 180,
-   "colors_estimated": true,
+   "yellow_at": 165,
+   "green_at": 185,
+   "grey_at": 205,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 1015,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3665",
+   "spell_id": 3376,
    "name": "Curiously Tasty Omelet",
    "product_item_id": 3665,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 130,
-   "yellow_at": 155,
-   "green_at": 170,
-   "grey_at": 185,
-   "colors_estimated": true,
+   "yellow_at": 170,
+   "green_at": 190,
+   "grey_at": 210,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3685,
      "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249867",
+   "spell_id": 1249959,
+   "name": "Root Tea",
+   "product_item_id": 249867,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 135,
+   "yellow_at": 155,
+   "green_at": 170,
+   "grey_at": 185,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1205,
+     "qty": 1
+    },
+    {
+     "item_id": 3357,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-20074",
+   "spell_id": 24418,
    "name": "Heavy Crocolisk Stew",
    "product_item_id": 20074,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 150,
-   "yellow_at": 175,
-   "green_at": 190,
-   "grey_at": 205,
-   "colors_estimated": true,
+   "yellow_at": 160,
+   "green_at": 180,
+   "grey_at": 200,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 3667,
      "qty": 2
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3728",
+   "spell_id": 3399,
    "name": "Tasty Lion Steak",
    "product_item_id": 3728,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 150,
-   "yellow_at": 175,
-   "green_at": 190,
-   "grey_at": 205,
-   "colors_estimated": true,
+   "yellow_at": 190,
+   "green_at": 210,
+   "grey_at": 230,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3731,
      "qty": 2
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249874",
+   "spell_id": 1249966,
+   "name": "Calcified Smoothie",
+   "product_item_id": 249874,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 165,
+   "yellow_at": 185,
+   "green_at": 190,
+   "grey_at": 195,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1708,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 3
+    },
+    {
+     "item_id": 5637,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-4457",
+   "spell_id": 4094,
    "name": "Barbecued Buzzard Wing",
    "product_item_id": 4457,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3404,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-12213",
+   "spell_id": 15863,
    "name": "Carrion Surprise",
    "product_item_id": 12213,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12037,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-6038",
+   "spell_id": 7213,
    "name": "Giant Clam Scorcho",
    "product_item_id": 6038,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 4655,
      "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-250078",
+   "spell_id": 1250155,
+   "name": "Giant Scrambled Eggs",
+   "product_item_id": 250078,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 195,
+   "green_at": 207,
+   "grey_at": 220,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12207,
+     "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-10841",
+   "spell_id": 13028,
    "name": "Goldthorn Tea",
    "product_item_id": 10841,
    "product_qty_min": 4,
    "product_qty_max": 4,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -1082,34 +1684,40 @@
   },
   {
    "id": "cooking-13851",
+   "spell_id": 15856,
    "name": "Hot Wolf Ribs",
    "product_item_id": 13851,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12203,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-12212",
+   "spell_id": 15861,
    "name": "Jungle Stew",
    "product_item_id": 12212,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1119,20 +1727,25 @@
     {
      "item_id": 159,
      "qty": 1
+    },
+    {
+     "item_id": 4536,
+     "qty": 2
     }
    ]
   },
   {
    "id": "cooking-8364",
+   "spell_id": 20916,
    "name": "Mithril Head Trout",
    "product_item_id": 8364,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1143,15 +1756,16 @@
   },
   {
    "id": "cooking-12214",
+   "spell_id": 15865,
    "name": "Mystery Stew",
    "product_item_id": 12214,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1166,34 +1780,40 @@
   },
   {
    "id": "cooking-12210",
+   "spell_id": 15855,
    "name": "Roast Raptor",
    "product_item_id": 12210,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12184,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-4594",
+   "spell_id": 7828,
    "name": "Rockscale Cod",
    "product_item_id": 4594,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
+   "yellow_at": 190,
+   "green_at": 210,
    "grey_at": 230,
-   "colors_estimated": true,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1204,53 +1824,239 @@
   },
   {
    "id": "cooking-21217",
+   "spell_id": 25954,
    "name": "Sagefish Delight",
    "product_item_id": 21217,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 21153,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-3729",
+   "spell_id": 3400,
    "name": "Soothing Turtle Bisque",
    "product_item_id": 3729,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 215,
+   "green_at": 235,
+   "grey_at": 255,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
     {
      "item_id": 3712,
      "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249868",
+   "spell_id": 1249960,
+   "name": "Triage Tea",
+   "product_item_id": 249868,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 195,
+   "green_at": 215,
+   "grey_at": 235,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1708,
+     "qty": 1
+    },
+    {
+     "item_id": 3818,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250074",
+   "spell_id": 1250151,
+   "name": "Bear Brisket",
+   "product_item_id": 250074,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 200,
+   "green_at": 210,
+   "grey_at": 220,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3730,
+     "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-274976",
+   "spell_id": 1295834,
+   "name": "Plain Ol' Paletusk",
+   "product_item_id": 274976,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 180,
+   "yellow_at": 200,
+   "green_at": 215,
+   "grey_at": 230,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 769,
+     "qty": 2
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-279974",
+   "spell_id": 1291341,
+   "name": "Expert Campfire Kit",
+   "product_item_id": 279974,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 205,
+   "green_at": 205,
+   "grey_at": 205,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 272941,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-8957",
+   "spell_id": 1247741,
+   "name": "Spinefin Halibut",
+   "product_item_id": 8957,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 190,
+   "yellow_at": 210,
+   "green_at": 215,
+   "grey_at": 220,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8959,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-249875",
+   "spell_id": 1249967,
+   "name": "Spicy Smoothie",
+   "product_item_id": 249875,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 195,
+   "yellow_at": 215,
+   "green_at": 220,
+   "grey_at": 225,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1645,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    },
+    {
+     "item_id": 4402,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-274971",
+   "spell_id": 1295805,
+   "name": "Briny Seafood Stew",
+   "product_item_id": 274971,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 220,
+   "green_at": 230,
+   "grey_at": 240,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 730,
+     "qty": 2
+    },
+    {
+     "item_id": 12206,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-12217",
+   "spell_id": 15906,
    "name": "Dragonbreath Chili",
    "product_item_id": 12217,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 200,
-   "yellow_at": 225,
-   "green_at": 240,
-   "grey_at": 255,
-   "colors_estimated": true,
+   "yellow_at": 240,
+   "green_at": 260,
+   "grey_at": 280,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1260,39 +2066,53 @@
     {
      "item_id": 4402,
      "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
     }
    ]
   },
   {
    "id": "cooking-12215",
+   "spell_id": 15910,
    "name": "Heavy Kodo Stew",
    "product_item_id": 12215,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 200,
-   "yellow_at": 225,
-   "green_at": 240,
-   "grey_at": 255,
-   "colors_estimated": true,
+   "yellow_at": 240,
+   "green_at": 260,
+   "grey_at": 280,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12204,
      "qty": 2
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    },
+    {
+     "item_id": 159,
+     "qty": 1
     }
    ]
   },
   {
    "id": "cooking-17222",
+   "spell_id": 21175,
    "name": "Spider Sausage",
    "product_item_id": 17222,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 200,
-   "yellow_at": 225,
-   "green_at": 240,
-   "grey_at": 255,
-   "colors_estimated": true,
+   "yellow_at": 240,
+   "green_at": 260,
+   "grey_at": 280,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -1302,35 +2122,116 @@
    ]
   },
   {
+   "id": "cooking-249869",
+   "spell_id": 1249961,
+   "name": "Sunny Tea",
+   "product_item_id": 249869,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 220,
+   "green_at": 235,
+   "grey_at": 250,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1645,
+     "qty": 1
+    },
+    {
+     "item_id": 8838,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250076",
+   "spell_id": 1250153,
+   "name": "Raptor Rouladen",
+   "product_item_id": 250076,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 230,
+   "green_at": 237,
+   "grey_at": 245,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12184,
+     "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250065",
+   "spell_id": 1250142,
+   "name": "Savory Stag Sliders",
+   "product_item_id": 250065,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 230,
+   "green_at": 237,
+   "grey_at": 245,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 5471,
+     "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-13927",
+   "spell_id": 18239,
    "name": "Cooked Glossy Mightfish",
    "product_item_id": 13927,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 13754,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-13930",
+   "spell_id": 18241,
    "name": "Filet of Redgill",
    "product_item_id": 13930,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -1341,53 +2242,89 @@
   },
   {
    "id": "cooking-12218",
+   "spell_id": 15933,
    "name": "Monster Omelet",
    "product_item_id": 12218,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12207,
      "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 2
     }
    ]
   },
   {
+   "id": "cooking-286152",
+   "spell_id": 1319313,
+   "name": "Plated Armorfish",
+   "product_item_id": 286152,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 225,
+   "yellow_at": 245,
+   "green_at": 250,
+   "grey_at": 255,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 13890,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-12216",
+   "spell_id": 15915,
    "name": "Spiced Chili Crab",
    "product_item_id": 12216,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12206,
      "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 2
     }
    ]
   },
   {
    "id": "cooking-6887",
+   "spell_id": 18238,
    "name": "Spotted Yellowtail",
    "product_item_id": 6887,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -1398,91 +2335,245 @@
   },
   {
    "id": "cooking-18045",
+   "spell_id": 22480,
    "name": "Tender Wolf Steak",
    "product_item_id": 18045,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 12208,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-16766",
+   "spell_id": 20626,
    "name": "Undermine Clam Chowder",
    "product_item_id": 16766,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 225,
-   "yellow_at": 250,
-   "green_at": 265,
-   "grey_at": 280,
-   "colors_estimated": true,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 7974,
      "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
+    {
+     "item_id": 1179,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-249876",
+   "spell_id": 1249968,
+   "name": "Wicked Smoothie",
+   "product_item_id": 249876,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 235,
+   "yellow_at": 255,
+   "green_at": 262,
+   "grey_at": 270,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8766,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 4
+    },
+    {
+     "item_id": 8146,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-238638",
+   "spell_id": 1225759,
+   "name": "Filet o' Flank",
+   "product_item_id": 238638,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 240,
+   "yellow_at": 260,
+   "green_at": 270,
+   "grey_at": 280,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12203,
+     "qty": 2
+    },
+    {
+     "item_id": 239016,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-13928",
+   "spell_id": 18240,
    "name": "Grilled Squid",
    "product_item_id": 13928,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 240,
-   "yellow_at": 265,
-   "green_at": 280,
-   "grey_at": 295,
-   "colors_estimated": true,
+   "yellow_at": 280,
+   "green_at": 300,
+   "grey_at": 320,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 13755,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-13929",
+   "spell_id": 18242,
    "name": "Hot Smoked Bass",
    "product_item_id": 13929,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 240,
-   "yellow_at": 265,
-   "green_at": 280,
-   "grey_at": 295,
-   "colors_estimated": true,
+   "yellow_at": 280,
+   "green_at": 300,
+   "grey_at": 320,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 13756,
      "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 2
     }
    ]
   },
   {
+   "id": "cooking-238637",
+   "spell_id": 1225758,
+   "name": "Prowler Steak",
+   "product_item_id": 238637,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 240,
+   "yellow_at": 260,
+   "green_at": 270,
+   "grey_at": 280,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12202,
+     "qty": 2
+    },
+    {
+     "item_id": 239016,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-249870",
+   "spell_id": 1249962,
+   "name": "Sage's Tea",
+   "product_item_id": 249870,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 240,
+   "yellow_at": 260,
+   "green_at": 275,
+   "grey_at": 290,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8766,
+     "qty": 1
+    },
+    {
+     "item_id": 13465,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-238639",
+   "spell_id": 1225760,
+   "name": "Sunrise Omelette",
+   "product_item_id": 238639,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 240,
+   "yellow_at": 260,
+   "green_at": 270,
+   "grey_at": 280,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12207,
+     "qty": 2
+    },
+    {
+     "item_id": 239016,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-13931",
+   "spell_id": 18243,
    "name": "Nightfin Soup",
    "product_item_id": 13931,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 290,
+   "green_at": 310,
+   "grey_at": 330,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -1497,15 +2588,16 @@
   },
   {
    "id": "cooking-13932",
+   "spell_id": 18244,
    "name": "Poached Sunscale Salmon",
    "product_item_id": 13932,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 290,
+   "green_at": 310,
+   "grey_at": 330,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -1515,35 +2607,382 @@
    ]
   },
   {
+   "id": "cooking-250067",
+   "spell_id": 1250144,
+   "name": "Bat Hachee",
+   "product_item_id": 250067,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12223,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250070",
+   "spell_id": 1250147,
+   "name": "Bear Bruscitti",
+   "product_item_id": 250070,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3730,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250081",
+   "spell_id": 1250158,
+   "name": "Clam Linguine",
+   "product_item_id": 250081,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7974,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250075",
+   "spell_id": 1250152,
+   "name": "Prehistoric Pulled Raptor",
+   "product_item_id": 250075,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12184,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250073",
+   "spell_id": 1250150,
+   "name": "Raging Raptor Ribs",
+   "product_item_id": 250073,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12184,
+     "qty": 2
+    },
+    {
+     "item_id": 2692,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250068",
+   "spell_id": 1250145,
+   "name": "Savory Turtle Stew",
+   "product_item_id": 250068,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3712,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250066",
+   "spell_id": 1250143,
+   "name": "Soaring Pamplona",
+   "product_item_id": 250066,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3404,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250071",
+   "spell_id": 1250148,
+   "name": "Steaming Stag Steak",
+   "product_item_id": 250071,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 5471,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-267341",
+   "spell_id": 1294014,
+   "name": "Sweetpaw Jam",
+   "product_item_id": 267341,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 282,
+   "grey_at": 285,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 249796,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250072",
+   "spell_id": 1250149,
+   "name": "Swiftstrike Steak",
+   "product_item_id": 250072,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 295,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12202,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-250069",
+   "spell_id": 1250146,
+   "name": "Flank au Poivre",
+   "product_item_id": 250069,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 300,
+   "grey_at": 315,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12203,
+     "qty": 3
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-238642",
+   "spell_id": 1225763,
+   "name": "Grand Lobster Banquet",
+   "product_item_id": 238642,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 290,
+   "green_at": 300,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 13888,
+     "qty": 12
+    },
+    {
+     "item_id": 3712,
+     "qty": 4
+    },
+    {
+     "item_id": 3404,
+     "qty": 3
+    },
+    {
+     "item_id": 239017,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-238641",
+   "spell_id": 1225762,
+   "name": "Specklefin Feast",
+   "product_item_id": 238641,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 290,
+   "green_at": 300,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4603,
+     "qty": 12
+    },
+    {
+     "item_id": 12184,
+     "qty": 4
+    },
+    {
+     "item_id": 6362,
+     "qty": 3
+    },
+    {
+     "item_id": 239017,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-13935",
+   "spell_id": 18247,
    "name": "Baked Salmon",
    "product_item_id": 13935,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 275,
-   "yellow_at": 300,
-   "green_at": 315,
-   "grey_at": 330,
-   "colors_estimated": true,
+   "yellow_at": 315,
+   "green_at": 335,
+   "grey_at": 355,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 13889,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-13933",
+   "spell_id": 18245,
    "name": "Lobster Stew",
    "product_item_id": 13933,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 275,
-   "yellow_at": 300,
-   "green_at": 315,
-   "grey_at": 330,
-   "colors_estimated": true,
+   "yellow_at": 315,
+   "green_at": 335,
+   "grey_at": 355,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -1558,74 +2997,127 @@
   },
   {
    "id": "cooking-13934",
+   "spell_id": 18246,
    "name": "Mightfish Steak",
    "product_item_id": 13934,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 275,
-   "yellow_at": 300,
-   "green_at": 315,
-   "grey_at": 330,
-   "colors_estimated": true,
+   "yellow_at": 315,
+   "green_at": 335,
+   "grey_at": 355,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 13893,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-18254",
+   "spell_id": 22761,
    "name": "Runn Tum Tuber Surprise",
    "product_item_id": 18254,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 275,
-   "yellow_at": 300,
-   "green_at": 315,
-   "grey_at": 330,
-   "colors_estimated": true,
+   "yellow_at": 315,
+   "green_at": 335,
+   "grey_at": 355,
+   "colors_estimated": false,
    "source": "drop",
    "reagents": [
     {
      "item_id": 18255,
      "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
     }
    ]
   },
   {
+   "id": "cooking-279982",
+   "spell_id": 1263067,
+   "name": "Iron Oven",
+   "product_item_id": 279982,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 300,
+   "grey_at": 300,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 10284,
+     "qty": 10
+    },
+    {
+     "item_id": 159,
+     "qty": 5
+    },
+    {
+     "item_id": 3713,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "cooking-20452",
+   "spell_id": 24801,
    "name": "Smoked Desert Dumplings",
    "product_item_id": 20452,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 285,
-   "yellow_at": 310,
-   "green_at": 325,
-   "grey_at": 340,
-   "colors_estimated": true,
+   "yellow_at": 325,
+   "green_at": 345,
+   "grey_at": 365,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
      "item_id": 20424,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
      "qty": 1
     }
    ]
   },
   {
    "id": "cooking-21023",
+   "spell_id": 25659,
    "name": "Dirge's Kickin' Chimaerok Chops",
    "product_item_id": 21023,
    "product_qty_min": 5,
    "product_qty_max": 5,
    "learn_skill": 300,
    "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "green_at": 345,
+   "grey_at": 365,
+   "colors_estimated": false,
    "source": "quest",
    "reagents": [
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
     {
      "item_id": 9061,
      "qty": 1
@@ -1639,6 +3131,77 @@
      "qty": 1
     }
    ]
+  },
+  {
+   "id": "cooking-23683",
+   "spell_id": 30047,
+   "name": "Crystal Flake Throat Lozenge",
+   "product_item_id": 23683,
+   "product_qty_min": 2,
+   "product_qty_max": 2,
+   "learn_skill": 305,
+   "yellow_at": 325,
+   "green_at": 345,
+   "grey_at": 365,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 23567,
+     "qty": 1
+    },
+    {
+     "item_id": 8150,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-232436",
+   "spell_id": 470359,
+   "name": "Darkclaw Bisque",
+   "product_item_id": 232436,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 305,
+   "yellow_at": 325,
+   "green_at": 345,
+   "grey_at": 365,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 13888,
+     "qty": 1
+    },
+    {
+     "item_id": 227813,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "cooking-232438",
+   "spell_id": 470370,
+   "name": "Smoked Redgill",
+   "product_item_id": 232438,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 305,
+   "yellow_at": 325,
+   "green_at": 345,
+   "grey_at": 365,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 13758,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
   }
  ]
 }

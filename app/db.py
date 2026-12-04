@@ -92,6 +92,8 @@ def load_seed(data_dir: Path | None = None) -> dict[str, int]:
             cur.executemany(
                 "INSERT INTO recipe_reagent (recipe_id, item_id, qty) VALUES (%s, %s, %s)",
                 [(r["id"], x["item_id"], x["qty"]) for x in r["reagents"]])
+        # recipes that left the seed files (e.g. removed from the game) are removed here too
+        cur.execute("DELETE FROM recipe WHERE NOT (id = ANY(%s))", ([r["id"] for _, r in recipes],))
         cur.executemany(
             """INSERT INTO gather_node (item_id, profession_id, skill_required)
                VALUES (%(item_id)s, %(profession)s, %(skill_required)s)

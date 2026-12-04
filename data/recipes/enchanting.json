@@ -1,18 +1,87 @@
 {
  "profession": "enchanting",
- "source": "wow-classic-items 2.0.1 (MIT)",
+ "source": "game client data via wago.tools; older entries from wow-classic-items",
  "recipes": [
   {
+   "id": "enchanting-279976",
+   "spell_id": 1230643,
+   "name": "Enchanted Lute",
+   "product_item_id": 279976,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 20,
+   "green_at": 20,
+   "grey_at": 20,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-247786",
+   "spell_id": 1245320,
+   "name": "Mote of Magic",
+   "product_item_id": 247786,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 1,
+   "yellow_at": 10,
+   "green_at": 12,
+   "grey_at": 15,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 10940,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "enchanting-247789",
+   "spell_id": 1245321,
+   "name": "Novice's Practice Wand",
+   "product_item_id": 247789,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 10,
+   "green_at": 12,
+   "grey_at": 15,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    },
+    {
+     "item_id": 247786,
+     "qty": 1
+    }
+   ]
+  },
+  {
    "id": "enchanting-6218",
+   "spell_id": 7421,
    "name": "Runed Copper Rod",
    "product_item_id": 6218,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 5,
+   "green_at": 7,
+   "grey_at": 10,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -20,26 +89,23 @@
      "qty": 1
     },
     {
-     "item_id": 10940,
-     "qty": 1
-    },
-    {
-     "item_id": 10938,
+     "item_id": 247786,
      "qty": 1
     }
    ]
   },
   {
    "id": "enchanting-11287",
+   "spell_id": 14293,
    "name": "Lesser Magic Wand",
    "product_item_id": 11287,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 10,
-   "yellow_at": 35,
-   "green_at": 50,
-   "grey_at": 65,
-   "colors_estimated": true,
+   "yellow_at": 75,
+   "green_at": 95,
+   "grey_at": 115,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -54,20 +120,21 @@
   },
   {
    "id": "enchanting-20744",
+   "spell_id": 25124,
    "name": "Minor Wizard Oil",
    "product_item_id": 20744,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 45,
-   "yellow_at": 70,
-   "green_at": 85,
-   "grey_at": 100,
-   "colors_estimated": true,
+   "yellow_at": 30,
+   "green_at": 47,
+   "grey_at": 65,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 10940,
-     "qty": 2
+     "qty": 1
     },
     {
      "item_id": 17034,
@@ -81,15 +148,16 @@
   },
   {
    "id": "enchanting-11288",
+   "spell_id": 14807,
    "name": "Greater Magic Wand",
    "product_item_id": 11288,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 70,
-   "yellow_at": 95,
-   "green_at": 110,
-   "grey_at": 125,
-   "colors_estimated": true,
+   "yellow_at": 110,
+   "green_at": 130,
+   "grey_at": 150,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -97,22 +165,52 @@
      "qty": 1
     },
     {
-     "item_id": 10939,
-     "qty": 1
+     "item_id": 10938,
+     "qty": 2
     }
    ]
   },
   {
+   "id": "enchanting-211848",
+   "spell_id": 430409,
+   "name": "Blackfathom Mana Oil",
+   "product_item_id": 211848,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 80,
+   "yellow_at": 100,
+   "green_at": 110,
+   "grey_at": 120,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3372,
+     "qty": 1
+    },
+    {
+     "item_id": 10939,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-6339",
+   "spell_id": 7795,
    "name": "Runed Silver Rod",
    "product_item_id": 6339,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 100,
-   "yellow_at": 125,
-   "green_at": 140,
-   "grey_at": 155,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 150,
+   "grey_at": 170,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -121,34 +219,324 @@
     },
     {
      "item_id": 10940,
-     "qty": 6
-    },
-    {
-     "item_id": 10939,
      "qty": 3
     },
     {
-     "item_id": 6218,
+     "item_id": 10938,
+     "qty": 4
+    },
+    {
+     "item_id": 1210,
      "qty": 1
     }
    ]
   },
   {
+   "id": "enchanting-220792",
+   "spell_id": 448624,
+   "name": "Scroll of Spatial Mending",
+   "product_item_id": 220792,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 120,
+   "green_at": 140,
+   "grey_at": 160,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279985",
+   "spell_id": 1263056,
+   "name": "Arcane Salvager",
+   "product_item_id": 279985,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 140,
+   "grey_at": 140,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11137,
+     "qty": 2
+    },
+    {
+     "item_id": 11174,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249392",
+   "spell_id": 1248703,
+   "name": "Glimmering Staff",
+   "product_item_id": 249392,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11084,
+     "qty": 4
+    },
+    {
+     "item_id": 10978,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    },
+    {
+     "item_id": 11082,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 5
+    },
+    {
+     "item_id": 249391,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249396",
+   "spell_id": 1248752,
+   "name": "Mystic Mushroom",
+   "product_item_id": 249396,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 10978,
+     "qty": 1
+    },
+    {
+     "item_id": 10939,
+     "qty": 2
+    },
+    {
+     "item_id": 10940,
+     "qty": 5
+    },
+    {
+     "item_id": 4605,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249394",
+   "spell_id": 1248745,
+   "name": "Orb of Mystic Insight",
+   "product_item_id": 249394,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 10978,
+     "qty": 2
+    },
+    {
+     "item_id": 11082,
+     "qty": 2
+    },
+    {
+     "item_id": 10940,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249395",
+   "spell_id": 1248748,
+   "name": "Orb of Souls",
+   "product_item_id": 249395,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 10978,
+     "qty": 2
+    },
+    {
+     "item_id": 11082,
+     "qty": 2
+    },
+    {
+     "item_id": 11083,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249398",
+   "spell_id": 1248755,
+   "name": "Polished Driftwood Icon",
+   "product_item_id": 249398,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11084,
+     "qty": 1
+    },
+    {
+     "item_id": 10939,
+     "qty": 2
+    },
+    {
+     "item_id": 10940,
+     "qty": 3
+    },
+    {
+     "item_id": 4470,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249393",
+   "spell_id": 1248739,
+   "name": "Soulstaff",
+   "product_item_id": 249393,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11084,
+     "qty": 2
+    },
+    {
+     "item_id": 10978,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    },
+    {
+     "item_id": 11082,
+     "qty": 1
+    },
+    {
+     "item_id": 11083,
+     "qty": 6
+    },
+    {
+     "item_id": 1210,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249397",
+   "spell_id": 1248754,
+   "name": "Tenets of the Silver Hand",
+   "product_item_id": 249397,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 160,
+   "grey_at": 180,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11084,
+     "qty": 1
+    },
+    {
+     "item_id": 10939,
+     "qty": 1
+    },
+    {
+     "item_id": 10940,
+     "qty": 2
+    },
+    {
+     "item_id": 3013,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-20745",
+   "spell_id": 25125,
    "name": "Minor Mana Oil",
    "product_item_id": 20745,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 150,
-   "yellow_at": 175,
-   "green_at": 190,
-   "grey_at": 205,
-   "colors_estimated": true,
+   "yellow_at": 160,
+   "green_at": 170,
+   "grey_at": 180,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 11083,
-     "qty": 3
+     "qty": 1
     },
     {
      "item_id": 17034,
@@ -162,15 +550,16 @@
   },
   {
    "id": "enchanting-11130",
+   "spell_id": 13628,
    "name": "Runed Golden Rod",
    "product_item_id": 11130,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 150,
    "yellow_at": 175,
-   "green_at": 190,
-   "grey_at": 205,
-   "colors_estimated": true,
+   "green_at": 195,
+   "grey_at": 215,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -183,29 +572,26 @@
     },
     {
      "item_id": 11082,
-     "qty": 2
+     "qty": 1
     },
     {
      "item_id": 11083,
-     "qty": 2
-    },
-    {
-     "item_id": 6339,
      "qty": 1
     }
    ]
   },
   {
    "id": "enchanting-11289",
+   "spell_id": 14809,
    "name": "Lesser Mystic Wand",
    "product_item_id": 11289,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 155,
-   "yellow_at": 180,
+   "yellow_at": 175,
    "green_at": 195,
-   "grey_at": 210,
-   "colors_estimated": true,
+   "grey_at": 215,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -215,24 +601,50 @@
     {
      "item_id": 11134,
      "qty": 1
-    },
-    {
-     "item_id": 11083,
-     "qty": 1
     }
    ]
   },
   {
+   "id": "enchanting-217287",
+   "spell_id": 439134,
+   "name": "Greater Mystic Wand",
+   "product_item_id": 217287,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 175,
+   "yellow_at": 195,
+   "green_at": 215,
+   "grey_at": 235,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11291,
+     "qty": 1
+    },
+    {
+     "item_id": 11135,
+     "qty": 1
+    },
+    {
+     "item_id": 11137,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-11290",
+   "spell_id": 14810,
    "name": "Greater Mystic Wand",
    "product_item_id": 11290,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
+   "yellow_at": 195,
    "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "grey_at": 235,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -250,21 +662,51 @@
    ]
   },
   {
+   "id": "enchanting-249144",
+   "spell_id": 1248461,
+   "name": "Twisted Nether Wand",
+   "product_item_id": 249144,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 185,
+   "yellow_at": 205,
+   "green_at": 225,
+   "grey_at": 245,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11174,
+     "qty": 1
+    },
+    {
+     "item_id": 11176,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-20746",
+   "spell_id": 25126,
    "name": "Lesser Wizard Oil",
    "product_item_id": 20746,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 200,
-   "yellow_at": 225,
-   "green_at": 240,
-   "grey_at": 255,
-   "colors_estimated": true,
+   "yellow_at": 210,
+   "green_at": 220,
+   "grey_at": 230,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
      "item_id": 11137,
-     "qty": 3
+     "qty": 1
     },
     {
      "item_id": 17035,
@@ -278,15 +720,16 @@
   },
   {
    "id": "enchanting-11145",
+   "spell_id": 13702,
    "name": "Runed Truesilver Rod",
    "product_item_id": 11145,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 200,
-   "yellow_at": 225,
+   "yellow_at": 220,
    "green_at": 240,
-   "grey_at": 255,
-   "colors_estimated": true,
+   "grey_at": 260,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -299,29 +742,421 @@
     },
     {
      "item_id": 11135,
-     "qty": 2
+     "qty": 1
     },
     {
      "item_id": 11137,
-     "qty": 2
-    },
-    {
-     "item_id": 11130,
      "qty": 1
     }
    ]
   },
   {
+   "id": "enchanting-249454",
+   "spell_id": 1249064,
+   "name": "Dreamstaff",
+   "product_item_id": 249454,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 4
+    },
+    {
+     "item_id": 11177,
+     "qty": 4
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    },
+    {
+     "item_id": 11175,
+     "qty": 6
+    },
+    {
+     "item_id": 11176,
+     "qty": 8
+    },
+    {
+     "item_id": 249409,
+     "qty": 2
+    },
+    {
+     "item_id": 249430,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-217308",
+   "spell_id": 439156,
+   "name": "Enchanted Sigil: Innovation",
+   "product_item_id": 217308,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 227,
+   "grey_at": 230,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11137,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249442",
+   "spell_id": 1249006,
+   "name": "Libram of Invocation",
+   "product_item_id": 249442,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 3
+    },
+    {
+     "item_id": 11175,
+     "qty": 3
+    },
+    {
+     "item_id": 11176,
+     "qty": 4
+    },
+    {
+     "item_id": 249430,
+     "qty": 2
+    },
+    {
+     "item_id": 249409,
+     "qty": 1
+    },
+    {
+     "item_id": 2289,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249453",
+   "spell_id": 1249061,
+   "name": "Radiant Staff",
+   "product_item_id": 249453,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 6
+    },
+    {
+     "item_id": 11177,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    },
+    {
+     "item_id": 11175,
+     "qty": 4
+    },
+    {
+     "item_id": 11176,
+     "qty": 6
+    },
+    {
+     "item_id": 249409,
+     "qty": 2
+    },
+    {
+     "item_id": 249430,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249441",
+   "spell_id": 1248974,
+   "name": "Talons of Wrath",
+   "product_item_id": 249441,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 2
+    },
+    {
+     "item_id": 11175,
+     "qty": 4
+    },
+    {
+     "item_id": 11176,
+     "qty": 6
+    },
+    {
+     "item_id": 249430,
+     "qty": 2
+    },
+    {
+     "item_id": 249409,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249443",
+   "spell_id": 1249015,
+   "name": "Totem of Ancestral Protection",
+   "product_item_id": 249443,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 4
+    },
+    {
+     "item_id": 11175,
+     "qty": 2
+    },
+    {
+     "item_id": 11176,
+     "qty": 2
+    },
+    {
+     "item_id": 249432,
+     "qty": 4
+    },
+    {
+     "item_id": 249410,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249455",
+   "spell_id": 1249069,
+   "name": "Truesilver Conduit",
+   "product_item_id": 249455,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11178,
+     "qty": 3
+    },
+    {
+     "item_id": 11177,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 2
+    },
+    {
+     "item_id": 11175,
+     "qty": 2
+    },
+    {
+     "item_id": 11176,
+     "qty": 3
+    },
+    {
+     "item_id": 249409,
+     "qty": 1
+    },
+    {
+     "item_id": 249430,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249456",
+   "spell_id": 1249070,
+   "name": "Twisting Essence Jar",
+   "product_item_id": 249456,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 245,
+   "grey_at": 265,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6037,
+     "qty": 4
+    },
+    {
+     "item_id": 11175,
+     "qty": 12
+    },
+    {
+     "item_id": 11135,
+     "qty": 12
+    },
+    {
+     "item_id": 249409,
+     "qty": 1
+    },
+    {
+     "item_id": 249430,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249234",
+   "spell_id": 1248509,
+   "name": "Dreambough Wand",
+   "product_item_id": 249234,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 215,
+   "yellow_at": 235,
+   "green_at": 255,
+   "grey_at": 275,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11174,
+     "qty": 2
+    },
+    {
+     "item_id": 11137,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-221028",
+   "spell_id": 446243,
+   "name": "Enchanted Sigil: Living Dreams",
+   "product_item_id": 221028,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 230,
+   "yellow_at": 250,
+   "green_at": 255,
+   "grey_at": 260,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11176,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249232",
+   "spell_id": 1248505,
+   "name": "Lesser Eternal Wand",
+   "product_item_id": 249232,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 245,
+   "yellow_at": 265,
+   "green_at": 285,
+   "grey_at": 305,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16202,
+     "qty": 1
+    },
+    {
+     "item_id": 11176,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-12810",
+   "spell_id": 17181,
    "name": "Enchanted Leather",
    "product_item_id": 12810,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 250,
+   "green_at": 255,
+   "grey_at": 260,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -336,15 +1171,16 @@
   },
   {
    "id": "enchanting-12655",
+   "spell_id": 17180,
    "name": "Enchanted Thorium Bar",
    "product_item_id": 12655,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 250,
+   "green_at": 255,
+   "grey_at": 260,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -359,24 +1195,25 @@
   },
   {
    "id": "enchanting-20747",
+   "spell_id": 25127,
    "name": "Lesser Mana Oil",
    "product_item_id": 20747,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 260,
+   "green_at": 270,
+   "grey_at": 280,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
      "item_id": 11176,
-     "qty": 3
+     "qty": 1
     },
     {
      "item_id": 8831,
-     "qty": 2
+     "qty": 1
     },
     {
      "item_id": 8925,
@@ -385,21 +1222,171 @@
    ]
   },
   {
+   "id": "enchanting-228980",
+   "spell_id": 463869,
+   "name": "Conductive Shield Coating",
+   "product_item_id": 228980,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 295,
+   "grey_at": 305,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16204,
+     "qty": 2
+    },
+    {
+     "item_id": 4625,
+     "qty": 1
+    },
+    {
+     "item_id": 8925,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249473",
+   "spell_id": 1249114,
+   "name": "Dormant Heart of the Mountain",
+   "product_item_id": 249473,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 305,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11382,
+     "qty": 1
+    },
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 14343,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249469",
+   "spell_id": 1249107,
+   "name": "Frozen Heart of the Mountain",
+   "product_item_id": 249469,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 305,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11382,
+     "qty": 1
+    },
+    {
+     "item_id": 12808,
+     "qty": 1
+    },
+    {
+     "item_id": 14343,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249237",
+   "spell_id": 1248515,
+   "name": "Greater Eternal Wand",
+   "product_item_id": 249237,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 295,
+   "grey_at": 305,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 1
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-249470",
+   "spell_id": 1249112,
+   "name": "Molten Heart of the Mountain",
+   "product_item_id": 249470,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 265,
+   "yellow_at": 285,
+   "green_at": 305,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 11382,
+     "qty": 1
+    },
+    {
+     "item_id": 7076,
+     "qty": 1
+    },
+    {
+     "item_id": 14343,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-11811",
+   "spell_id": 15596,
    "name": "Smoking Heart of the Mountain",
    "product_item_id": 11811,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 265,
-   "yellow_at": 290,
+   "yellow_at": 285,
    "green_at": 305,
-   "grey_at": 320,
-   "colors_estimated": true,
+   "grey_at": 325,
+   "colors_estimated": false,
    "source": "drop",
    "reagents": [
     {
+     "item_id": 11382,
+     "qty": 1
+    },
+    {
      "item_id": 7078,
-     "qty": 3
+     "qty": 1
     },
     {
      "item_id": 14343,
@@ -409,15 +1396,16 @@
   },
   {
    "id": "enchanting-20750",
+   "spell_id": 25128,
    "name": "Wizard Oil",
    "product_item_id": 20750,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 275,
-   "yellow_at": 300,
-   "green_at": 315,
-   "grey_at": 330,
-   "colors_estimated": true,
+   "yellow_at": 285,
+   "green_at": 295,
+   "grey_at": 305,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -435,16 +1423,199 @@
    ]
   },
   {
+   "id": "enchanting-279987",
+   "spell_id": 1263082,
+   "name": "Arcane Forge",
+   "product_item_id": 279987,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 300,
+   "grey_at": 300,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 273128,
+     "qty": 1
+    },
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 16203,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-228978",
+   "spell_id": 463866,
+   "name": "Enchanted Sigil: Flowing Waters",
+   "product_item_id": 228978,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 285,
+   "yellow_at": 305,
+   "green_at": 312,
+   "grey_at": 320,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16204,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279250",
+   "spell_id": 1306524,
+   "name": "Idol of Swiftness",
+   "product_item_id": 279250,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 1
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 12
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279251",
+   "spell_id": 1306525,
+   "name": "Idol of the Ursine Twins",
+   "product_item_id": 279251,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 1
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 12
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279248",
+   "spell_id": 1306522,
+   "name": "Libram of Infusion",
+   "product_item_id": 279248,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 1
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 12
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-232611",
+   "spell_id": 471400,
+   "name": "Magnificent Trollshine",
+   "product_item_id": 232611,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 320,
+   "grey_at": 330,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8151,
+     "qty": 3
+    },
+    {
+     "item_id": 8152,
+     "qty": 3
+    },
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 18256,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-16207",
+   "spell_id": 20051,
    "name": "Runed Arcanite Rod",
    "product_item_id": 16207,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 290,
-   "yellow_at": 315,
+   "yellow_at": 310,
    "green_at": 330,
-   "grey_at": 345,
-   "colors_estimated": true,
+   "grey_at": 350,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -464,8 +1635,8 @@
      "qty": 4
     },
     {
-     "item_id": 11145,
-     "qty": 1
+     "item_id": 14343,
+     "qty": 4
     },
     {
      "item_id": 14344,
@@ -474,16 +1645,116 @@
    ]
   },
   {
+   "id": "enchanting-279247",
+   "spell_id": 1306521,
+   "name": "Steadfast Libram",
+   "product_item_id": 279247,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 1
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 12
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279246",
+   "spell_id": 1306520,
+   "name": "Torch of Light",
+   "product_item_id": 279246,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 2
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 14344,
+     "qty": 6
+    },
+    {
+     "item_id": 16202,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-279249",
+   "spell_id": 1306523,
+   "name": "Totem of Urgency",
+   "product_item_id": 279249,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 290,
+   "yellow_at": 310,
+   "green_at": 317,
+   "grey_at": 325,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 274030,
+     "qty": 1
+    },
+    {
+     "item_id": 20725,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    },
+    {
+     "item_id": 16204,
+     "qty": 12
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-20748",
+   "spell_id": 25130,
    "name": "Brilliant Mana Oil",
    "product_item_id": 20748,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 300,
-   "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "yellow_at": 310,
+   "green_at": 320,
+   "grey_at": 330,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -501,16 +1772,50 @@
    ]
   },
   {
+   "id": "enchanting-249385",
+   "spell_id": 1248650,
+   "name": "Brilliant Wand",
+   "product_item_id": 249385,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16203,
+     "qty": 1
+    },
+    {
+     "item_id": 16204,
+     "qty": 3
+    },
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "enchanting-20749",
+   "spell_id": 25129,
    "name": "Brilliant Wizard Oil",
    "product_item_id": 20749,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 300,
-   "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "yellow_at": 310,
+   "green_at": 320,
+   "grey_at": 330,
+   "colors_estimated": false,
    "source": "vendor",
    "reagents": [
     {
@@ -526,6 +1831,821 @@
      "qty": 1
     }
    ]
+  },
+  {
+   "id": "enchanting-17968",
+   "spell_id": 22434,
+   "name": "Charged Scale of Onyxia",
+   "product_item_id": 17968,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 315,
+   "grey_at": 310,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 17967,
+     "qty": 1
+    },
+    {
+     "item_id": 16204,
+     "qty": 2
+    },
+    {
+     "item_id": 16203,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234002",
+   "spell_id": 1213635,
+   "name": "Enchanted Mushroom",
+   "product_item_id": 234002,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 2
+    },
+    {
+     "item_id": 234012,
+     "qty": 20
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    },
+    {
+     "item_id": 234011,
+     "qty": 4
+    },
+    {
+     "item_id": 234010,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234000",
+   "spell_id": 1213628,
+   "name": "Enchanted Prayer Tome",
+   "product_item_id": 234000,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234008,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233996",
+   "spell_id": 1213610,
+   "name": "Enchanted Repellent",
+   "product_item_id": 233996,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234011,
+     "qty": 3
+    },
+    {
+     "item_id": 234012,
+     "qty": 3
+    },
+    {
+     "item_id": 16204,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233993",
+   "spell_id": 1213600,
+   "name": "Enchanted Stopwatch",
+   "product_item_id": 233993,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234003,
+     "qty": 3
+    },
+    {
+     "item_id": 234005,
+     "qty": 6
+    },
+    {
+     "item_id": 14344,
+     "qty": 4
+    },
+    {
+     "item_id": 2459,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234001",
+   "spell_id": 1213633,
+   "name": "Enchanted Totem",
+   "product_item_id": 234001,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234469",
+   "spell_id": 1216022,
+   "name": "Idol of Feline Ferocity",
+   "product_item_id": 234469,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 2
+    },
+    {
+     "item_id": 234012,
+     "qty": 20
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    },
+    {
+     "item_id": 234011,
+     "qty": 4
+    },
+    {
+     "item_id": 234010,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234474",
+   "spell_id": 1216020,
+   "name": "Idol of Sidereal Wrath",
+   "product_item_id": 234474,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 2
+    },
+    {
+     "item_id": 234012,
+     "qty": 20
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    },
+    {
+     "item_id": 234011,
+     "qty": 4
+    },
+    {
+     "item_id": 234010,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234468",
+   "spell_id": 1216024,
+   "name": "Idol of Ursin Power",
+   "product_item_id": 234468,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 2
+    },
+    {
+     "item_id": 234012,
+     "qty": 20
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    },
+    {
+     "item_id": 234011,
+     "qty": 4
+    },
+    {
+     "item_id": 234010,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-220606",
+   "spell_id": 1249128,
+   "name": "Idol of the Dream",
+   "product_item_id": 220606,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14344,
+     "qty": 2
+    },
+    {
+     "item_id": 16203,
+     "qty": 4
+    },
+    {
+     "item_id": 16204,
+     "qty": 6
+    },
+    {
+     "item_id": 249431,
+     "qty": 8
+    },
+    {
+     "item_id": 249430,
+     "qty": 4
+    },
+    {
+     "item_id": 249409,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-228175",
+   "spell_id": 1249152,
+   "name": "Libram of Holy Alacrity",
+   "product_item_id": 228175,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14344,
+     "qty": 4
+    },
+    {
+     "item_id": 16203,
+     "qty": 3
+    },
+    {
+     "item_id": 16204,
+     "qty": 4
+    },
+    {
+     "item_id": 249431,
+     "qty": 8
+    },
+    {
+     "item_id": 249430,
+     "qty": 4
+    },
+    {
+     "item_id": 249409,
+     "qty": 2
+    },
+    {
+     "item_id": 10308,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234477",
+   "spell_id": 1216005,
+   "name": "Libram of Righteousness",
+   "product_item_id": 234477,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234008,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234476",
+   "spell_id": 1216010,
+   "name": "Libram of Sanctity",
+   "product_item_id": 234476,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234008,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234475",
+   "spell_id": 1216007,
+   "name": "Libram of the Exorcist",
+   "product_item_id": 234475,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234008,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233992",
+   "spell_id": 1213598,
+   "name": "Lodestone of Retaliation",
+   "product_item_id": 233992,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234007,
+     "qty": 10
+    },
+    {
+     "item_id": 234010,
+     "qty": 5
+    },
+    {
+     "item_id": 20725,
+     "qty": 4
+    },
+    {
+     "item_id": 234003,
+     "qty": 10
+    },
+    {
+     "item_id": 234011,
+     "qty": 10
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233994",
+   "spell_id": 1213603,
+   "name": "Ruby-Encrusted Broach",
+   "product_item_id": 233994,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234007,
+     "qty": 10
+    },
+    {
+     "item_id": 234010,
+     "qty": 5
+    },
+    {
+     "item_id": 20725,
+     "qty": 6
+    },
+    {
+     "item_id": 234003,
+     "qty": 10
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    },
+    {
+     "item_id": 234011,
+     "qty": 10
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233995",
+   "spell_id": 1213607,
+   "name": "Scroll: Wrath of the Swarm",
+   "product_item_id": 233995,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 16203,
+     "qty": 1
+    },
+    {
+     "item_id": 14047,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233990",
+   "spell_id": 1213593,
+   "name": "Speedstone",
+   "product_item_id": 233990,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234006,
+     "qty": 10
+    },
+    {
+     "item_id": 234010,
+     "qty": 10
+    },
+    {
+     "item_id": 20725,
+     "qty": 6
+    },
+    {
+     "item_id": 234004,
+     "qty": 6
+    },
+    {
+     "item_id": 2452,
+     "qty": 20
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-233991",
+   "spell_id": 1213595,
+   "name": "Tear of the Dreamer",
+   "product_item_id": 233991,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 234006,
+     "qty": 10
+    },
+    {
+     "item_id": 234010,
+     "qty": 10
+    },
+    {
+     "item_id": 20725,
+     "qty": 4
+    },
+    {
+     "item_id": 234003,
+     "qty": 10
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234479",
+   "spell_id": 1216018,
+   "name": "Totem of Flowing Magma",
+   "product_item_id": 234479,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234480",
+   "spell_id": 1216014,
+   "name": "Totem of Pyroclastic Thunder",
+   "product_item_id": 234480,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-228176",
+   "spell_id": 1249154,
+   "name": "Totem of Thunder",
+   "product_item_id": 228176,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14344,
+     "qty": 1
+    },
+    {
+     "item_id": 16203,
+     "qty": 8
+    },
+    {
+     "item_id": 16204,
+     "qty": 10
+    },
+    {
+     "item_id": 249431,
+     "qty": 8
+    },
+    {
+     "item_id": 249430,
+     "qty": 4
+    },
+    {
+     "item_id": 249409,
+     "qty": 2
+    },
+    {
+     "item_id": 11291,
+     "qty": 4
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "enchanting-234478",
+   "spell_id": 1216016,
+   "name": "Totem of Thunderous Strikes",
+   "product_item_id": 234478,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 300,
+   "yellow_at": 320,
+   "green_at": 340,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 20725,
+     "qty": 3
+    },
+    {
+     "item_id": 234012,
+     "qty": 10
+    },
+    {
+     "item_id": 234003,
+     "qty": 2
+    },
+    {
+     "item_id": 12810,
+     "qty": 3
+    }
+   ],
+   "learn_estimated": true
   }
  ]
 }

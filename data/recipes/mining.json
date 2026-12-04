@@ -1,18 +1,43 @@
 {
  "profession": "mining",
- "source": "wow-classic-items 2.0.1 (MIT)",
+ "source": "game client data via wago.tools; older entries from wow-classic-items",
  "recipes": [
   {
+   "id": "mining-279960",
+   "spell_id": 1230161,
+   "name": "Lodestone",
+   "product_item_id": 279960,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 20,
+   "green_at": 20,
+   "grey_at": 20,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2835,
+     "qty": 1
+    },
+    {
+     "item_id": 2840,
+     "qty": 1
+    }
+   ]
+  },
+  {
    "id": "mining-2840",
+   "spell_id": 2657,
    "name": "Copper Bar",
    "product_item_id": 2840,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 25,
-   "yellow_at": 50,
-   "green_at": 65,
-   "grey_at": 80,
-   "colors_estimated": true,
+   "yellow_at": 25,
+   "green_at": 47,
+   "grey_at": 70,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -23,15 +48,16 @@
   },
   {
    "id": "mining-2841",
+   "spell_id": 2659,
    "name": "Bronze Bar",
    "product_item_id": 2841,
    "product_qty_min": 2,
    "product_qty_max": 2,
    "learn_skill": 65,
-   "yellow_at": 90,
-   "green_at": 105,
-   "grey_at": 120,
-   "colors_estimated": true,
+   "yellow_at": 65,
+   "green_at": 90,
+   "grey_at": 115,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -46,15 +72,16 @@
   },
   {
    "id": "mining-3576",
+   "spell_id": 3304,
    "name": "Tin Bar",
    "product_item_id": 3576,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 65,
-   "yellow_at": 90,
-   "green_at": 105,
-   "grey_at": 120,
-   "colors_estimated": true,
+   "yellow_at": 50,
+   "green_at": 62,
+   "grey_at": 75,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -65,15 +92,16 @@
   },
   {
    "id": "mining-2842",
+   "spell_id": 2658,
    "name": "Silver Bar",
    "product_item_id": 2842,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 75,
    "yellow_at": 100,
-   "green_at": 115,
-   "grey_at": 130,
-   "colors_estimated": true,
+   "green_at": 112,
+   "grey_at": 125,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -83,16 +111,46 @@
    ]
   },
   {
+   "id": "mining-279948",
+   "spell_id": 1262975,
+   "name": "Rock Garden",
+   "product_item_id": 279948,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 140,
+   "grey_at": 140,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2838,
+     "qty": 2
+    },
+    {
+     "item_id": 2772,
+     "qty": 1
+    },
+    {
+     "item_id": 2842,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "mining-3575",
+   "spell_id": 3307,
    "name": "Iron Bar",
    "product_item_id": 3575,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 125,
-   "yellow_at": 150,
-   "green_at": 165,
-   "grey_at": 180,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 135,
+   "grey_at": 140,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -103,15 +161,16 @@
   },
   {
    "id": "mining-3577",
+   "spell_id": 3308,
    "name": "Gold Bar",
    "product_item_id": 3577,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 155,
-   "yellow_at": 180,
-   "green_at": 195,
-   "grey_at": 210,
-   "colors_estimated": true,
+   "yellow_at": 170,
+   "green_at": 177,
+   "grey_at": 185,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -122,15 +181,16 @@
   },
   {
    "id": "mining-3859",
+   "spell_id": 3569,
    "name": "Steel Bar",
    "product_item_id": 3859,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 165,
-   "yellow_at": 190,
-   "green_at": 205,
-   "grey_at": 220,
-   "colors_estimated": true,
+   "yellow_at": 165,
+   "green_at": 165,
+   "grey_at": 165,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -145,15 +205,16 @@
   },
   {
    "id": "mining-3860",
+   "spell_id": 10097,
    "name": "Mithril Bar",
    "product_item_id": 3860,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 175,
-   "yellow_at": 200,
-   "green_at": 215,
-   "grey_at": 230,
-   "colors_estimated": true,
+   "yellow_at": 175,
+   "green_at": 175,
+   "grey_at": 175,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -164,15 +225,16 @@
   },
   {
    "id": "mining-6037",
+   "spell_id": 10098,
    "name": "Truesilver Bar",
    "product_item_id": 6037,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 230,
-   "yellow_at": 255,
-   "green_at": 270,
-   "grey_at": 285,
-   "colors_estimated": true,
+   "yellow_at": 230,
+   "green_at": 230,
+   "grey_at": 230,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -182,39 +244,17 @@
    ]
   },
   {
-   "id": "mining-12655",
-   "name": "Enchanted Thorium Bar",
-   "product_item_id": 12655,
-   "product_qty_min": 1,
-   "product_qty_max": 1,
-   "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
-   "source": "trainer",
-   "reagents": [
-    {
-     "item_id": 12359,
-     "qty": 1
-    },
-    {
-     "item_id": 11176,
-     "qty": 3
-    }
-   ]
-  },
-  {
    "id": "mining-12359",
+   "spell_id": 16153,
    "name": "Thorium Bar",
    "product_item_id": 12359,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 250,
-   "yellow_at": 275,
-   "green_at": 290,
-   "grey_at": 305,
-   "colors_estimated": true,
+   "yellow_at": 250,
+   "green_at": 250,
+   "grey_at": 250,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -224,16 +264,117 @@
    ]
   },
   {
+   "id": "mining-249726",
+   "spell_id": 1249637,
+   "name": "Azerothium Bar",
+   "product_item_id": 249726,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 255,
+   "yellow_at": 275,
+   "green_at": 275,
+   "grey_at": 275,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 249426,
+     "qty": 2
+    },
+    {
+     "item_id": 3857,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "mining-251291",
+   "spell_id": 1306126,
+   "name": "Heavy Thorium Bar",
+   "product_item_id": 251291,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 307,
+   "grey_at": 315,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 248815,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "mining-279952",
+   "spell_id": 1263071,
+   "name": "Molten Foundry",
+   "product_item_id": 279952,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 300,
+   "grey_at": 300,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12359,
+     "qty": 5
+    },
+    {
+     "item_id": 12365,
+     "qty": 2
+    },
+    {
+     "item_id": 6037,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "mining-234003",
+   "spell_id": 1213638,
+   "name": "Obsidian-Infused Thorium Bar",
+   "product_item_id": 234003,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 315,
+   "green_at": 322,
+   "grey_at": 330,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 12655,
+     "qty": 2
+    },
+    {
+     "item_id": 22203,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "mining-11371",
+   "spell_id": 14891,
    "name": "Dark Iron Bar",
    "product_item_id": 11371,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 300,
-   "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "yellow_at": 230,
+   "green_at": 230,
+   "grey_at": 230,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -244,15 +385,16 @@
   },
   {
    "id": "mining-17771",
+   "spell_id": 22967,
    "name": "Elementium Bar",
    "product_item_id": 17771,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 300,
-   "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "yellow_at": 310,
+   "green_at": 315,
+   "grey_at": 320,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {

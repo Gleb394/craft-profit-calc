@@ -71,18 +71,29 @@ First Aid. There are 1,098 recipes in all, plus 55 herb, ore and leather sources
 in `data/gather_nodes.json`. The seeds are loaded into Postgres every time the
 app starts, so editing a file and restarting is all it takes.
 
-The seeds are built from Classic Era data (the MIT-licensed `wow-classic-items`
-package; see `tools/build_seed.py`). Keep these limits in mind:
+The seeds are built from the game client's own tables (DB2, downloaded from
+wago.tools): WoW Forever's (`wowf`, in `data/db2/`) first, then Classic Era's
+(`data/db2_classic/`) for the spells the Forever tables don't include. This gives
+exact reagent lists and quantities, and real skill colours (yellow, green and grey
+points). To refresh them after a game patch, run this where wago.tools is reachable:
 
-- **WoW Forever added 600+ new recipes** that Classic Era data doesn't have.
-  `tools/import_foreverdb.py` merges them in from [ForeverDB](https://foreverdb.net/developers),
-  which needs a free API key. That importer was written from ForeverDB's
-  published field list without a key to test it, so run it with `--raw` first
-  and check what comes back.
-- **Skill colours are estimated** (yellow at +25, green at +40, grey at +55) and
-  marked "(estimated)" on recipe cards, until the ForeverDB import replaces them.
-- **Vendor-sold reagents** (vials, thread, dyes, flux, spices and so on) are a
-  hand-kept list in `tools/build_seed.py`.
+```bash
+python tools/fetch_db2.py --product wowf      # writes data/db2/
+python tools/build_seed_db2.py --dry-run      # shows what changes
+python tools/build_seed_db2.py
+```
+
+Keep these limits in mind:
+
+- **Skill needed to learn a recipe** isn't in the client tables. Known Classic values
+  are kept. For recipes new in Forever, it is estimated as 20 below the yellow
+  point and marked `learn_estimated`.
+- **Vendor-sold reagents** (vials, thread, dyes, flux, spices, Rhapsody Malt and so
+  on) are a hand-kept list in `tools/build_seed.py`. They get the vendor price even
+  when nobody lists them on the AH.
+- The older seed builder (`tools/build_seed.py`, from the `wow-classic-items`
+  package) left some reagents out. It is kept only for that vendor list and the
+  gathering table.
 
 ## Bot commands
 

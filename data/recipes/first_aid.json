@@ -1,18 +1,43 @@
 {
  "profession": "first_aid",
- "source": "wow-classic-items 2.0.1 (MIT)",
+ "source": "game client data via wago.tools; older entries from wow-classic-items",
  "recipes": [
   {
+   "id": "first_aid-279968",
+   "spell_id": 1230117,
+   "name": "First Aid Kit",
+   "product_item_id": 279968,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 1,
+   "yellow_at": 20,
+   "green_at": 20,
+   "grey_at": 20,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1251,
+     "qty": 3
+    },
+    {
+     "item_id": 159,
+     "qty": 1
+    }
+   ]
+  },
+  {
    "id": "first_aid-1251",
+   "spell_id": 3275,
    "name": "Linen Bandage",
    "product_item_id": 1251,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 1,
-   "yellow_at": 26,
-   "green_at": 41,
-   "grey_at": 56,
-   "colors_estimated": true,
+   "yellow_at": 30,
+   "green_at": 45,
+   "grey_at": 60,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -22,16 +47,46 @@
    ]
   },
   {
+   "id": "first_aid-118",
+   "spell_id": 1244431,
+   "name": "Minor Healing Potion",
+   "product_item_id": 118,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 35,
+   "yellow_at": 55,
+   "green_at": 75,
+   "grey_at": 95,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3371,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    },
+    {
+     "item_id": 2447,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-2581",
+   "spell_id": 3276,
    "name": "Heavy Linen Bandage",
    "product_item_id": 2581,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 40,
-   "yellow_at": 65,
-   "green_at": 80,
-   "grey_at": 95,
-   "colors_estimated": true,
+   "yellow_at": 50,
+   "green_at": 75,
+   "grey_at": 100,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -41,16 +96,75 @@
    ]
   },
   {
+   "id": "first_aid-858",
+   "spell_id": 1244432,
+   "name": "Lesser Healing Potion",
+   "product_item_id": 858,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 65,
+   "yellow_at": 85,
+   "green_at": 105,
+   "grey_at": 125,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3371,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 2
+    },
+    {
+     "item_id": 2450,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-255716",
+   "spell_id": 1259342,
+   "name": "Simple Poultice",
+   "product_item_id": 255716,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 70,
+   "yellow_at": 90,
+   "green_at": 125,
+   "grey_at": 160,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3174,
+     "qty": 1
+    },
+    {
+     "item_id": 2678,
+     "qty": 1
+    },
+    {
+     "item_id": 2723,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-6452",
+   "spell_id": 7934,
    "name": "Anti-Venom",
    "product_item_id": 6452,
    "product_qty_min": 3,
    "product_qty_max": 3,
    "learn_skill": 80,
-   "yellow_at": 105,
-   "green_at": 120,
-   "grey_at": 135,
-   "colors_estimated": true,
+   "yellow_at": 80,
+   "green_at": 115,
+   "grey_at": 150,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -61,15 +175,16 @@
   },
   {
    "id": "first_aid-3530",
+   "spell_id": 3277,
    "name": "Wool Bandage",
    "product_item_id": 3530,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 80,
-   "yellow_at": 105,
-   "green_at": 120,
-   "grey_at": 135,
-   "colors_estimated": true,
+   "yellow_at": 80,
+   "green_at": 115,
+   "grey_at": 150,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -79,16 +194,71 @@
    ]
   },
   {
+   "id": "first_aid-255720",
+   "spell_id": 1259347,
+   "name": "Woolen Tourniquet",
+   "product_item_id": 255720,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 100,
+   "yellow_at": 120,
+   "green_at": 155,
+   "grey_at": 190,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 2592,
+     "qty": 2
+    },
+    {
+     "item_id": 2321,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-929",
+   "spell_id": 1244433,
+   "name": "Healing Potion",
+   "product_item_id": 929,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 115,
+   "yellow_at": 135,
+   "green_at": 155,
+   "grey_at": 175,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3372,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
+    {
+     "item_id": 2453,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-3531",
+   "spell_id": 3278,
    "name": "Heavy Wool Bandage",
    "product_item_id": 3531,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 115,
-   "yellow_at": 140,
-   "green_at": 155,
-   "grey_at": 170,
-   "colors_estimated": true,
+   "yellow_at": 115,
+   "green_at": 150,
+   "grey_at": 185,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -98,16 +268,46 @@
    ]
   },
   {
+   "id": "first_aid-279940",
+   "spell_id": 1262996,
+   "name": "Toxin Study",
+   "product_item_id": 279940,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 120,
+   "yellow_at": 140,
+   "green_at": 140,
+   "grey_at": 140,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 6452,
+     "qty": 1
+    },
+    {
+     "item_id": 8544,
+     "qty": 2
+    },
+    {
+     "item_id": 4470,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-6453",
+   "spell_id": 7935,
    "name": "Strong Anti-Venom",
    "product_item_id": 6453,
    "product_qty_min": 3,
    "product_qty_max": 3,
    "learn_skill": 130,
-   "yellow_at": 155,
-   "green_at": 170,
-   "grey_at": 185,
-   "colors_estimated": true,
+   "yellow_at": 130,
+   "green_at": 165,
+   "grey_at": 200,
+   "colors_estimated": false,
    "source": "drop",
    "reagents": [
     {
@@ -117,16 +317,46 @@
    ]
   },
   {
+   "id": "first_aid-255717",
+   "spell_id": 1259343,
+   "name": "Clever Poultice",
+   "product_item_id": 255717,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 140,
+   "yellow_at": 160,
+   "green_at": 190,
+   "grey_at": 220,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 1468,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    },
+    {
+     "item_id": 2686,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-6450",
+   "spell_id": 7928,
    "name": "Silk Bandage",
    "product_item_id": 6450,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 150,
-   "yellow_at": 175,
-   "green_at": 190,
-   "grey_at": 205,
-   "colors_estimated": true,
+   "yellow_at": 150,
+   "green_at": 180,
+   "grey_at": 210,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -136,16 +366,46 @@
    ]
   },
   {
+   "id": "first_aid-1710",
+   "spell_id": 1244434,
+   "name": "Greater Healing Potion",
+   "product_item_id": 1710,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 155,
+   "yellow_at": 175,
+   "green_at": 195,
+   "grey_at": 215,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 3372,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 3
+    },
+    {
+     "item_id": 3357,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-6451",
+   "spell_id": 7929,
    "name": "Heavy Silk Bandage",
    "product_item_id": 6451,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 180,
-   "yellow_at": 205,
-   "green_at": 220,
-   "grey_at": 235,
-   "colors_estimated": true,
+   "yellow_at": 180,
+   "green_at": 210,
+   "grey_at": 240,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -155,16 +415,71 @@
    ]
   },
   {
+   "id": "first_aid-255721",
+   "spell_id": 1259348,
+   "name": "Leather Tourniquet",
+   "product_item_id": 255721,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 200,
+   "yellow_at": 220,
+   "green_at": 250,
+   "grey_at": 280,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4304,
+     "qty": 2
+    },
+    {
+     "item_id": 4291,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-255718",
+   "spell_id": 1259344,
+   "name": "Superior Poultice",
+   "product_item_id": 255718,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 205,
+   "yellow_at": 225,
+   "green_at": 255,
+   "grey_at": 285,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7070,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
+    {
+     "item_id": 2596,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-8544",
+   "spell_id": 10840,
    "name": "Mageweave Bandage",
    "product_item_id": 8544,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 210,
-   "yellow_at": 235,
-   "green_at": 250,
-   "grey_at": 265,
-   "colors_estimated": true,
+   "yellow_at": 210,
+   "green_at": 240,
+   "grey_at": 270,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {
@@ -174,16 +489,67 @@
    ]
   },
   {
+   "id": "first_aid-255715",
+   "spell_id": 1259341,
+   "name": "Potent Anti-Venom",
+   "product_item_id": 255715,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 210,
+   "yellow_at": 230,
+   "green_at": 260,
+   "grey_at": 290,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 255645,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-3928",
+   "spell_id": 1244435,
+   "name": "Superior Healing Potion",
+   "product_item_id": 3928,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 210,
+   "yellow_at": 230,
+   "green_at": 250,
+   "grey_at": 270,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8925,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 1
+    },
+    {
+     "item_id": 8838,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-8545",
+   "spell_id": 10841,
    "name": "Heavy Mageweave Bandage",
    "product_item_id": 8545,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 240,
-   "yellow_at": 265,
-   "green_at": 280,
-   "grey_at": 295,
-   "colors_estimated": true,
+   "yellow_at": 240,
+   "green_at": 270,
+   "grey_at": 300,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -194,15 +560,16 @@
   },
   {
    "id": "first_aid-14529",
+   "spell_id": 18629,
    "name": "Runecloth Bandage",
    "product_item_id": 14529,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 260,
-   "yellow_at": 285,
-   "green_at": 300,
-   "grey_at": 315,
-   "colors_estimated": true,
+   "yellow_at": 260,
+   "green_at": 290,
+   "grey_at": 320,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -212,16 +579,158 @@
    ]
   },
   {
+   "id": "first_aid-255722",
+   "spell_id": 1259349,
+   "name": "Surgical Tourniquet",
+   "product_item_id": 255722,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 260,
+   "yellow_at": 280,
+   "green_at": 310,
+   "grey_at": 340,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8170,
+     "qty": 2
+    },
+    {
+     "item_id": 14047,
+     "qty": 2
+    },
+    {
+     "item_id": 8343,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-13446",
+   "spell_id": 1244436,
+   "name": "Major Healing Potion",
+   "product_item_id": 13446,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 270,
+   "yellow_at": 290,
+   "green_at": 310,
+   "grey_at": 330,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 8925,
+     "qty": 1
+    },
+    {
+     "item_id": 3713,
+     "qty": 3
+    },
+    {
+     "item_id": 13464,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-255719",
+   "spell_id": 1259345,
+   "name": "Powerful Poultice",
+   "product_item_id": 255719,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
+   "learn_skill": 275,
+   "yellow_at": 295,
+   "green_at": 325,
+   "grey_at": 355,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 7080,
+     "qty": 1
+    },
+    {
+     "item_id": 2692,
+     "qty": 1
+    },
+    {
+     "item_id": 2594,
+     "qty": 1
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-23684",
+   "spell_id": 30021,
+   "name": "Crystal Infused Bandage",
+   "product_item_id": 23684,
+   "product_qty_min": 4,
+   "product_qty_max": 4,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 330,
+   "grey_at": 360,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 23567,
+     "qty": 1
+    },
+    {
+     "item_id": 14047,
+     "qty": 10
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-279951",
+   "spell_id": 1263001,
+   "name": "Plague Doctor's Laboratory",
+   "product_item_id": 279951,
+   "product_qty_min": 1,
+   "product_qty_max": 1,
+   "learn_skill": 280,
+   "yellow_at": 300,
+   "green_at": 300,
+   "grey_at": 300,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 4470,
+     "qty": 2
+    },
+    {
+     "item_id": 6453,
+     "qty": 2
+    },
+    {
+     "item_id": 14530,
+     "qty": 5
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
    "id": "first_aid-14530",
+   "spell_id": 18630,
    "name": "Heavy Runecloth Bandage",
    "product_item_id": 14530,
    "product_qty_min": 1,
    "product_qty_max": 1,
    "learn_skill": 290,
-   "yellow_at": 315,
-   "green_at": 330,
-   "grey_at": 345,
-   "colors_estimated": true,
+   "yellow_at": 290,
+   "green_at": 320,
+   "grey_at": 350,
+   "colors_estimated": false,
    "source": "trainer",
    "reagents": [
     {
@@ -231,16 +740,38 @@
    ]
   },
   {
-   "id": "first_aid-19440",
-   "name": "Powerful Anti-Venom",
-   "product_item_id": 19440,
+   "id": "first_aid-232433",
+   "spell_id": 470349,
+   "name": "Dense Runecloth Bandage",
+   "product_item_id": 232433,
    "product_qty_min": 1,
    "product_qty_max": 1,
+   "learn_skill": 295,
+   "yellow_at": 315,
+   "green_at": 327,
+   "grey_at": 340,
+   "colors_estimated": false,
+   "source": "trainer",
+   "reagents": [
+    {
+     "item_id": 14530,
+     "qty": 2
+    }
+   ],
+   "learn_estimated": true
+  },
+  {
+   "id": "first_aid-19440",
+   "spell_id": 23787,
+   "name": "Powerful Anti-Venom",
+   "product_item_id": 19440,
+   "product_qty_min": 3,
+   "product_qty_max": 3,
    "learn_skill": 300,
-   "yellow_at": 325,
-   "green_at": 340,
-   "grey_at": 355,
-   "colors_estimated": true,
+   "yellow_at": 300,
+   "green_at": 330,
+   "grey_at": 360,
+   "colors_estimated": false,
    "source": "recipe",
    "reagents": [
     {

@@ -188,3 +188,13 @@ def test_scraper_skips_unchanged_houses(app_db, monkeypatch):
                                 WHERE s.market_id = 'eu-110'""").fetchone()["a"]
         checked = conn.execute("SELECT checked_at FROM market WHERE id = 'eu-110'").fetchone()["checked_at"]
     assert n == 1 and items == [2447] and checked is not None
+
+
+def test_seed_reagents_complete(app_db):
+    """Beer Basted Boar Ribs needs the rib AND Rhapsody Malt (sold by vendors)."""
+    from app import service
+    service._catalog = None
+    cat = service.catalog()
+    rec = cat.recipes["cooking-2888"]
+    assert dict(rec.reagents) == {2886: 1, 2894: 1}
+    assert cat.items[2894]["vendor_buy_price"] == 50

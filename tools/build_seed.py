@@ -55,6 +55,12 @@ VENDOR_REAGENTS = [
     "Refreshing Spring Water", "Ice Cold Milk", "Mild Spices", "Hot Spices",
     "Soothing Spices", "Simple Flour", "Fine Flour",
     "Spool of Light Chartreuse Silk Thread", "Holy Spring Water",
+    # cooking and drink ingredients sold by cooking suppliers / innkeepers
+    "Rhapsody Malt", "Stormwind Seasoning Herbs", "Holiday Spices", "Skin of Dwarven Stout",
+    "Flagon of Mead", "Jug of Bourbon", "Bottle of Pinot Noir", "Moonberry Juice",
+    "Sweet Nectar", "Melon Juice", "Morning Glory Dew",
+    # other trade supplies
+    "Fishing Line", "Nightcrawlers", "Shiny Bauble",
 ]
 
 # (item name, profession, skill needed). Classic values; skinning follows
