@@ -14,20 +14,17 @@ ID,Name_lang
 2164,Fine Leather Gloves
 2165,Medium Armor Kit
 2166,Toughened Leather Armor
-2167,Dark Leather Boots
+2167,Gray Leather Boots
 2168,Dark Leather Cloak
 2169,Dark Leather Tunic
 2259,Alchemy
-2329,Elixir of Lion's Strength
-2330,Minor Healing Potion
+2329,Elixir of Minor Strength
 2331,Minor Mana Potion
 2332,Minor Rejuvenation Potion
 2333,Elixir of Lesser Agility
 2334,Elixir of Minor Fortitude
 2335,Swiftness Potion
-2336,Elixir of Tongues
-2337,Lesser Healing Potion
-2366,Herb Gathering
+2366,Herbalism
 2383,Find Herbs
 2385,Brown Linen Vest
 2386,Linen Boots
@@ -91,15 +88,15 @@ ID,Name_lang
 3115,Rough Weightstone
 3116,Coarse Weightstone
 3117,Heavy Weightstone
-3170,Weak Troll's Blood Potion
+3170,Minor Troll's Blood Elixir
 3171,Elixir of Wisdom
 3172,Minor Magic Resistance Potion
 3173,Lesser Mana Potion
-3174,Elixir of Poison Resistance
+3174,Potion of Poison Cleansing
 3175,Limited Invulnerability Potion
-3176,Strong Troll's Blood Potion
-3177,Elixir of Defense
-3188,Elixir of Ogre's Strength
+3176,Lesser Troll's Blood Elixir
+3177,Elixir of Lesser Defense
+3188,Elixir of Ogre Strength
 3230,Elixir of Minor Agility
 3275,Linen Bandage
 3276,Heavy Linen Bandage
@@ -140,9 +137,9 @@ ID,Name_lang
 3400,Soothing Turtle Bisque
 3448,Lesser Invisibility Potion
 3449,Shadow Oil
-3451,Mighty Troll's Blood Potion
+3450,Elixir of Lesser Fortitude
 3452,Mana Potion
-3453,Elixir of Detect Lesser Invisibility
+3453,Draught of Detect Lesser Invisibility
 3454,Frost Oil
 3491,Big Bronze Knife
 3492,Hardened Iron Shortsword
@@ -191,7 +188,6 @@ ID,Name_lang
 3777,Guardian Leather Bracers
 3778,Gem-studded Leather Belt
 3779,Barbaric Belt
-3780,Heavy Armor Kit
 3813,Small Silk Pack
 3816,Cured Light Hide
 3817,Cured Medium Hide
@@ -283,7 +279,7 @@ ID,Name_lang
 4094,Barbecued Buzzard Wing
 4096,Raptor Hide Harness
 4097,Raptor Hide Belt
-4508,Discolored Healing Potion
+4508,Minor Discolored Healing Potion
 4942,Lesser Stoneshield Potion
 5244,Kodo Hide Bag
 6412,Kaldorei Spider Kabob
@@ -303,7 +299,6 @@ ID,Name_lang
 6521,Pearl-clasped Cloak
 6617,Rage Potion
 6618,Great Rage Potion
-6619,Cowardly Flight Potion
 6624,Free Action Potion
 6661,Barbaric Harness
 6686,Red Linen Bag
@@ -324,9 +319,7 @@ ID,Name_lang
 7151,Barbaric Shoulders
 7153,Guardian Cloak
 7156,Guardian Gloves
-7179,Elixir of Water Breathing
-7181,Greater Healing Potion
-7183,Elixir of Minor Defense
+7179,Draught of Water Breathing
 7213,Giant Clam Scorcho
 7222,Iron Counterweight
 7223,Golden Scale Bracers
@@ -338,13 +331,14 @@ ID,Name_lang
 7259,Nature Protection Potion
 7408,Heavy Copper Maul
 7411,Enchanting
-7418,Enchant Bracer - Minor Health
-7420,Enchant Chest - Minor Health
+7418,Enchant Bracer - Inferior Stamina
+7420,Enchant Chest - Inferior Stamina
 7421,Runed Copper Rod
 7426,Enchant Chest - Minor Absorption
 7428,Enchant Bracer - Minor Deflect
 7430,Arclight Spanner
-7443,Enchant Chest - Minor Mana
+7443,Enchant Chest - Minor Intellect
+7454,Enchant Cloak - Minor Resistance
 7457,Enchant Bracer - Minor Stamina
 7620,Fishing
 7623,Brown Linen Robe
@@ -357,14 +351,15 @@ ID,Name_lang
 7643,Greater Adept's Robe
 7738,Fishing Poles
 7745,Enchant 2H Weapon - Minor Impact
-7748,Enchant Chest - Lesser Health
+7748,Enchant Chest - Lesser Stamina
 7751,Brilliant Smallfish
 7752,Slitherskin Mackerel
 7753,Longjaw Mud Snapper
 7754,Loch Frenzy Delight
 7755,Bristle Whisker Catfish
 7766,Enchant Bracer - Minor Spirit
-7776,Enchant Chest - Lesser Mana
+7771,Enchant Cloak - Minor Protection
+7776,Enchant Chest - Lesser Intellect
 7779,Enchant Bracer - Minor Agility
 7782,Enchant Bracer - Minor Strength
 7786,Enchant Weapon - Minor Beastslayer
@@ -378,8 +373,8 @@ ID,Name_lang
 7836,Blackmouth Oil
 7837,Fire Oil
 7841,Swim Speed Potion
-7845,Elixir of Firepower
-7857,Enchant Chest - Health
+7845,Elixir of Fire Power
+7857,Enchant Chest - Stamina
 7859,Enchant Bracer - Lesser Spirit
 7861,Enchant Cloak - Lesser Fire Resistance
 7863,Enchant Boots - Minor Stamina
@@ -391,7 +386,6 @@ ID,Name_lang
 7953,Deviate Scale Cloak
 7954,Deviate Scale Gloves
 7955,Deviate Scale Belt
-8238,Savory Deviate Delight
 8240,Elixir of Giant Growth
 8322,Moonglow Vest
 8334,Practice Lock
@@ -472,11 +466,11 @@ ID,Name_lang
 9921,Solid Weightstone
 9926,Heavy Mithril Shoulder
 9928,Heavy Mithril Gauntlet
-9931,Mithril Scale Pants
+9931,Mithril Plate Pants
 9933,Heavy Mithril Pants
 9935,Steel Plate Helm
-9937,Mithril Scale Bracers
-9942,Mithril Scale Gloves
+9937,Mithril Plate Bracers
+9942,Mithril Plate Gloves
 9945,Ornate Mithril Pants
 9950,Ornate Mithril Gloves
 9952,Ornate Mithril Shoulders
@@ -484,7 +478,7 @@ ID,Name_lang
 9957,Orcish War Leggings
 9959,Heavy Mithril Breastplate
 9961,Mithril Coif
-9966,Mithril Scale Shoulders
+9966,Mithril Plate Shoulders
 9968,Heavy Mithril Boots
 9970,Heavy Mithril Helm
 9972,Ornate Mithril Breastplate
@@ -508,7 +502,6 @@ ID,Name_lang
 10097,Smelt Mithril
 10098,Smelt Truesilver
 10482,Cured Thick Hide
-10487,Thick Armor Kit
 10490,Comfortable Leather Hat
 10499,Nightscape Tunic
 10507,Nightscape Headband
@@ -549,26 +542,25 @@ ID,Name_lang
 10660,Tribal Leatherworking
 10840,Mageweave Bandage
 10841,Heavy Mageweave Bandage
-11447,Elixir of Waterwalking
+11447,Draught of Water Walking
 11448,Greater Mana Potion
 11449,Elixir of Agility
-11450,Elixir of Greater Defense
+11450,Elixir of Defense
 11451,Oil of Immolation
 11452,Restorative Potion
 11453,Magic Resistance Potion
 11454,Inlaid Mithril Cylinder
 11456,Goblin Rocket Fuel
-11457,Superior Healing Potion
-11459,Philosophers' Stone
-11460,Elixir of Detect Undead
+11459,Philosopher's Stone
+11460,Draught of Detect Undead
 11464,Invisibility Potion
 11465,Elixir of Greater Intellect
 11467,Elixir of Greater Agility
-11468,Elixir of Dream Vision
-11472,Elixir of Giants
+11468,Draught of Dream Vision
+11472,Elixir of Greater Strength
 11473,Ghost Dye
 11476,Elixir of Shadow Power
-11478,Elixir of Detect Demon
+11478,Draught of Detect Demon
 11479,Transmute: Iron to Gold
 11480,Transmute: Mithril to Truesilver
 11643,Golden Scale Gauntlets
@@ -630,7 +622,7 @@ ID,Name_lang
 12596,Hi-Impact Mithril Slugs
 12599,Mithril Casing
 12607,Catseye Ultra Goggles
-12609,Catseye Elixir
+12609,Catseye Draught
 12614,Mithril Heavy-bore Rifle
 12615,Spellpower Goggles Xtreme
 12616,Parachute Cloak
@@ -678,7 +670,7 @@ ID,Name_lang
 13529,Enchant 2H Weapon - Lesser Impact
 13536,Enchant Bracer - Lesser Strength
 13538,Enchant Chest - Lesser Absorption
-13607,Enchant Chest - Mana
+13607,Enchant Chest - Intellect
 13612,Enchant Gloves - Mining
 13617,Enchant Gloves - Herbalism
 13620,Enchant Gloves - Fishing
@@ -688,7 +680,7 @@ ID,Name_lang
 13631,Enchant Shield - Lesser Stamina
 13635,Enchant Cloak - Defense
 13637,Enchant Boots - Lesser Agility
-13640,Enchant Chest - Greater Health
+13640,Enchant Chest - Greater Stamina
 13642,Enchant Bracer - Spirit
 13644,Enchant Boots - Lesser Stamina
 13646,Enchant Bracer - Lesser Deflection
@@ -698,7 +690,7 @@ ID,Name_lang
 13657,Enchant Cloak - Fire Resistance
 13659,Enchant Shield - Spirit
 13661,Enchant Bracer - Strength
-13663,Enchant Chest - Greater Mana
+13663,Enchant Chest - Greater Intellect
 13687,Enchant Boots - Lesser Spirit
 13689,Enchant Shield - Lesser Block
 13693,Enchant Weapon - Striking
@@ -714,7 +706,7 @@ ID,Name_lang
 13836,Enchant Boots - Stamina
 13841,Enchant Gloves - Advanced Mining
 13846,Enchant Bracer - Greater Spirit
-13858,Enchant Chest - Superior Health
+13858,Enchant Chest - Superior Stamina
 13868,Enchant Gloves - Advanced Herbalism
 13882,Enchant Cloak - Lesser Agility
 13887,Enchant Gloves - Strength
@@ -722,7 +714,7 @@ ID,Name_lang
 13898,Enchant Weapon - Fiery Weapon
 13905,Enchant Shield - Greater Spirit
 13915,Enchant Weapon - Demonslaying
-13917,Enchant Chest - Superior Mana
+13917,Enchant Chest - Superior Intellect
 13931,Enchant Bracer - Deflection
 13933,Enchant Shield - Frost Resistance
 13935,Enchant Boots - Agility
@@ -831,9 +823,9 @@ ID,Name_lang
 17181,Enchanted Leather
 17187,Transmute: Arcanite
 17551,Stonescale Oil
+17552,Mighty Rage Potion
 17553,Superior Mana Potion
-17554,Elixir of Superior Defense
-17556,Major Healing Potion
+17554,Elixir of Greater Defense
 17559,Transmute: Air to Fire
 17560,Transmute: Fire to Earth
 17561,Transmute: Earth to Water
@@ -924,7 +916,6 @@ ID,Name_lang
 19053,Chimeric Gloves
 19054,Red Dragonscale Breastplate
 19055,Runic Leather Gauntlets
-19058,Rugged Armor Kit
 19059,Volcanic Leggings
 19060,Green Dragonscale Leggings
 19061,Living Shoulders
@@ -998,8 +989,8 @@ ID,Name_lang
 20023,Enchant Boots - Greater Agility
 20024,Enchant Boots - Spirit
 20025,Enchant Chest - Greater Stats
-20026,Enchant Chest - Major Health
-20028,Enchant Chest - Major Mana
+20026,Enchant Chest - Major Stamina
+20028,Enchant Chest - Major Intellect
 20029,Enchant Weapon - Icy Chill
 20030,Enchant 2H Weapon - Superior Impact
 20031,Enchant Weapon - Superior Striking
@@ -1039,18 +1030,16 @@ ID,Name_lang
 21945,Green Holiday Shirt
 22331,Rugged Leather
 22430,Refined Scale of Onyxia
-22434,Charged Scale of Onyxia
 22480,Tender Wolf Steak
 22711,Shadowskin Gloves
-22727,Core Armor Kit
 22732,Major Rejuvenation Potion
-22749,Enchant  Weapon - Spell Power
-22750,Enchant  Weapon - Healing Power
+22749,Enchant Weapon - Spell Power
+22750,Enchant Weapon - Healing Power
 22757,Elemental Sharpening Stone
 22759,Flarecore Wraps
 22761,Runn Tum Tuber Surprise
 22795,Core Marksman Rifle
-22808,Elixir of Greater Water Breathing
+22808,Draught of Greater Water Breathing
 22866,Belt of the Archmage
 22867,Felcloth Gloves
 22868,Inferno Gloves
@@ -1123,10 +1112,9 @@ ID,Name_lang
 24266,Gurubashi Mojo Madness
 24356,Bloodvine Goggles
 24357,Bloodvine Lens
-24365,Mageblood Potion
+24365,Mageblood Elixir
 24366,Greater Dreamless Sleep Potion
 24367,Living Action Potion
-24368,Major Troll's Blood Potion
 24399,Dark Iron Boots
 24418,Heavy Crocolisk Stew
 24654,Blue Dragonscale Leggings
@@ -1165,10 +1153,10 @@ ID,Name_lang
 26085,Soul Pouch
 26086,Felcloth Bag
 26087,Core Felcloth Bag
-26277,Elixir of Greater Firepower
+26277,Elixir of Holy Power
 26279,Stormshroud Gloves
-26403,Festive Red Dress
-26407,Festive Red Pant Suit
+26403,Festival Dress
+26407,Festival Suit
 26423,Blue Rocket Cluster
 26424,Green Rocket Cluster
 26425,Red Rocket Cluster
@@ -1217,6 +1205,10 @@ ID,Name_lang
 28481,Sylvan Crown
 28482,Sylvan Shoulders
 30021,Crystal Infused Bandage
+43308,Find Fish
+44950,Green Winter Clothes
+44953,Winter Boots
+44958,Red Winter Clothes
 424641,Shredder Autosalvage Unit
 426607,Elixir of Coalesced Regret
 427061,Mantle of the Second War
@@ -1264,7 +1256,7 @@ ID,Name_lang
 446236,Void-Powered Invoker's Vambraces
 446237,Void-Powered Slayer's Vambraces
 446238,Void-Powered Protector's Vambraces
-446851,Flask of Nightmarish Mojo
+446851,Jar of Nightmarish Mojo
 448085,Flask of Restless Dreams
 448624,Scroll of Spatial Mending
 451706,Screaming Chain Pauldrons
@@ -1310,6 +1302,7 @@ ID,Name_lang
 462227,Honed Blue Dragonscale Leggings
 462282,Embroidered Belt of the Archmage
 463871,Enchant Shield - Law of Nature
+470349,Dense Runecloth Bandage
 470359,Darkclaw Bisque
 470370,Smoked Redgill
 471400,Magnificent Trollshine
@@ -1385,7 +1378,6 @@ ID,Name_lang
 1219579,Enchant Off-Hand - Wisdom
 1219580,Enchant 2H Weapon - Spellblasting
 1219581,Enchant Shield - Excellent Stamina
-1219586,Enchant Gloves - Superior Strength
 1219587,Enchant Cloak - Agility
 1220623,Enchant Shield - Critical Strike
 1220624,Enchant Bracer - Greater Spellpower
@@ -1394,7 +1386,7 @@ ID,Name_lang
 1223772,Frosty Wrists
 1224607,Scarlet Augur's Hood
 1224608,Scarlet Augur's Mantle
-1224609,Scarlet Augur's Vestaments
+1224609,Scarlet Augur's Vestments
 1224610,Scarlet Augur's Cuffs
 1224611,Scarlet Augur's Mitts
 1224612,Scarlet Augur's Strap
@@ -1438,43 +1430,974 @@ ID,Name_lang
 1226690,Scarlet Ammo Pouch
 1227723,Crusader's Knapsack
 1227724,Crimson Dawnwoven Bag
+1229432,Camp Tent
+1229504,Faction Banner
+1229517,Camp Chair
+1229705,Incense Candle
+1229745,Fish Bowl
+1230117,First Aid Kit
+1230161,Lodestone
+1230171,Sharpening Wheel
+1230564,Mana Well
+1230643,Enchanted Lute
+1230656,Reagent Bot
 1231128,Enchant Weapon - Grand Crusader
 1231139,Enchant 2H Weapon - Grand Arcanist
-1231164,Enchant Weapon - Grand Sorceror
+1231164,Enchant Weapon - Grand Sorcerer
 1232172,Enchant 2H Weapon - Grand Inquisitor
+1235236,Herb Gathering
+1244421,Distilled Firewater
+1244431,Minor Healing Potion
+1244436,Major Healing Potion
+1244645,Lesser Discolored Healing Potion
+1244646,Discolored Healing Potion
+1244647,Greater Discolored Healing Potion
+1244648,Superior Discolored Healing Potion
+1245287,Copper Rod
+1245320,Dust to Motes
+1245321,Novice's Practice Wand
+1247741,Spinefin Halibut
+1248458,Enchant Bracer - Minor Intellect
+1248459,Enchant Bracer - Minor Healing Power
+1248460,Enchant Bracer - Lesser Agility
+1248461,Twisted Nether Wand
+1248498,Enchant Bracer - Lesser Healing Power
+1248500,Enchant Bracer - Greater Agility
+1248505,Lesser Eternal Wand
+1248509,Dreambough Wand
+1248510,Enchant 2H Weapon - Lesser Agility
+1248511,Enchant 2H Weapon - Lesser Strength
+1248515,Greater Eternal Wand
+1248528,Enchant Gloves - Advanced Skinning
+1248599,Enchant Bracer - Superior Agility
+1248607,Enchant 2H Weapon - Mighty Spell Power
+1248636,Enchant 2H Weapon - Mighty Healing Power
+1248640,Enchant Gloves - Superior Strength
+1248645,Enchant Gloves - Natural Power
+1248650,Brilliant Wand
+1248661,Enchant Bracer - Superior Intellect
+1248665,Enchant Bracer - Superior Deflection
+1248668,Enchant 2H Weapon - Strength
+1248703,Glimmering Staff
+1248739,Soulstaff
+1248745,Orb of Mystic Insight
+1248748,Orb of Souls
+1248752,Mystic Mushroom
+1248754,Tenets of the Silver Hand
+1248755,Polished Driftwood Icon
+1248757,Enchant Weapon - Insight
+1248760,Enchant Weapon - Recovery
+1248805,Enchant Weapon - Revelation
+1248974,Talons of Wrath
+1249006,Libram of Invocation
+1249019,Enchant Necklace - Strength
+1249057,Enchant Necklace - Spell Power
+1249058,Enchant Necklace - Healing Power
+1249059,Enchant Necklace - Agility
+1249060,Enchant Necklace - Deflection
+1249061,Radiant Staff
+1249064,Dreamstaff
+1249069,Truesilver Conduit
+1249070,Twisting Essence Jar
+1249071,Enchant Chest - Absorption
+1249107,Frozen Heart of the Mountain
+1249112,Molten Heart of the Mountain
+1249114,Dormant Heart of the Mountain
+1249128,Idol of the Dream
+1249630,Cerulean Dye
+1249631,Magenta Dye
+1249632,Viridian Dye
+1249633,Sulfuric Acid
+1249634,Sandpaper
+1249637,Smelt Azerothium
+1249957,Peace Tea
+1249958,Royal Tea
+1249959,Root Tea
+1249960,Triage Tea
+1249961,Sunny Tea
+1249962,Sage's Tea
+1249963,Venomous Smoothie
+1249964,Slimy Smoothie
+1249965,Mrrggl Smrrthle
+1249966,Calcified Smoothie
+1249967,Spicy Smoothie
+1249968,Wicked Smoothie
+1250142,Savory Stag Sliders
+1250143,Soaring Pamplona
+1250144,Bat Hachee
+1250145,Savory Turtle Stew
+1250146,Flank au Poivre
+1250147,Bear Bruscitti
+1250148,Steaming Stag Steak
+1250149,Swiftstrike Steak
+1250150,Raging Raptor Ribs
+1250151,Bear Brisket
+1250152,Prehistoric Pulled Raptor
+1250153,Raptor Rouladen
+1250154,Twice-Spiced Raptor Slice
+1250155,Giant Scrambled Eggs
+1250156,Tasty Raptor Bites
+1250157,Breakfast Omelette
+1250158,Clam Linguine
+1250775,Revealing Draught
+1250776,Potion of Predatory Senses
+1250777,Elixir of Cunning
+1250778,Elixir of the Phalanx
+1250779,Minor Cleric's Elixir
+1250780,Lesser Cleric's Elixir
+1250781,Cleric's Elixir
+1250782,Greater Cleric's Elixir
+1250783,Elixir of Fortitude
+1250784,Elixir of Greater Fortitude
+1250785,Elixir of Wicked Regeneration
+1250786,Elixir of the Owl
+1250787,Elixir of Sages
+1250788,Minor Mageblood Elixir
+1250789,Lesser Mageblood Elixir
+1250790,Greater Mageblood Elixir
+1250792,Elixir of Nature Power
+1250793,Elixir of Minor Spirit
+1250794,Elixir of Lesser Spirit
+1250795,Elixir of Spirit
+1250796,Elixir of Greater Spirit
+1250797,Elixir of the Whale
+1250798,Elixir of Strength
+1250799,Elixir of Ferocity
+1250800,Elixir of the Grizzly
+1250801,Elixir of Lesser Intellect
+1250802,Elixir of Intellect
+1251729,Minor Spellblasting Potion
+1251730,Lesser Spellblasting Potion
+1251731,Spellblasting Potion
+1251732,Greater Spellblasting Potion
+1251733,Superior Spellblasting Potion
+1251734,Major Spellblasting Potion
+1251735,Minor Frenzy Potion
+1251736,Lesser Frenzy Potion
+1251737,Frenzy Potion
+1251738,Greater Frenzy Potion
+1251739,Superior Frenzy Potion
+1251740,Major Frenzy Potion
+1251741,Minor Mender's Potion
+1251742,Lesser Mender's Potion
+1251743,Mender's Potion
+1251745,Superior Mender's Potion
+1251747,Major Mender's Potion
+1251748,Potion of Venomous Blood
+1251749,Caustic Smog Potion
+1251751,Dragonfire Potion
+1251752,Potion of Elemental Purging
+1251753,Potion of Beast Slaying
+1252229,Gemmed Copper Boots
+1252230,Strange Copper Boots
+1252231,Glowing Copper Boots
+1252232,Sterling Silver Boots
+1252233,Sterling Silver Leggings
+1252234,Sterling Silver Gauntlet
+1252235,Sterling Silver Shoulders
+1252236,Sterling Silver Breastplate
+1252237,Veteran's Chain Shirt
+1252238,Guard's Chain Shirt
+1252239,Protector's Chain Shirt
+1252240,Acolyte's Chain Shirt
+1252241,Crusader's Chain Shirt
+1252242,Veteran's Chain Leggings
+1252243,Guard's Chain Leggings
+1252244,Protector's Chain Leggings
+1252245,Acolyte's Chain Leggings
+1252246,Crusader's Chain Leggings
+1252247,Veteran's Chain Helm
+1252248,Guard's Chain Helm
+1252249,Protector's Chain Helm
+1252250,Acolyte's Chain Helm
+1252251,Crusader's Chain Helm
+1252252,Veteran's Boots
+1252253,Guard's Boots
+1252254,Protector's Boots
+1252255,Acolyte's Boots
+1252256,Crusader's Boots
+1252257,Veteran's Gloves
+1252258,Guard's Gloves
+1252259,Protector's Gloves
+1252260,Acolyte's Gloves
+1252261,Crusader's Gloves
+1252262,Veteran's Chain Belt
+1252263,Guard's Chain Belt
+1252264,Protector's Chain Belt
+1252265,Acolyte's Chain Belt
+1252266,Crusader's Chain Belt
+1252267,Veteran's Silvered Chain Shirt
+1252268,Guard's Silvered Chain Shirt
+1252269,Protector's Silvered Chain Shirt
+1252270,Acolyte's Silvered Chain Shirt
+1252271,Crusader's Silvered Chain Shirt
+1252272,Veteran's Silvered Chain Leggings
+1252273,Guard's Silvered Chain Leggings
+1252274,Protector's Silvered Chain Leggings
+1252275,Acolyte's Silvered Chain Leggings
+1252276,Crusader's Silvered Chain Leggings
+1252277,Veteran's Silvered Chain Helm
+1252278,Guard's Silvered Chain Helm
+1252279,Protector's Silvered Chain Helm
+1252280,Acolyte's Silvered Chain Helm
+1252281,Crusader's Silvered Chain Helm
+1252282,Hard Gold Cuirass
+1252283,Hard Gold Boots
+1252284,Hard Gold Bracers
+1252285,Hard Gold Leggings
+1252286,Hard Gold Coif
+1252287,Hard Gold Gauntlet
+1252288,Hard Gold Pauldrons
+1252289,Shining Mithril Breastplate
+1252290,Shining Mithril Pauldrons
+1252291,Shining Mithril Boots
+1252292,Shining Mithril Helm
+1252293,Shining Mithril Pants
+1252294,Shining Mithril Gauntlet
+1252295,Officer's Boots
+1252296,Sentinel's Boots
+1252297,Warder's Boots
+1252298,Prefect's Boots
+1252299,Justicar's Boots
+1252300,Officer's Gloves
+1252301,Sentinel's Gloves
+1252302,Warder's Gloves
+1252303,Prefect's Gloves
+1252304,Justicar's Gloves
+1252305,Officer's Belt
+1252306,Sentinel's Belt
+1252307,Warder's Belt
+1252308,Prefect's Belt
+1252309,Justicar's Belt
+1252310,Officer's Sabatons
+1252311,Sentinel's Sabatons
+1252312,Warder's Sabatons
+1252313,Prefect's Sabatons
+1252314,Justicar's Sabatons
+1252315,Officer's Gauntlet
+1252316,Sentinel's Gauntlet
+1252317,Warder's Gauntlet
+1252318,Prefect's Gauntlet
+1252319,Justicar's Gauntlet
+1252320,Officer's Waistguard
+1252321,Sentinel's Waistguard
+1252322,Warder's Waistguard
+1252323,Prefect's Waistguard
+1252324,Justicar's Waistguard
+1252325,Officer's Pauldrons
+1252326,Sentinel's Pauldrons
+1252327,Warder's Pauldrons
+1252328,Prefect's Pauldrons
+1252329,Justicar's Pauldrons
+1252330,Officer's Wristguards
+1252331,Sentinel's Wristguards
+1252332,Warder's Wristguards
+1252333,Prefect's Wristguards
+1252334,Justicar's Wristguards
+1252335,Blessed Plate Pauldrons
+1252336,Blessed Plate Boots
+1252337,Blessed Plate Gauntlet
+1252338,Imperial Plate Gauntlets
+1252339,Blessed Plate Bracers
+1252340,Blessed Plate Leggings
+1252341,Blessed Plate Belt
+1252342,Blessed Plate Helm
+1252343,Blessed Plate Chest
+1252344,Enriched Thorium Breastplate
+1252345,Enriched Thorium Leggings
+1252346,Enriched Thorium Helm
+1252347,Champion's Legplates
+1252348,Stalwart Helm
+1252349,Martyr's Legplates
+1252350,Breastplate of Salvation
+1252351,Brass Knuckles
+1252352,Bronze Dory
+1252353,Iron Fists
+1252354,Steel Spear
+1252355,Iron Morningstar
+1252356,Mithril Shortsword
+1252357,Mithril Warhammer
+1252358,Mithril Claws
+1252359,Mithril Claymore
+1252360,Mithril Stiletto
+1252361,Charged Mithril Battleaxe
+1252362,Thorium Greatmace
+1252363,Thorium Cestus
+1252364,Thorium Poleaxe
+1252365,Bold Dirk
+1252366,Stormcarver
+1252367,Bagh Nakh
+1252368,Legionite Glaive
+1252566,Savory Whimsyfin Delight
+1254967,Pristine Scorpid Leggings
+1254968,Black Dragonscale Helm
+1254969,Blue Dragonscale Helm
+1254970,Red Dragonscale Leggings
+1254971,Charged Scorpid Boots
+1254972,Supple Scorpid Sabatons
+1254973,Charged Scorpid Leggings
+1254974,Supple Scorpid Vest
+1254975,Charged Scorpid Vest
+1254976,Supple Scorpid Helm
+1254977,Charged Scorpid Gauntlets
+1254978,Supple Scorpid Belt
+1254979,Heavy Scorpid Boots
+1254980,Charged Scorpid Bracers
+1254981,Supple Scorpid Shoulders
+1254982,Mender's Mail Belt
+1254983,Skirmisher's Mail Belt
+1254984,Skycaller's Mail Belt
+1254985,Stalker's Mail Belt
+1254986,Mender's Mail Gauntlets
+1254987,Skirmisher's Mail Gauntlets
+1254988,Skycaller's Mail Gauntlets
+1254989,Stalker's Mail Gauntlets
+1254990,Charged Scorpid Shoulders
+1254991,Supple Scorpid Bracers
+1254992,Charged Scorpid Helm
+1254993,Supple Scorpid Leggings
+1254994,Mender's Mail Sabatons
+1254995,Skirmisher's Mail Sabatons
+1254996,Skycaller's Mail Sabatons
+1254997,Stalker's Mail Sabatons
+1254998,Charged Scorpid Belt
+1254999,Supple Scorpid Boots
+1255000,Mender's Mail Bracers
+1255001,Skirmisher's Mail Bracers
+1255002,Skycaller's Mail Bracers
+1255003,Stalker's Mail Bracers
+1255004,Mender's Mail Shoulders
+1255005,Skirmisher's Mail Shoulders
+1255006,Skycaller's Mail Shoulders
+1255007,Stalker's Mail Shoulders
+1255008,Mender's Mail Boots
+1255009,Skirmisher's Mail Boots
+1255010,Skycaller's Mail Boots
+1255011,Stalker's Mail Boots
+1255012,Ironfeather Leggings
+1255013,Warbear Helm
+1255014,Timbermaw Tunic
+1255015,Dawn Armor
+1255016,Living Crown
+1255017,Blue Suede Hat
+1255018,Tooled Leather Pants
+1255019,Blue Suede Bracers
+1255020,Tooled Leather Epaulets
+1255021,Blue Suede Belt
+1255022,Tooled Leather Bracers
+1255023,Wicked Leather Shoulders
+1255024,Blue Suede Armor
+1255025,Tooled Leather Crown
+1255026,Blue Suede Shoulders
+1255027,Tooled Leather Gauntlets
+1255028,Wicked Leather Boots
+1255029,Blue Suede Pants
+1255030,Tooled Leather Armor
+1255031,Mender's Leather Waistguard
+1255032,Skycaller's Leather Waistguard
+1255033,Warden's Leather Waistguard
+1255034,Skulker's Leather Waistguard
+1255035,Prowler's Leather Waistguard
+1255036,Mender's Leather Gauntlets
+1255037,Skycaller's Leather Gauntlets
+1255038,Warden's Leather Gauntlets
+1255039,Skulker's Leather Gauntlets
+1255040,Prowler's Leather Gauntlets
+1255041,Blue Suede Gloves
+1255042,Tooled Leather Boots
+1255043,Mender's Leather Boots
+1255044,Skycaller's Leather Boots
+1255045,Warden's Leather Boots
+1255046,Skulker's Leather Boots
+1255047,Prowler's Leather Boots
+1255048,Blue Suede Shoes
+1255049,Tooled Leather Belt
+1255050,Mender's Leather Bracers
+1255051,Skycaller's Leather Bracers
+1255052,Warden's Leather Bracers
+1255053,Skulker's Leather Bracers
+1255054,Prowler's Leather Bracers
+1255055,Mender's Leather Shoulders
+1255056,Skycaller's Leather Shoulders
+1255057,Warden's Leather Shoulders
+1255058,Skulker's Leather Shoulders
+1255059,Prowler's Leather Shoulders
+1255060,Mender's Leather Shoes
+1255061,Skycaller's Leather Shoes
+1255062,Warden's Leather Shoes
+1255063,Skulker's Leather Shoes
+1255064,Prowler's Leather Shoes
+1255065,Mender's Leather Gloves
+1255066,Skycaller's Leather Gloves
+1255067,Skirmisher's Leather Gloves
+1255068,Warden's Leather Gloves
+1255069,Stalker's Leather Gloves
+1255070,Skulker's Leather Gloves
+1255071,Prowler's Leather Gloves
+1255075,Mender's Leather Belt
+1255076,Skycaller's Leather Belt
+1255077,Skirmisher's Leather Belt
+1255078,Warden's Leather Belt
+1255079,Stalker's Leather Belt
+1255080,Skulker's Leather Belt
+1255081,Prowler's Leather Belt
+1255082,Wisdom's Leather Leggings
+1255083,Stormrider's Leather Kilt
+1255084,Totemic Leather Leggings
+1255085,Defender's Leather Kilt
+1255086,Trapper's Leather Legguards
+1255087,Brawler's Leather Legguards
+1255088,Wisdom's Leather Helm
+1255089,Stormrider's Leather Helm
+1255090,Totemic Leather Helm
+1255091,Defender's Leather Helm
+1255092,Trapper's Leather Helm
+1255093,Brawler's Leather Helm
+1255097,Wisdom's Leather Tunic
+1255098,Stormrider's Leather Tunic
+1255099,Totemic Leather Tunic
+1255100,Defender's Leather Tunic
+1255101,Trapper's Leather Tunic
+1255102,Brawler's Leather Tunic
+1255103,Hillman's Leather Boots
+1255104,Wisdom's Leather Hood
+1255105,Stormrider's Leather Hood
+1255106,Totemic Leather Hood
+1255107,Defender's Leather Hood
+1255108,Trapper's Leather Hood
+1255109,Brawler's Leather Hood
+1255110,Wisdom's Leather Pants
+1255111,Stormrider's Leather Pants
+1255112,Totemic Leather Pants
+1255113,Defender's Leather Pants
+1255114,Trapper's Leather Pants
+1255115,Brawler's Leather Pants
+1255116,Wisdom's Leather Boots
+1255117,Stormrider's Leather Boots
+1255118,Totemic Leather Boots
+1255119,Defender's Leather Boots
+1255120,Trapper's Leather Boots
+1255121,Brawler's Leather Boots
+1255123,Forceful Medium Armor Kit
+1255124,Mystic Medium Armor Kit
+1255125,Wisdom's Leather Gloves
+1255126,Stormrider's Leather Gloves
+1255127,Totemic Leather Gloves
+1255128,Defender's Leather Gloves
+1255129,Trapper's Leather Gloves
+1255130,Brawler's Leather Gloves
+1255131,Wisdom's Leather Armor
+1255132,Stormrider's Leather Armor
+1255133,Totemic Leather Armor
+1255134,Defender's Leather Armor
+1255135,Trapper's Leather Armor
+1255136,Brawler's Leather Armor
+1255137,Wisdom's Leather Belt
+1255138,Stormrider's Leather Belt
+1255139,Totemic Leather Belt
+1255140,Defender's Leather Belt
+1255141,Trapper's Leather Belt
+1255142,Brawler's Leather Belt
+1255143,Moonglow Boots
+1255144,Murloc Scale Shoes
+1255145,Dark Leather Boots
+1255146,Black Whelp Slippers
+1255241,Cleansing Stew
+1257013,Linen Reagent Bag
+1257017,Woolen Reagent Bag
+1257368,Novice Arcanist's Sash
+1257369,Novice Ardent's Sash
+1257370,Pristine Boots
+1257371,Silky Boots
+1257372,Flame Boots
+1257373,Shadow Boots
+1257374,Pearly Boots
+1257375,Shining Boots
+1257376,Filigreed Pristine Gown
+1257377,Filigreed Silky Gown
+1257378,Filigreed Flame Gown
+1257379,Filigreed Shadow Gown
+1257380,Filigreed Pearly Gown
+1257381,Filigreed Shining Gown
+1257382,Pristine Gloves
+1257383,Silky Gloves
+1257384,Flame Gloves
+1257385,Shadow Gloves
+1257386,Pearly Gloves
+1257387,Shining Gloves
+1257388,Pristine Sash
+1257389,Silky Sash
+1257390,Flame Sash
+1257391,Shadow Sash
+1257392,Pearly Sash
+1257393,Shining Sash
+1257394,Filigreed Pristine Leggings
+1257395,Filigreed Silky Leggings
+1257396,Filigreed Flame Leggings
+1257397,Filigreed Shadow Leggings
+1257398,Filigreed Pearly Leggings
+1257399,Filigreed Shining Leggings
+1257400,Pristine Circlet
+1257401,Silky Circlet
+1257402,Flame Circlet
+1257403,Shadow Circlet
+1257404,Pearly Circlet
+1257405,Shining Circlet
+1257406,Pristine Gown
+1257407,Silky Gown
+1257408,Flame Gown
+1257409,Shadow Gown
+1257410,Pearly Gown
+1257411,Shining Gown
+1257412,Silk Reagent Bag
+1257413,Filigreed Pristine Circlet
+1257414,Filigreed Silky Circlet
+1257415,Filigreed Flame Circlet
+1257416,Filigreed Shadow Circlet
+1257417,Filigreed Pearly Circlet
+1257418,Filigreed Shining Circlet
+1257419,Pristine Leggings
+1257420,Silky Leggings
+1257421,Flame Leggings
+1257422,Shadow Leggings
+1257423,Pearly Leggings
+1257424,Shining Leggings
+1257425,Earthen Leggings
+1257426,Gilded Slippers
+1257427,Frothing Slippers
+1257428,Fiery Slippers
+1257429,Black Slippers
+1257430,Golden Slippers
+1257431,Radiant Slippers
+1257432,Earthen Silk Slippers
+1257433,Earthen Silk Hood
+1257434,Earthen Silk Gloves
+1257435,Earthen Silk Cuffs
+1257436,Gilded Handwraps
+1257437,Frothing Handwraps
+1257438,Fiery Handwraps
+1257439,Black Handwraps
+1257440,Golden Handwraps
+1257441,Radiant Handwraps
+1257442,Earthen Silk Shoulders
+1257443,Mageweave Reagent Bag
+1257444,Gilded Cord
+1257445,Frothing Cord
+1257446,Fiery Cord
+1257447,Black Cord
+1257448,Golden Cord
+1257449,Radiant Cord
+1257450,Nethergeld Shoulders
+1257451,Netherfroth Shoulders
+1257452,Netherflame Shoulders
+1257453,Netherpearl Shoulders
+1257454,Nethershine Shoulders
+1257455,Netherlight Shoulders
+1257456,Nethergeld Cuffs
+1257457,Netherfroth Cuffs
+1257458,Netherflame Cuffs
+1257459,Netherpearl Cuffs
+1257460,Nethershine Cuffs
+1257461,Netherlight Cuffs
+1257462,Ghostweave Cord
+1257463,Earthenweave Gloves
+1257464,Earthenweave Cord
+1257465,Runecloth Reagent Bag
+1257466,Gilded Waistcord
+1257467,Frothing Waistcord
+1257468,Fiery Waistcord
+1257469,Black Waistcord
+1257470,Golden Waistcord
+1257471,Radiant Waistcord
+1257472,Earthenweave Boots
+1257473,Gilded Gloves
+1257474,Frothing Gloves
+1257475,Fiery Gloves
+1257476,Black Gloves
+1257477,Golden Gloves
+1257479,Gilded Sandals
+1257480,Frothing Sandals
+1257481,Fiery Sandals
+1257482,Black Sandals
+1257483,Golden Sandals
+1257484,Radiant Sandals
+1257485,Earthenweave Mantle
+1257486,Earthenweave Vest
+1257487,Runecloth Cuffs
+1257488,Earthenweave Leggings
+1257489,Ghostweave Mantle
+1257490,Ghostweave Boots
+1257491,Earthenweave Cuffs
+1257492,Mooncloth Reagent Bag
+1257493,Ghostweave Hood
+1257494,Earthenweave Crown
+1257495,Bottomless Reagent Bag
+1262975,Rock Garden
+1262978,Cookie's Feast
+1262980,Greenhouse
+1262982,Trapper's Workbench
+1262990,Fishing Rack
+1262996,Toxin Study
+1262998,Fishing Hut
+1263001,Plague Doctor's Laboratory
+1263005,Fermenter
+1263031,Tanning Rack
+1263032,Spinning Wheel
+1263034,Repair Bot
+1263056,Arcane Salvager
+1263067,Iron Oven
+1263070,Seed Hybridizer
+1263071,Molten Foundry
+1263073,Master Forge
+1263078,Alchemy Laboratory
+1263079,Sewing Machine
+1263080,Loom
+1263082,Arcane Forge
+1263083,Anarchist's Workbench
+1266893,SAF-T Tabs
+1266905,SAF-T Dynamite
+1266906,SAF-T Copper Bomb
+1266907,EZ-Thro Wrap
+1266908,EZ-Thro Copper Bomb XL
+1266909,No Slip SAF-T Padding
+1266910,SAF-T Bronze Bomb
+1266911,SAF-T Jumbo Dynamite
+1266912,SAF-T Bell
+1266913,Shafety Sheep
+1266914,EZ-Thro Fireproof Fuse
+1266915,EZ-Thro Bronze Mortar
+1266916,EZ-Thro Grenade
+1266917,SAF-T Casing
+1266918,SAF-T Bomb
+1266919,Emergency Field Cloak
+1266920,Compact Critter Carrier
+1266921,EZ-Thro Tru-Trigger
+1266922,Tru-Trigger Frag Bomb
+1266923,SAF-T Disposable Parachute
+1266924,Gnomish Army Knife
+1266925,Loot-A-Rang
+1266926,SAF-T Tube
+1266927,SAF-T Clever Dynamite
+1266928,EZ-Thro Shell
+1266929,EZ-Thro Thorium Grenade
+1266930,EZ-Thro Dark Bomb
+1266931,EZ-Thro Mana Bomb
+1266932,EZ-Thro Field Transporter: Gadgetzan
+1266933,SAF-T Emergency Ripper: Everlook
+1266934,EZ and SAF Field Transporter: Mt. Hyjal
+1266935,Ultrasafe Rechargeable Battery
+1266936,Dimensional Transporter - Mt. Hyjal
+1266937,Gnomish Poultryizer
+1266938,Ultralight Goblin Glider
+1266939,Gnomish Weather Machine
+1266940,Stealthman 52
+1266941,SAF-T Nitro Boosts
+1266942,EZ-Thro Magnetic Displacer
+1266943,SAF-T Teleport
+1270632,Critter Cookie
+1270633,Skywall Souffle
+1270635,Pincer Bites
+1278062,Gardening
+1278067,Bait and Tackle
+1278068,Tanning
+1283400,Journeyman Campfire
+1286792,Centaur Banner Deployment Device
+1286796,Hoof-Shaped Foot Pedal
+1291341,Expert Campfire
+1292920,Grovekeeper Trousers
+1292921,Grovekeeper Grips
+1292923,Grovekeeper Shoulderpads
+1292924,Grovekeeper Stompers
+1292925,Grovekeeper Kilt
+1292926,Grovekeeper Mitts
+1292927,Grovekeeper Mantle
+1292928,Grovekeeper Sandals
+1292929,Grovekeeper Legguards
+1292930,Grovekeeper Handguards
+1292931,Grovekeeper Pauldrons
+1292932,Grovekeeper Boots
+1292933,Grovekeeper Leggings
+1292934,Grovekeeper Gauntlets
+1292935,Grovekeeper Spaulders
+1292936,Grovekeeper Treads
+1292937,Wildstalker's Legguards
+1292938,Wildstalker's Gauntlets
+1292939,Wildstalker's Spaulders
+1292940,Wildstalker's Greaves
+1292941,Manaflare Pants
+1292942,Manaflare Gloves
+1292943,Manaflare Mantle
+1292944,Manaflare Boots
+1292945,Justice Leggings
+1292946,Justice Gauntlets
+1292947,Justice Spaulders
+1292948,Justice Greaves
+1292949,Justice Legplates
+1292950,Justice Gloves
+1292951,Justice Epaulets
+1292952,Justice Treads
+1292953,Justice Legguards
+1292954,Justice Handguards
+1292955,Justice Pauldrons
+1292956,Justice Sabatons
+1292957,Pants of Conviction
+1292958,Gloves of Conviction
+1292959,Mantle of Conviction
+1292960,Treads of Conviction
+1292961,Leggings of Conviction
+1292962,Handguards of Conviction
+1292963,Pauldrons of Conviction
+1292964,Boots of Conviction
+1292965,Grimstitch Pants
+1292966,Grimstitch Gloves
+1292967,Grimstitch Spaulders
+1292968,Grimstitch Boots
+1292969,Spiritcaller Leggings
+1292970,Spiritcaller Grips
+1292971,Spiritcaller Spaulders
+1292972,Spiritcaller Treads
+1292973,Spiritcaller Pants
+1292974,Spiritcaller Gauntlets
+1292975,Spiritcaller Epaulets
+1292976,Spiritcaller Greaves
+1292977,Demonheart Leggings
+1292978,Demonheart Gloves
+1292979,Demonheart Spaulders
+1292980,Demonheart Boots
+1292981,Legplates of Glory
+1292982,Gauntlets of Glory
+1292983,Shoulders of Glory
+1292984,Greaves of Glory
+1292985,Legguards of Glory
+1292986,Handguards of Glory
+1292987,Pauldrons of Glory
+1292988,Sabatons of Glory
+1293559,Flask of Natural Accuracy
+1293560,Flask of Natural Aggression
+1293561,Flask of Natural Precision
+1293562,Flask of Natural Swiftness
+1293849,Swiftfeather Arrow
+1293850,Swiftstrike Shot
+1294014,Sweetpaw Jam
+1294054,Enchant Gloves - Lotus Claw
+1294289,Centaur Hoofwarmers
+1295805,Briny Seafood Stew
+1295834,Plain Ol' Paletusk
+1297120,Venomspew Gloves
+1297121,Venomspew Cord
+1297122,Venomspew Footpads
+1297123,Swarmtender's Gloves
+1297124,Swarmtender's Cord
+1297125,Swarmtender's Footpads
+1297126,Bileblister Claws
+1297127,Bileblister Girdle
+1297128,Bileblister Boots
+1297129,Hivethrasher's Claws
+1297130,Hivethrasher's Girdle
+1297131,Hivethrasher's Boots
+1297132,Scalegut Clenchers
+1297133,Scalegut Belt
+1297134,Scalegut Treaders
+1297135,Broodwatcher's Clenchers
+1297136,Broodwatcher's Belt
+1297137,Broodwatcher's Treaders
+1297138,Goregasher Grips
+1297139,Goregasher Support
+1297140,Goregasher Stompers
+1297141,Clutchlord's Grips
+1297142,Clutchlord's Support
+1297143,Clutchlord's Stompers
+1299914,Spiritcaller Kilt
+1299915,Spiritcaller Gloves
+1299916,Spiritcaller Mantle
+1299917,Spiritcaller Boots
+1301421,Cloudy Skyforged Chainmail
+1301422,Cloudy Skyforged Wristguards
+1301423,Cloudy Skyforged Gauntlets
+1301424,Cloudy Skyforged Chain
+1301425,Cloudy Skyforged Legguards
+1301426,Cloudy Skyforged Greaves
+1301427,Cloudy Gustwoven Harness
+1301428,Cloudy Gustwoven Bracers
+1301429,Cloudy Gustwoven Gloves
+1301430,Cloudy Gustwoven Belt
+1301431,Cloudy Gustwoven Trousers
+1301432,Cloudy Gustwoven Boots
+1301433,Cloudy Windraveled Jerkin
+1301434,Cloudy Windraveled Armguards
+1301435,Cloudy Windraveled Mitts
+1301436,Cloudy Windraveled Strap
+1301437,Cloudy Windraveled Pants
+1301438,Cloudy Windraveled Footwraps
+1301439,Cloudy Stormsewn Vest
+1301440,Cloudy Stormsewn Cuffs
+1301441,Cloudy Stormsewn Handwraps
+1301442,Cloudy Stormsewn Cord
+1301443,Cloudy Stormsewn Leggings
+1301444,Cloudy Stormsewn Shoes
+1301445,Azure Skyforged Chainmail
+1301446,Azure Skyforged Wristguards
+1301447,Azure Skyforged Gauntlets
+1301448,Azure Skyforged Chain
+1301449,Azure Skyforged Legguards
+1301450,Azure Skyforged Greaves
+1301451,Azure Gustwoven Harness
+1301452,Azure Gustwoven Bracers
+1301453,Azure Gustwoven Gloves
+1301454,Azure Gustwoven Belt
+1301455,Azure Gustwoven Trousers
+1301456,Azure Gustwoven Boots
+1301457,Azure Windraveled Jerkin
+1301458,Azure Windraveled Armguards
+1301459,Azure Windraveled Mitts
+1301460,Azure Windraveled Strap
+1301461,Azure Windraveled Pants
+1301462,Azure Windraveled Footwraps
+1301463,Azure Stormsewn Vest
+1301464,Azure Stormsewn Cuffs
+1301465,Azure Stormsewn Handwraps
+1301466,Azure Stormsewn Cord
+1301468,Azure Stormsewn Leggings
+1301469,Azure Stormsewn Shoes
+1301526,Cloudy Skyforged Helm
+1301527,Cloudy Skyforged Pauldrons
+1301528,Cloudy Gustwoven Hood
+1301529,Cloudy Gustwoven Spaulders
+1301530,Cloudy Windraveled Cover
+1301531,Cloudy Windraveled Drapes
+1301532,Cloudy Stormsewn Cowl
+1301533,Cloudy Stormsewn Epaulets
+1301534,Azure Skyforged Helm
+1301535,Azure Skyforged Pauldrons
+1301536,Azure Gustwoven Hood
+1301537,Azure Gustwoven Spaulders
+1301538,Azure Windraveled Cover
+1301539,Azure Windraveled Drapes
+1301540,Azure Stormsewn Cowl
+1301541,Azure Stormsewn Epaulets
+1302598,Rough Copper Chain Boots
+1302604,Light Leather Reagent Bag
+1306126,Smelt Heavy Thorium
+1306520,Torch of Light
+1306521,Steadfast Libram
+1306522,Libram of Infusion
+1306523,Totem of Urgency
+1306524,Idol of Swiftness
+1306525,Idol of the Ursine Twins
+1306526,Elderwild Waistcord
+1306527,Outlaw's Collar
+1306528,Elderwild Pants
+1306529,Eternity Pauldrons
+1306530,Tranquil Wristguards
+1306531,Mourning Handguards
+1306532,Wild Leather Armor Kit
+1306533,Ironwood Blade
+1306534,Forest Defender's Axe
+1306535,Greenhammer
+1306536,Evergreen Shield
+1306537,Depleted Thorium Sabatons
+1306538,Heavy Thorium Gauntlets
+1306539,Azerothium Legplates
+1306540,Robes of Fiery Devastation
+1306541,Mana-infused Cord
+1306542,Rime-encrusted Boots
+1306543,Fel Cape
+1306544,Cloak of Earth and Sky
+1306545,Felblood Soul Bag
+1306546,SAF-T Ultra Precision Scope
+1306547,Hyper Deluxe Sniper Rifle Mk XVII
+1308178,Whimsical Waistwrap
+1308179,Gizmo Girdle
+1308180,Clanking Cord
+1308182,Serrated Strap
+1308183,Floppy Goggles
+1308184,Bent Goggles
+1308185,Stuckbutton Goggles
+1308186,Dented Goggles
+1317270,Unsanctified Grenade
+1317279,Transmute: Legionite
+1317958,Satchel of Copper Bombs
+1317959,Satchel of Bronze Bombs
+1317960,Satchel of Iron Bombs
+1317961,Satchel of Dark Iron Bombs
+1317962,Cracked Blacksmith Hammer
+1317963,Mithril Blacksmith Hammer
+1317964,Arcanite Blacksmith Hammer
+1319160,Purple Rocket Cluster
+1319161,White Rocket Cluster
+1319162,Yellow Rocket Cluster
+1319163,Large Purple Rocket Cluster
+1319164,Large White Rocket Cluster
+1319165,Large Yellow Rocket Cluster
+1319313,Plated Armorfish
+1328948,Enchant Boots - Speed
 16985,Corruption
-3447,Healing Potion
+1244433,Healing Potion
+7183,Elixir of Minor Defense
 461718,Tranquility
 3273,First Aid
 3274,First Aid
 7924,First Aid
 10846,First Aid
+1240927,First Aid
+1240928,First Aid
+1240929,First Aid
+1240930,First Aid
+1229737,Basic Campfire
 3100,Blacksmithing
 3538,Blacksmithing
 9785,Blacksmithing
+1240944,Blacksmithing
+1240955,Blacksmithing
+1240966,Blacksmithing
+1240979,Blacksmithing
 3104,Leatherworking
 3811,Leatherworking
 10662,Leatherworking
+1240950,Leatherworking
+1240961,Leatherworking
+1240972,Leatherworking
+1240985,Leatherworking
 3101,Alchemy
 3464,Alchemy
 11611,Alchemy
-2368,Herb Gathering
-2369,Herb Gathering
-2371,Herb Gathering
-3570,Herb Gathering
-11993,Herb Gathering
+1240943,Alchemy
+1240954,Alchemy
+1240965,Alchemy
+1240977,Alchemy
+2365,Draught of Tongues
+1244432,Lesser Healing Potion
+2368,Herbalism
+2369,Herbalism
+2371,Herbalism
+3570,Herbalism
+11993,Herbalism
+1240949,Herbalism
+1240960,Herbalism
+1240971,Herbalism
+1240984,Herbalism
 8387,Find Herbs
 3102,Cooking
 3413,Cooking
 18260,Cooking
+1240945,Cooking
+1240956,Cooking
+1240967,Cooking
+1240980,Cooking
 2576,Mining
 2577,Mining
 2578,Mining
 2579,Mining
 3564,Mining
 10248,Mining
+1235230,Mining
+1240951,Mining
+1240962,Mining
+1240973,Mining
+1240986,Mining
 8388,Find Minerals
-3450,Elixir of Fortitude
+3780,Heavy Armor Kit
+3451,Troll's Blood Elixir
 439128,Moonsteel Broadsword
 439126,Golden Scale Coif
 439130,Golden Scale Shoulders
@@ -1489,6 +2412,10 @@ ID,Name_lang
 3909,Tailoring
 3910,Tailoring
 12180,Tailoring
+1240953,Tailoring
+1240964,Tailoring
+1240976,Tailoring
+1240988,Tailoring
 4073,Mechanical Dragonling
 3977,Crude Scope
 3978,Standard Scope
@@ -1496,26 +2423,42 @@ ID,Name_lang
 4037,Engineering
 4038,Engineering
 12656,Engineering
+1235244,Engineering
+1240947,Engineering
+1240958,Engineering
+1240969,Engineering
+1240982,Engineering
 8243,Flash Bomb
 23066,Red Firework
 439114,Guardian Pants
+1244434,Greater Healing Potion
 9964,Mithril Spurs
 7221,Iron Shield Spike
 7412,Enchanting
 7413,Enchanting
 13920,Enchanting
-7454,Enchant Cloak - Minor Resistance
-7771,Enchant Cloak - Minor Protection
+1240946,Enchanting
+1240957,Enchanting
+1240968,Enchanting
+1240981,Enchanting
 7731,Fishing
 7732,Fishing
 18248,Fishing
+1240948,Fishing
+1240959,Fishing
+1240970,Fishing
+1240983,Fishing
 7934,Anti-Venom
 7935,Strong Anti-Venom
 9271,Aquadynamic Fish Attractor
-8468,White Woolen Dress
+8238,Savory Deviate Delight
 8617,Skinning
 8618,Skinning
 10768,Skinning
+1240952,Skinning
+1240963,Skinning
+1240974,Skinning
+1240987,Skinning
 439100,Earthen Vest
 439098,Crimson Silk Belt
 439093,Crimson Silk Shoulders
@@ -1524,6 +2467,7 @@ ID,Name_lang
 8895,Goblin Rocket Boots
 9939,Mithril Shield Spike
 10011,Blight
+10487,Thick Armor Kit
 439118,Turtle Scale Gloves
 439116,Turtle Scale Breastplate
 439108,Big Voodoo Robe
@@ -1531,7 +2475,8 @@ ID,Name_lang
 11466,Gift of Arthas
 11458,Wildvine Potion
 11461,Arcane Elixir
-11477,Elixir of Demonslaying
+11477,Potion of Demon Slaying
+1244435,Superior Healing Potion
 23067,Blue Firework
 23068,Green Firework
 439120,Golden Scale Gauntlets
@@ -1549,8 +2494,8 @@ ID,Name_lang
 15906,Dragonbreath Chili
 16667,Demon Forged Breastplate
 16651,Thorium Shield Spike
+1257478,Radiant Gloves
 17573,Greater Arcane Elixir
-17552,Mighty Rage Potion
 17555,Elixir of the Sages
 17557,Elixir of Brute Force
 17571,Elixir of the Mongoose
@@ -1558,6 +2503,7 @@ ID,Name_lang
 23653,Nightfall
 18422,Cloak of Fire
 463972,Bottomless Bag
+19058,Rugged Armor Kit
 19567,Salt Shaker
 19666,Silver Skeleton Key
 19667,Golden Skeleton Key
@@ -1569,9 +2515,10 @@ ID,Name_lang
 19814,Masterwork Target Dummy
 19831,Arcane Bomb
 460460,Sulfuron Hammer
-21940,SnowMaster 9000
+21940,Snowmaster 9000
 22797,Force Reactive Disk
 22704,Field Repair Bot 74A
+22727,Core Armor Kit
 22813,Gordok Ogre Suit
 22815,Gordok Ogre Suit
 22793,Biznicks 247x128 Accurascope
@@ -1580,6 +2527,7 @@ ID,Name_lang
 23129,World Enlarger
 23190,Heavy Leather Ball
 23787,Powerful Anti-Venom
+24368,Major Troll's Blood Elixir
 1213751,Dreamscale Breastplate
 1213726,Spitfire Bracers
 1213728,Spitfire Gauntlets
@@ -1597,9 +2545,15 @@ ID,Name_lang
 26418,Small Red Rocket
 26416,Small Blue Rocket
 26417,Small Green Rocket
+1319154,Small Purple Rocket
+1319155,Small White Rocket
+1319156,Small Yellow Rocket
 26420,Large Blue Rocket
 26421,Large Green Rocket
+1319157,Large Purple Rocket
 26422,Large Red Rocket
+1319158,Large White Rocket
+1319159,Large Yellow Rocket
 1213746,Heavy Obsidian Belt
 1214270,Jagged Obsidian Shield
 1215507,Thick Obsidian Breastplate
@@ -1628,19 +2582,44 @@ ID,Name_lang
 1213744,Sylvan Vest
 1213742,Sylvan Crown
 1213740,Sylvan Shoulders
-30047,Crystal Throat Lozenge
+1251744,Greater Mender's Potion
 435964,High-Yield Radiation Bomb
 439156,Sigil of Innovation
 439960,Lesser Arcane Elixir
+1250791,Lesser Arcane Elixir
 446243,Sigil of Living Dreams
+1249152,Libram of Holy Alacrity
+1249154,Totem of Thunder
 463866,Sigil of Flowing Waters
 463869,Conductive Shield Coating
-470349,Dense Runecloth Bandage
 1216010,Libram of Sanctity
+1248497,Enchant Bracer - Agility
 1217207,Obsidian Scope
 1221012,Creepy Censor Sensors
 1228088,Pop-Up Shrub
+1262985,Field Guide
 1226210,Tinker: Teleport
 1226211,Tinker: Nitro Boosts
 1226212,Tinker: Magnetic Displacement
+1263425,Faction Banner
 1231583,Major Discolored Healing Potion
+1263041,Anvil
+1245246,Minor Arcane Elixir
+1245250,Elixir of Minor Force
+1249015,Totem of Ancestral Protection
+1255095,Forceful Heavy Armor Kit
+1255096,Mystic Heavy Armor Kit
+1255074,Mystic Thick Armor Kit
+1255073,Forceful Thick Armor Kit
+1254966,Mystic Rugged Armor Kit
+1254965,Forceful Rugged Armor Kit
+1259341,Potent Anti-Venom
+1259342,Simple Poultice
+1259343,Clever Poultice
+1259344,Superior Poultice
+1259345,Powerful Poultice
+1259347,Woolen Tourniquet
+1259348,Leather Tourniquet
+1259349,Surgical Tourniquet
+1293088,9-60 Battery Pack
+1302161,Harvester Override Signalcaster

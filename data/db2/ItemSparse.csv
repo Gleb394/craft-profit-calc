@@ -23,6 +23,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 1081,Crisp Spider Meat,200,50,0,0
 1082,Redridge Goulash,600,150,0,0
 1179,Ice Cold Milk,125,6,0,0
+1205,Melon Juice,500,25,0,0
 1206,Moss Agate,1600,400,0,0
 1210,Shadowgem,1000,250,0,0
 1251,Linen Bandage,40,10,0,64
@@ -30,23 +31,26 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 1468,Murloc Fin,115,28,0,0
 1475,Small Venom Sac,330,82,0,0
 1529,Jade,2800,700,0,0
+1645,Moonberry Juice,2000,100,0,0
 1705,Lesser Moonstone,2400,600,0,0
+1708,Sweet Nectar,1000,50,0,0
 1710,Greater Healing Potion,500,125,0,0
 2251,Gooey Spider Leg,48,12,0,0
+2289,Scroll of Strength II,350,87,0,0
 2300,Embossed Leather Vest,962,192,2,0
 2302,Handstitched Leather Boots,147,29,0,0
-2303,Handstitched Leather Pants,358,71,0,0
+2303,Handstitched Leather Pants,358,71,2,0
 2304,Light Armor Kit,60,15,0,64
-2307,Fine Leather Boots,1216,243,0,0
+2307,Fine Leather Boots,975,195,2,0
 2308,Fine Leather Cloak,1338,267,2,0
-2309,Embossed Leather Boots,1343,268,2,0
-2310,Embossed Leather Cloak,561,112,0,0
-2311,White Leather Jerkin,751,150,0,0
+2309,Embossed Leather Boots,1085,217,2,0
+2310,Embossed Leather Cloak,561,112,2,0
+2311,White Leather Jerkin,751,150,2,0
 2312,Fine Leather Gloves,905,181,2,0
 2313,Medium Armor Kit,800,200,0,64
-2314,Toughened Leather Armor,3717,743,0,0
-2315,Dark Leather Boots,1538,307,0,0
-2316,Dark Leather Cloak,2043,408,0,0
+2314,Toughened Leather Armor,3717,743,2,0
+2315,Gray Leather Boots,1538,307,2,0
+2316,Dark Leather Cloak,2043,408,2,0
 2317,Dark Leather Tunic,3446,689,2,0
 2318,Light Leather,60,15,0,0
 2319,Medium Leather,200,50,0,0
@@ -59,15 +63,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 2450,Briarthorn,100,25,0,0
 2452,Swiftthistle,60,15,0,0
 2453,Bruiseweed,100,25,0,0
-2454,Elixir of Lion's Strength,80,20,0,0
+2454,Elixir of Minor Strength,80,20,0,0
 2455,Minor Mana Potion,40,10,0,0
 2456,Minor Rejuvenation Potion,60,15,0,0
 2457,Elixir of Minor Agility,60,15,0,0
 2458,Elixir of Minor Fortitude,60,15,0,0
 2459,Swiftness Potion,100,25,0,0
-2460,Elixir of Tongues (NYI),100,25,0,0
 2568,Brown Linen Vest,156,31,0,0
-2569,Linen Boots,437,87,0,0
+2569,Linen Boots,437,87,2,0
 2570,Linen Cloak,55,11,0,0
 2572,Red Linen Robe,496,99,2,0
 2575,Red Linen Shirt,100,25,0,0
@@ -75,25 +78,25 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 2577,Blue Linen Shirt,300,75,0,0
 2578,Barbaric Linen Vest,1120,224,2,0
 2579,Green Linen Shirt,150,37,0,0
-2580,Reinforced Linen Cape,338,67,0,0
+2580,Reinforced Linen Cape,338,67,2,0
 2581,Heavy Linen Bandage,80,20,0,64
-2582,Green Woolen Vest,1082,216,0,0
+2582,Green Woolen Vest,1082,216,2,0
 2583,Woolen Boots,1796,359,2,0
-2584,Woolen Cape,711,142,0,0
+2584,Woolen Cape,711,142,2,0
 2585,Gray Woolen Robe,3193,638,2,0
 2587,Gray Woolen Shirt,800,200,0,0
 2589,Linen Cloth,55,13,0,0
 2592,Wool Cloth,135,33,0,0
+2594,Flagon of Dwarven Honeymead,1500,375,0,0
 2596,Skin of Dwarven Stout,120,30,0,0
 2604,Red Dye,50,12,0,0
 2605,Green Dye,100,25,0,0
-2665,Stormwind Seasoning Herbs,20,5,0,0
 2672,Stringy Wolf Meat,16,4,0,0
 2673,Coyote Meat,40,10,0,0
 2674,Crawler Meat,48,12,0,0
 2675,Crawler Claw,44,11,0,0
 2677,Boar Ribs,60,15,0,0
-2678,Mild Spices,10,0,0,0
+2678,Mild Spices,10,1,0,0
 2679,Charred Wolf Meat,20,5,0,0
 2680,Spiced Wolf Meat,40,10,0,0
 2681,Roasted Boar Meat,24,6,0,0
@@ -101,8 +104,10 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 2683,Crab Cake,100,25,0,0
 2684,Coyote Steak,80,20,0,0
 2685,Succulent Pork Ribs,300,75,0,0
+2686,Thunder Ale,50,12,0,0
 2687,Dry Pork Ribs,100,25,0,0
 2692,Hot Spices,40,10,0,0
+2723,Bottle of Dalaran Noir,50,12,0,0
 2770,Copper Ore,20,5,0,0
 2771,Tin Ore,100,25,0,0
 2772,Iron Ore,600,150,0,0
@@ -116,22 +121,22 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 2842,Silver Bar,400,100,0,0
 2844,Copper Mace,530,106,0,0
 2845,Copper Axe,546,109,0,0
-2847,Copper Shortsword,551,110,0,0
-2848,Bronze Mace,5595,1119,0,0
-2849,Bronze Axe,6345,1269,0,0
-2850,Bronze Shortsword,7197,1439,0,0
-2851,Copper Chain Belt,282,56,0,0
-2852,Copper Chain Pants,335,67,0,0
+2847,Copper Shortsword,551,110,2,0
+2848,Bronze Mace,3592,898,2,0
+2849,Bronze Axe,3668,917,2,0
+2850,Bronze Shortsword,4544,1136,2,0
+2851,Copper Chain Belt,282,56,2,0
+2852,Copper Chain Pants,335,67,2,0
 2853,Copper Bracers,85,17,0,0
-2854,Runed Copper Bracers,1127,225,0,0
-2857,Runed Copper Belt,991,198,0,0
+2854,Runed Copper Bracers,1127,225,2,0
+2857,Runed Copper Belt,991,198,2,0
 2862,Rough Sharpening Stone,12,3,0,64
 2863,Coarse Sharpening Stone,40,10,0,64
 2864,Runed Copper Breastplate,3150,630,2,0
-2865,Rough Bronze Leggings,4810,962,2,0
-2866,Rough Bronze Cuirass,3764,752,0,0
-2867,Rough Bronze Bracers,3148,629,2,0
-2868,Patterned Bronze Bracers,4035,807,2,0
+2865,Rough Bronze Leggings,2885,577,2,0
+2866,Rough Bronze Cuirass,3005,601,2,0
+2867,Rough Bronze Bracers,1585,317,2,0
+2868,Patterned Bronze Bracers,2535,507,2,0
 2869,Silvered Bronze Breastplate,9155,1831,2,0
 2870,Shining Silver Breastplate,14677,2935,2,0
 2871,Heavy Sharpening Stone,160,40,0,64
@@ -143,8 +148,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 2934,Ruined Leather Scraps,30,7,0,0
 2996,Bolt of Linen Cloth,160,40,0,0
 2997,Bolt of Woolen Cloth,400,100,0,0
+3013,Scroll of Protection,100,25,0,0
 3030,Razor Arrow,300,0,0,0
-3164,Discolored Worg Heart,135,33,0,0
 3172,Boar Intestines,75,18,0,0
 3173,Bear Meat,60,15,0,0
 3174,Spider Ichor,65,16,0,0
@@ -160,36 +165,36 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 3369,Grave Moss,100,25,0,0
 3371,Empty Vial,20,1,0,0
 3372,Leaded Vial,200,10,0,0
-3382,Weak Troll's Blood Potion,40,10,0,0
+3382,Minor Troll's Blood Elixir,40,10,0,0
 3383,Elixir of Wisdom,400,100,0,0
 3384,Minor Magic Resistance Potion,80,20,0,0
 3385,Lesser Mana Potion,120,30,0,0
-3386,Elixir of Poison Resistance,140,35,0,0
+3386,Potion of Poison Cleansing,140,35,0,0
 3387,Limited Invulnerability Potion,120,30,0,0
-3388,Strong Troll's Blood Potion,160,40,0,0
-3389,Elixir of Defense,160,40,0,0
+3388,Lesser Troll's Blood Elixir,160,40,0,0
+3389,Elixir of Lesser Defense,160,40,0,0
 3390,Elixir of Lesser Agility,140,35,0,0
-3391,Elixir of Ogre's Strength,80,20,0,0
+3391,Elixir of Ogre Strength,80,20,0,0
 3404,Buzzard Wing,725,181,0,0
 3466,Strong Flux,2000,500,0,0
-3469,Copper Chain Boots,245,49,0,0
+3469,Copper Chain Boots,245,49,2,0
 3470,Rough Grinding Stone,20,5,0,0
 3471,Copper Chain Vest,712,142,2,0
-3472,Runed Copper Gauntlets,357,71,0,0
+3472,Runed Copper Gauntlets,357,71,2,0
 3473,Runed Copper Pants,1498,299,2,0
 3474,Gemmed Copper Gauntlets,1083,216,2,0
 3478,Coarse Grinding Stone,40,10,0,0
-3480,Rough Bronze Shoulders,2660,532,0,0
-3481,Silvered Bronze Shoulders,6422,1284,2,0
-3482,Silvered Bronze Boots,6588,1317,2,0
+3480,Rough Bronze Shoulders,2660,532,2,0
+3481,Silvered Bronze Shoulders,3664,916,2,0
+3482,Silvered Bronze Boots,3672,918,2,0
 3483,Silvered Bronze Gauntlets,4828,965,2,0
 3484,Green Iron Boots,8837,1767,2,0
 3485,Green Iron Gauntlets,6477,1295,2,0
 3486,Heavy Grinding Stone,400,100,0,0
-3487,Heavy Copper Broadsword,7490,1498,2,0
-3488,Copper Battle Axe,3066,613,2,0
-3489,Thick War Axe,4688,937,2,0
-3490,Deadly Bronze Poniard,13658,2731,2,0
+3487,Heavy Copper Broadsword,4540,1135,2,0
+3488,Copper Battle Axe,2400,480,2,0
+3489,Thick War Axe,2860,715,2,0
+3490,Deadly Bronze Poniard,8176,2044,2,0
 3491,Heavy Bronze Mace,13709,2741,2,0
 3492,Mighty Iron Hammer,22764,4552,2,0
 3530,Wool Bandage,115,28,0,64
@@ -199,14 +204,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 3577,Gold Bar,2400,600,0,0
 3662,Crocolisk Steak,100,25,0,0
 3663,Murloc Fin Soup,500,125,0,0
-3664,Crocolisk Gumbo,400,100,0,0
+3664,Crocolisk Gumbo,400,100,0,64
 3665,Curiously Tasty Omelet,600,150,0,0
 3666,Gooey Spider Cake,400,100,0,0
 3667,Tender Crocolisk Meat,100,25,0,0
 3685,Raptor Egg,285,71,0,0
 3712,Turtle Meat,350,87,0,0
 3713,Soothing Spices,160,40,0,0
-3719,Hillman's Cloak,5139,1027,0,0
+3719,Hillman's Cloak,5139,1027,2,0
 3726,Big Bear Steak,500,125,0,0
 3727,Hot Lion Chops,500,125,0,0
 3728,Tasty Lion Steak,1200,300,0,0
@@ -219,14 +224,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 3821,Goldthorn,600,150,0,0
 3823,Lesser Invisibility Potion,400,100,0,0
 3824,Shadow Oil,600,150,0,64
-3825,Elixir of Fortitude,440,110,0,0
-3826,Mighty Troll's Blood Potion,420,105,0,0
+3825,Elixir of Lesser Fortitude,440,110,0,0
+3826,Troll's Blood Elixir,420,105,0,0
 3827,Mana Potion,480,120,0,0
-3828,Elixir of Detect Lesser Invisibility,600,150,0,0
+3828,Draught of Detect Lesser Invisibility,600,150,0,0
 3829,Frost Oil,600,150,0,64
-3835,Green Iron Bracers,5532,1106,0,0
+3835,Green Iron Bracers,5532,1106,2,0
 3836,Green Iron Helm,15268,3053,2,0
-3837,Golden Scale Coif,22027,4405,2,0
+3837,Golden Scale Coif,15420,3084,2,0
 3840,Green Iron Shoulders,12855,2571,2,0
 3841,Golden Scale Shoulders,15534,3106,2,0
 3842,Green Iron Leggings,14531,2906,2,0
@@ -235,15 +240,15 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 3845,Golden Scale Cuirass,32794,6558,2,0
 3846,Polished Steel Boots,19685,3937,2,0
 3847,Golden Scale Boots,24887,4977,2,0
-3848,Big Bronze Knife,7130,1426,2,0
+3848,Big Bronze Knife,3660,915,2,0
 3849,Hardened Iron Shortsword,27340,5468,2,0
 3850,Jade Serpentblade,36523,7304,2,0
 3851,Solid Iron Maul,31294,6258,2,0
 3852,Golden Iron Destroyer,41804,8360,2,0
-3853,Moonsteel Broadsword,50768,10153,2,0
-3854,Frost Tiger Blade,70603,14120,2,0
+3853,Moonsteel Broadsword,34460,8615,2,0
+3854,Frost Tiger Blade,35440,8860,2,0
 3855,Massive Iron Axe,56243,11248,2,0
-3856,Shadow Crescent Axe,71106,14221,2,0
+3856,Shadow Crescent Axe,41544,10386,2,0
 3857,Coal,500,125,0,0
 3858,Mithril Ore,1000,250,0,0
 3859,Steel Bar,240,60,0,0
@@ -257,21 +262,21 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4234,Heavy Leather,600,150,0,0
 4235,Heavy Hide,800,200,0,0
 4236,Cured Heavy Hide,900,225,0,0
-4237,Handstitched Leather Belt,174,34,0,0
+4237,Handstitched Leather Belt,174,34,2,0
 4238,Linen Bag,800,200,0,0
-4239,Embossed Leather Gloves,357,71,0,0
+4239,Embossed Leather Gloves,357,71,2,0
 4240,Woolen Bag,1200,300,0,0
 4241,Green Woolen Bag,1800,450,0,0
 4242,Embossed Leather Pants,1739,347,2,0
 4243,Fine Leather Tunic,2308,461,2,0
 4244,Hillman's Leather Vest,3618,723,2,0
 4245,Small Silk Pack,8000,2000,0,0
-4246,Fine Leather Belt,625,125,0,0
+4246,Fine Leather Belt,625,125,2,0
 4247,Hillman's Leather Gloves,5248,1049,2,0
 4248,Dark Leather Gloves,3958,791,2,0
 4249,Dark Leather Belt,3515,703,2,0
 4250,Hillman's Belt,3527,705,2,0
-4251,Hillman's Shoulders,5999,1199,2,0
+4251,Hillman's Shoulders,3295,659,2,0
 4252,Dark Leather Shoulders,7286,1457,2,0
 4253,Toughened Leather Gloves,4810,962,2,0
 4254,Barbaric Gloves,5356,1071,2,0
@@ -289,15 +294,15 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4304,Thick Leather,1200,300,0,0
 4305,Bolt of Silk Cloth,2400,600,0,0
 4306,Silk Cloth,600,150,0,0
-4307,Heavy Linen Gloves,149,29,0,0
-4308,Green Linen Bracers,225,45,0,0
+4307,Heavy Linen Gloves,149,29,2,0
+4308,Green Linen Bracers,225,45,2,0
 4309,Handstitched Linen Britches,1133,226,2,0
 4310,Heavy Woolen Gloves,902,180,2,0
 4311,Heavy Woolen Cloak,2378,475,2,0
 4312,Soft-soled Linen Boots,1186,237,2,0
 4313,Red Woolen Boots,2083,416,2,0
-4314,Double-stitched Woolen Shoulders,1659,331,0,0
-4315,Reinforced Woolen Shoulders,2126,425,0,0
+4314,Double-Stitched Woolen Shoulders,1659,331,2,0
+4315,Reinforced Woolen Shoulders,2126,425,2,0
 4316,Heavy Woolen Pants,3715,743,2,0
 4317,Phoenix Pants,5382,1076,2,0
 4318,Gloves of Meditation,3052,610,2,0
@@ -325,7 +330,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4340,Gray Dye,350,87,0,0
 4341,Yellow Dye,500,125,0,0
 4342,Purple Dye,2500,625,0,0
-4343,Brown Linen Pants,301,60,0,0
+4343,Brown Linen Pants,301,60,2,0
 4344,Brown Linen Shirt,58,11,0,0
 4357,Rough Blasting Powder,16,4,0,0
 4358,Rough Dynamite,120,30,0,64
@@ -339,7 +344,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4366,Target Dummy,300,75,0,0
 4367,Small Seaforium Charge,600,150,0,64
 4368,Flying Tiger Goggles,2043,408,2,0
-4369,Deadly Blunderbuss,5899,1179,2,0
+4369,Deadly Blunderbuss,3950,790,2,0
 4370,Large Copper Bomb,700,175,0,64
 4371,Bronze Tube,800,200,0,0
 4372,Lovingly Crafted Boomstick,9000,1800,2,0
@@ -351,7 +356,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4378,Heavy Dynamite,1400,350,0,64
 4379,Silver-plated Shotgun,11788,2357,2,0
 4380,Big Bronze Bomb,2000,500,0,64
-4381,Minor Recombobulator,2400,600,0,0
+4381,Minor Recombobulator,2400,600,0,524288
 4382,Bronze Framework,2400,600,0,0
 4383,Moonsight Rifle,15915,3183,2,0
 4384,Explosive Sheep,4000,1000,0,0
@@ -360,18 +365,18 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4387,Iron Strut,1600,400,0,0
 4388,Discombobulator Ray,4000,1000,0,0
 4389,Gyrochronatom,3000,750,0,0
-4390,Iron Grenade,2000,500,0,64
+4390,Iron Grenade,2000,125,0,64
 4391,Compact Harvest Reaper Kit,16000,4000,0,0
 4392,Advanced Target Dummy,10000,2500,0,0
 4393,Craftsman's Monocle,13162,2632,2,0
 4394,Big Iron Bomb,3000,750,0,64
 4395,Goblin Land Mine,6400,1600,0,0
-4396,Mechanical Dragonling,24000,6000,2,64
-4397,Gnomish Cloaking Device,20000,5000,2,0
+4396,Mechanical Dragonling,24000,6000,2,524352
+4397,Gnomish Cloaking Device,20000,5000,2,524288
 4398,Large Seaforium Charge,3600,900,0,64
 4399,Wooden Stock,200,50,0,0
 4400,Heavy Stock,2000,500,0,0
-4401,Mechanical Squirrel Box,400,100,3,0
+4401,Mechanical Squirrel Box,400,100,0,64
 4402,Small Flame Sac,1000,250,0,0
 4403,Portable Bronze Mortar,8000,2000,0,0
 4404,Silver Contact,100,25,0,0
@@ -388,8 +393,9 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 4592,Longjaw Mud Snapper,20,1,0,0
 4593,Bristle Whisker Catfish,500,4,0,0
 4594,Rockscale Cod,1000,6,0,0
-4596,Discolored Healing Potion,100,25,0,0
+4596,Minor Discolored Healing Potion,100,25,0,0
 4603,Raw Spotted Yellowtail,80,4,0,0
+4605,Red-speckled Mushroom,125,6,0,0
 4611,Blue Pearl,200,50,0,0
 4623,Lesser Stoneshield Potion,1500,375,0,0
 4625,Firebloom,1000,250,0,0
@@ -428,13 +434,11 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 5541,Iridescent Hammer,18469,3693,2,0
 5542,Pearl-clasped Cloak,1852,370,2,0
 5631,Rage Potion,120,30,0,0
-5632,Cowardly Flight Potion,340,85,0,0
 5633,Great Rage Potion,600,150,0,0
 5634,Free Action Potion,300,75,0,0
 5635,Sharp Claw,180,45,0,0
-5636,Delicate Feather,300,75,0,0
 5637,Large Fang,300,75,0,0
-5739,Barbaric Harness,13694,2738,0,0
+5739,Barbaric Harness,13694,2738,2,0
 5762,Red Linen Bag,1000,250,0,0
 5763,Red Woolen Bag,2800,700,0,0
 5764,Green Silk Pack,12000,3000,0,0
@@ -447,19 +451,19 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 5783,Murloc Scale Bracers,11581,2316,2,0
 5784,Slimy Murloc Scale,300,75,0,0
 5785,Thick Murloc Scale,2000,500,0,0
-5957,Handstitched Leather Vest,200,40,0,0
+5957,Handstitched Leather Vest,200,40,2,0
 5958,Fine Leather Pants,4145,829,2,0
 5961,Dark Leather Pants,5446,1089,2,0
 5962,Guardian Pants,13972,2794,2,0
 5963,Barbaric Leggings,15756,3151,2,0
 5964,Barbaric Shoulders,13049,2609,2,0
 5965,Guardian Cloak,12680,2536,2,0
-5966,Guardian Gloves,6873,1374,0,0
-5996,Elixir of Water Breathing,380,95,0,0
+5966,Guardian Gloves,6873,1374,2,0
+5996,Draught of Water Breathing,380,95,0,0
 5997,Elixir of Minor Defense,20,5,0,0
 6037,Truesilver Bar,5000,1250,0,0
 6038,Giant Clam Scorcho,1250,312,0,0
-6040,Golden Scale Bracers,8247,1649,0,0
+6040,Golden Scale Bracers,5260,1315,2,0
 6041,Steel Weapon Chain,6000,1500,0,64
 6042,Iron Shield Spike,1000,250,0,64
 6043,Iron Counterweight,2000,500,0,64
@@ -469,7 +473,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 6051,Holy Protection Potion,250,62,0,0
 6052,Nature Protection Potion,1200,300,0,0
 6149,Greater Mana Potion,480,120,0,0
-6214,Heavy Copper Maul,2978,595,0,0
+6214,Heavy Copper Maul,1864,466,2,0
 6217,Copper Rod,124,24,0,0
 6218,Runed Copper Rod,124,24,1,0
 6219,Arclight Spanner,721,144,0,0
@@ -492,7 +496,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 6317,Raw Loch Frenzy,40,2,0,0
 6338,Silver Rod,500,125,0,0
 6339,Runed Silver Rod,124,24,1,0
-6350,Rough Bronze Boots,1478,295,0,0
+6350,Rough Bronze Boots,1478,295,2,0
 6358,Oily Blackmouth,16,4,0,0
 6359,Firefin Snapper,20,5,0,0
 6361,Raw Rainbow Fin Albacore,40,2,0,0
@@ -500,7 +504,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 6370,Blackmouth Oil,40,10,0,0
 6371,Fire Oil,48,12,0,0
 6372,Swim Speed Potion,140,35,0,0
-6373,Elixir of Firepower,140,35,0,0
+6373,Elixir of Fire Power,140,35,0,0
 6384,Stylish Blue Shirt,1000,250,0,0
 6385,Stylish Green Shirt,1000,250,0,0
 6450,Silk Bandage,800,200,0,64
@@ -520,11 +524,11 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 6709,Moonglow Vest,2726,545,2,0
 6712,Practice Lock,50,12,0,0
 6714,Ez-Thro Dynamite,300,75,0,64
-6730,Ironforge Chain,2482,496,2,0
-6731,Ironforge Breastplate,4358,871,2,0
+6730,Ironforge Chain,1490,298,2,0
+6731,Ironforge Breastplate,3450,690,2,0
 6733,Ironforge Gauntlets,5726,1145,2,0
 6786,Simple Dress,298,59,0,0
-6787,White Woolen Dress,2331,466,0,0
+6787,White Woolen Dress,2331,466,2,0
 6795,White Swashbuckler's Shirt,2000,500,0,0
 6796,Red Swashbuckler's Shirt,3000,750,0,0
 6887,Spotted Yellowtail,2000,5,0,0
@@ -535,9 +539,9 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7027,Boots of Darkness,5625,1125,2,0
 7046,Azure Silk Pants,7473,1494,2,0
 7047,Hands of Darkness,4124,824,2,0
-7048,Azure Silk Hood,3725,745,0,0
+7048,Azure Silk Hood,3725,745,2,0
 7049,Truefaith Gloves,4570,914,2,0
-7050,Silk Headband,4995,999,0,0
+7050,Silk Headband,4995,999,2,0
 7051,Earthen Vest,13481,2696,2,0
 7052,Azure Silk Belt,7440,1488,2,0
 7053,Azure Silk Cloak,11201,2240,2,0
@@ -545,11 +549,11 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7055,Crimson Silk Belt,7519,1503,2,0
 7056,Crimson Silk Cloak,11574,2314,2,0
 7057,Green Silken Shoulders,11618,2323,2,0
-7058,Crimson Silk Vest,10262,2052,0,0
+7058,Crimson Silk Vest,10262,2052,2,0
 7059,Crimson Silk Shoulders,13905,2781,2,0
 7060,Azure Shoulders,13958,2791,2,0
 7061,Earthen Silk Belt,10087,2017,2,0
-7062,Crimson Silk Pantaloons,12150,2430,0,0
+7062,Crimson Silk Pantaloons,12150,2430,2,0
 7063,Crimson Silk Robe,23707,4741,2,0
 7064,Crimson Silk Gloves,12849,2569,2,0
 7065,Green Silk Armor,11990,2398,2,0
@@ -567,8 +571,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7080,Essence of Water,1600,400,0,0
 7081,Breath of Wind,1600,400,0,0
 7082,Essence of Air,1600,400,0,0
-7148,Goblin Jumper Cables,85,21,0,64
-7166,Copper Dagger,973,194,0,0
+7148,Goblin Jumper Cables,85,21,0,524352
+7166,Copper Dagger,973,194,2,0
 7189,Goblin Rocket Boots,23563,4712,2,0
 7191,Fused Wiring,0,0,0,0
 7276,Handstitched Leather Cloak,170,34,0,0
@@ -576,7 +580,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7278,Light Leather Quiver,100,25,0,0
 7279,Small Leather Ammo Pouch,100,25,0,0
 7280,Rugged Leather Pants,814,162,2,0
-7281,Light Leather Bracers,421,84,0,0
+7281,Light Leather Bracers,421,84,2,0
 7282,Light Leather Pants,2998,599,2,0
 7283,Black Whelp Cloak,2595,519,2,0
 7284,Red Whelp Gloves,2933,586,2,64
@@ -601,31 +605,31 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7391,Swift Boots,21266,4253,2,0
 7392,Green Whelp Scale,800,200,0,0
 7428,Shadowcat Hide,1000,250,0,0
-7506,Gnomish Universal Remote,2000,500,2,0
+7506,Gnomish Universal Remote,2000,500,2,524288
 7676,Thistle Tea,120,30,0,0
 7909,Aquamarine,4000,1000,0,0
 7910,Star Ruby,20000,5000,0,0
 7911,Truesilver Ore,2000,500,0,0
 7912,Solid Stone,400,100,0,0
 7913,Barbaric Iron Shoulders,12502,2500,2,0
-7914,Barbaric Iron Breastplate,16654,3330,0,0
+7914,Barbaric Iron Breastplate,16654,3330,2,0
 7915,Barbaric Iron Helm,16686,3337,2,0
 7916,Barbaric Iron Boots,18502,3700,2,0
 7917,Barbaric Iron Gloves,13557,2711,2,0
 7918,Heavy Mithril Shoulder,18508,3701,2,0
 7919,Heavy Mithril Gauntlet,12382,2476,2,0
-7920,Mithril Scale Pants,40265,8053,2,0
+7920,Mithril Plate Pants,40265,8053,2,0
 7921,Heavy Mithril Pants,26936,5387,2,0
-7922,Steel Plate Helm,11885,2377,0,0
-7924,Mithril Scale Bracers,20516,4103,2,0
-7925,Mithril Scale Gloves,22238,4447,2,0
+7922,Steel Plate Helm,7776,1944,2,0
+7924,Mithril Plate Bracers,20516,4103,2,0
+7925,Mithril Plate Gloves,22238,4447,2,0
 7926,Ornate Mithril Pants,29761,5952,2,0
 7927,Ornate Mithril Gloves,14935,2987,2,0
-7928,Ornate Mithril Shoulder,24286,4857,2,0
+7928,Ornate Mithril Shoulders,24286,4857,2,0
 7929,Orcish War Leggings,38698,7739,2,0
 7930,Heavy Mithril Breastplate,35228,7045,2,0
 7931,Mithril Coif,39778,7955,2,0
-7932,Mithril Scale Shoulders,43309,8661,2,0
+7932,Mithril Plate Shoulders,43309,8661,2,0
 7933,Heavy Mithril Boots,28847,5769,2,0
 7934,Heavy Mithril Helm,28952,5790,2,0
 7935,Ornate Mithril Breastplate,41842,8368,2,0
@@ -636,19 +640,19 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 7941,Heavy Mithril Axe,62601,12520,2,0
 7942,Blue Glittering Axe,73296,14659,2,0
 7943,Wicked Mithril Blade,79459,15891,2,0
-7944,Dazzling Mithril Rapier,100463,20092,2,0
+7944,Dazzling Mithril Rapier,58684,14671,2,0
 7945,Big Black Mace,86455,17291,2,0
-7946,Runed Mithril Hammer,108304,21660,2,0
+7946,Runed Mithril Hammer,57840,14460,2,0
 7947,Ebon Shiv,124460,24892,2,0
 7954,The Shatterer,115799,23159,2,0
-7955,Copper Claymore,1208,241,0,0
-7956,Bronze Warhammer,9722,1944,0,0
-7957,Bronze Greatsword,11028,2205,0,0
-7958,Bronze Battle Axe,12178,2435,0,0
+7955,Copper Claymore,1208,241,2,0
+7956,Bronze Warhammer,6176,1544,2,0
+7957,Bronze Greatsword,11028,2205,2,0
+7958,Bronze Battle Axe,12178,2435,2,0
 7959,Blight,169289,33857,2,0
 7960,Truesilver Champion,192743,38548,2,0
 7961,Phantom Blade,127541,25508,2,0
-7963,Steel Breastplate,32440,6488,2,0
+7963,Steel Breastplate,22460,5615,2,0
 7964,Solid Sharpening Stone,160,40,0,64
 7965,Solid Weightstone,160,40,0,64
 7966,Solid Grinding Stone,800,200,0,0
@@ -675,8 +679,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 8172,Cured Thick Hide,2000,500,0,0
 8173,Thick Armor Kit,4000,1000,0,64
 8174,Comfortable Leather Hat,20657,4131,2,0
-8175,Nightscape Tunic,29857,5971,2,0
-8176,Nightscape Headband,22475,4495,2,0
+8175,Nightscape Tunic,19405,3881,2,0
+8176,Nightscape Headband,14610,2922,2,0
 8185,Turtle Scale Leggings,54764,10952,2,0
 8187,Turtle Scale Gloves,17387,3477,2,0
 8189,Turtle Scale Breastplate,37838,7567,2,0
@@ -717,7 +721,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 8368,Thick Wolfhide,4000,1000,0,0
 8544,Mageweave Bandage,1600,400,0,64
 8545,Heavy Mageweave Bandage,2400,600,0,64
-8827,Elixir of Water Walking,500,125,0,0
+8766,Morning Glory Dew,4000,200,0,0
+8827,Draught of Water Walking,500,125,0,0
 8831,Purple Lotus,1200,300,0,0
 8836,Arthas' Tears,380,95,0,0
 8838,Sungrass,240,60,0,0
@@ -726,8 +731,10 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 8846,Gromsblood,1000,250,0,0
 8925,Crystal Vial,2500,125,0,0
 8949,Elixir of Agility,800,200,0,0
-8951,Elixir of Greater Defense,800,200,0,0
+8951,Elixir of Defense,800,200,0,0
 8956,Oil of Immolation,800,200,0,0
+8957,Spinefin Halibut,4000,200,0,0
+8959,Raw Spinefin Halibut,3200,160,0,0
 9030,Restorative Potion,800,200,0,0
 9036,Magic Resistance Potion,80,20,0,0
 9060,Inlaid Mithril Cylinder,4000,1000,0,0
@@ -735,16 +742,16 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 9088,Gift of Arthas,1000,250,0,0
 9144,Wildvine Potion,1000,250,0,0
 9149,Philosopher's Stone,1000,250,1,0
-9154,Elixir of Detect Undead,1200,300,0,0
+9154,Draught of Detect Undead,1200,300,0,0
 9155,Arcane Elixir,1600,400,0,0
 9172,Invisibility Potion,2000,500,0,0
 9179,Elixir of Greater Intellect,4000,1000,0,0
 9187,Elixir of Greater Agility,2400,600,0,0
-9197,Elixir of Dream Vision,2400,600,0,64
-9206,Elixir of Giants,2800,700,0,0
+9197,Draught of Dream Vision,2400,600,0,64
+9206,Elixir of Greater Strength,2800,700,0,0
 9210,Ghost Dye,3000,750,0,0
-9224,Elixir of Demonslaying,2800,700,0,0
-9233,Elixir of Detect Demon,2000,500,0,0
+9224,Potion of Demon Slaying,2800,700,0,0
+9233,Draught of Detect Demon,2000,500,0,0
 9260,Volatile Rum,1600,400,0,0
 9262,Black Vitriol,4000,1000,0,0
 9264,Elixir of Shadow Power,140,35,0,0
@@ -759,7 +766,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 10003,Black Mageweave Gloves,14296,2859,2,0
 10004,Shadoweave Robe,28694,5738,2,0
 10007,Red Mageweave Vest,28999,5799,2,0
-10008,White Bandit Mask,21826,4365,2,0
+10008,White Bandit Mask,13968,3492,2,0
 10009,Red Mageweave Pants,26424,5284,2,0
 10010,Stormcloth Pants,28648,5729,2,0
 10011,Stormcloth Gloves,14377,2875,2,0
@@ -789,7 +796,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 10044,Cindercloth Boots,33827,6765,2,0
 10045,Simple Linen Pants,117,23,0,0
 10046,Simple Linen Boots,161,32,0,0
-10047,Simple Kilt,822,164,0,0
+10047,Simple Kilt,822,164,2,0
 10048,Colorful Kilt,4678,935,2,0
 10050,Mageweave Bag,10000,2500,0,0
 10051,Red Mageweave Bag,10000,2500,0,0
@@ -798,11 +805,13 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 10054,Lavender Mageweave Shirt,12000,3000,0,0
 10055,Pink Mageweave Shirt,12000,3000,0,0
 10056,Orange Mageweave Shirt,6000,1500,0,0
+10284,Simple Flour,200,50,0,0
 10285,Shadow Silk,4000,1000,0,0
 10286,Heart of the Wild,1600,400,0,0
 10290,Pink Dye,2500,625,0,0
-10421,Rough Copper Vest,161,32,0,0
-10423,Silvered Bronze Leggings,14211,2842,2,0
+10308,Scroll of Intellect IV,600,112,0,0
+10421,Rough Copper Vest,161,32,2,0
+10423,Silvered Bronze Leggings,9464,2366,2,0
 10498,Gyromatic Micro-Adjustor,81,16,0,0
 10499,Bright-Eye Goggles,10526,2105,2,0
 10500,Fire Goggles,17394,3478,2,0
@@ -829,77 +838,72 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 10560,Unstable Trigger,4000,1000,0,0
 10561,Mithril Casing,4000,1000,0,0
 10562,Hi-Explosive Bomb,3000,750,0,64
-10576,Mithril Mechanical Dragonling,24000,6000,2,64
-10577,Goblin Mortar,8000,2000,2,0
+10576,Mithril Mechanical Dragonling,24000,6000,2,524352
+10577,Goblin Mortar,8000,2000,2,524288
 10579,Explosive Arrow,300,0,0,0
-10580,"Goblin ""Boom"" Box",3000,750,0,0
-10585,Goblin Radio,3000,750,0,0
 10586,The Big One,3000,750,0,64
-10587,Goblin Bomb Dispenser,6000,1500,1,0
+10587,Goblin Bomb Dispenser,6000,1500,1,524288
 10588,Goblin Rocket Helmet,29171,5834,2,0
-10592,Catseye Elixir,600,150,0,0
+10592,Catseye Draught,600,150,0,0
 10620,Thorium Ore,1000,250,0,0
 10644,Recipe: Goblin Rocket Fuel,2000,500,0,64
-10645,Gnomish Death Ray,3000,750,1,0
+10645,Gnomish Death Ray,3000,750,1,524288
 10646,Goblin Sapper Charge,2000,500,0,0
 10647,Engineer's Ink,2000,500,0,0
 10648,Blank Parchment,500,125,0,0
 10713,Plans: Inlaid Mithril Cylinder,2000,500,0,64
-10716,Gnomish Shrink Ray,3000,750,2,0
+10716,Gnomish Shrink Ray,3000,750,2,524288
 10719,Mobile Alarm,6000,1500,0,0
-10720,Gnomish Net-o-Matic Projector,3000,750,2,0
+10720,Gnomish Net-o-Matic Projector,3000,750,2,524288
 10721,Gnomish Harm Prevention Belt,16588,3317,2,0
-10723,Gnomish Ham Radio,3000,750,0,0
 10724,Gnomish Rocket Boots,23485,4697,2,0
-10725,Gnomish Battle Chicken,6000,1500,1,64
+10725,Gnomish Battle Chicken,6000,1500,1,524352
 10726,Gnomish Mind Control Cap,27603,5520,2,0
-10727,Goblin Dragon Gun,8000,2000,1,0
-10841,Goldthorn Tea,340,85,0,0
-10938,Lesser Magic Essence,800,0,0,1024
-10939,Greater Magic Essence,2400,0,0,64
-10940,Strange Dust,800,0,0,0
-10978,Small Glimmering Shard,4000,0,0,0
-10998,Lesser Astral Essence,3000,0,0,1024
+10727,Goblin Dragon Gun,8000,2000,1,524288
+10841,Goldthorn Tea,340,85,0,64
+10938,Lesser Magic Essence,800,1,0,1024
+10939,Greater Magic Essence,1,1,0,64
+10940,Strange Dust,800,1,0,0
+10978,Small Glimmering Shard,1,1,0,0
+10998,Lesser Astral Essence,1,1,0,1024
 11040,Morrowgrain,4,1,0,0
-11082,Greater Astral Essence,9000,0,0,0
-11083,Soul Dust,2400,0,0,0
-11084,Large Glimmering Shard,6000,0,0,0
+11082,Greater Astral Essence,1,1,0,0
+11083,Soul Dust,1,1,0,0
+11084,Large Glimmering Shard,1,1,0,0
 11128,Golden Rod,2000,500,0,0
 11130,Runed Golden Rod,2000,500,1,0
-11134,Lesser Mystic Essence,10000,0,0,1024
-11135,Greater Mystic Essence,30000,0,0,1024
-11137,Vision Dust,4000,0,0,0
-11138,Small Glowing Shard,8000,0,0,0
-11139,Large Glowing Shard,12000,0,0,0
+11134,Lesser Mystic Essence,1,1,0,1024
+11135,Greater Mystic Essence,1,1,0,1024
+11137,Vision Dust,1,1,0,0
+11138,Small Glowing Shard,1,1,0,0
+11139,Large Glowing Shard,1,1,0,0
 11144,Truesilver Rod,4000,1000,0,0
 11145,Runed Truesilver Rod,5000,1250,1,0
-11174,Lesser Nether Essence,20000,0,0,1024
-11175,Greater Nether Essence,60000,0,0,1024
-11176,Dream Dust,8000,0,0,0
-11177,Small Radiant Shard,24000,0,0,0
-11178,Large Radiant Shard,36000,0,0,0
+11174,Lesser Nether Essence,1,1,0,1024
+11175,Greater Nether Essence,1,1,0,1024
+11176,Dream Dust,1,1,0,0
+11177,Small Radiant Shard,1,1,0,0
+11178,Large Radiant Shard,1,1,0,0
 11184,Blue Power Crystal,0,0,0,2048
 11185,Green Power Crystal,0,0,0,2048
 11186,Red Power Crystal,0,0,0,2048
 11188,Yellow Power Crystal,0,0,0,2048
-11287,Lesser Magic Wand,2544,508,2,32768
-11288,Greater Magic Wand,7675,1535,2,32768
-11289,Lesser Mystic Wand,17905,3581,2,32768
-11290,Greater Mystic Wand,26316,5263,2,32768
+11287,Lesser Magic Wand,550,110,2,32768
+11288,Greater Magic Wand,10000,200,2,32768
+11289,Lesser Mystic Wand,17905,450,2,32768
 11291,Star Wood,4500,1125,0,0
 11370,Dark Iron Ore,2000,500,0,0
 11371,Dark Iron Bar,2400,600,0,0
 11382,Blood of the Mountain,3000,750,0,0
 11590,Mechanical Repair Kit,1000,250,0,64
 11604,Dark Iron Plate,97143,19428,1,0
-11605,Dark Iron Shoulders,53880,10776,2,0
-11606,Dark Iron Mail,96279,19255,2,0
-11607,Dark Iron Sunderer,256125,51225,2,0
-11608,Dark Iron Pulverizer,228803,45760,2,0
+11605,Dark Iron Shoulders,43104,10776,2,0
+11606,Dark Iron Mail,77020,19255,2,0
+11607,Dark Iron Sunderer,204900,51225,2,0
+11608,Dark Iron Pulverizer,183040,45760,2,0
 11754,Black Diamond,0,0,0,0
-11811,Smoking Heart of the Mountain,6000,1500,1,0
-11825,Pet Bombling,10000,2500,1,0
-11826,Lil' Smoky,10000,2500,1,0
+11825,Pet Bombling,10000,2500,0,64
+11826,Lil' Smoky,10000,2500,0,64
 12037,Mystery Meat,350,87,0,0
 12184,Raptor Flesh,350,87,0,0
 12190,Dreamless Sleep Potion,1000,250,0,64
@@ -921,8 +925,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 12218,Monster Omelet,1200,300,0,0
 12223,Meaty Bat Wing,16,4,0,0
 12224,Crispy Bat Wing,40,10,0,0
-12259,Glinting Steel Dagger,40363,8072,2,0
-12260,Searing Golden Blade,51977,10395,2,0
+12259,Glinting Steel Dagger,32288,8072,2,0
+12260,Searing Golden Blade,32660,8165,2,0
 12359,Thorium Bar,2400,600,0,0
 12360,Arcanite Bar,20000,5000,0,0
 12361,Blue Sapphire,28000,7000,0,0
@@ -960,7 +964,6 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 12620,Enchanted Thorium Helm,86225,17245,2,0
 12624,Wildthorn Mail,103212,20642,2,0
 12625,Dawnbringer Shoulders,65402,13080,2,0
-12628,Demon Forged Breastplate,83203,16640,2,0
 12631,Fiery Plate Gauntlets,44598,8919,2,0
 12632,Storm Gauntlets,70498,14099,2,0
 12633,Whitesoul Helm,74299,14859,2,0
@@ -975,7 +978,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 12662,Demonic Rune,2400,600,1,0
 12735,Frayed Abomination Stitching,0,0,1,0
 12753,Skin of Shadow,0,0,1,0
-12764,Thorium Greatsword,168107,33621,2,0
+12764,Thorium Greatsword,117725,23534,2,0
 12769,Bleakwood Hew,230772,46154,2,0
 12772,Inlaid Thorium Hammer,194357,38871,2,0
 12773,Ornate Thorium Handaxe,165399,33079,1,0
@@ -983,18 +986,17 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 12775,Huge Thorium Battleaxe,199746,39949,2,0
 12776,Enchanted Battlehammer,240624,48124,2,0
 12777,Blazing Rapier,193242,38648,2,0
-12779,Rune Edge,176691,35338,1,0
-12781,Serenity,213605,42721,2,0
+12781,Serenity,213605,42721,2,524288
 12782,Corruption,284042,56808,1,0
-12783,Heartseeker,291079,58215,2,0
+12783,Heartseeker,291079,58215,2,524288
 12784,Arcanite Reaper,365181,73036,2,0
 12790,Arcanite Champion,373098,74619,2,0
 12792,Volcanic Hammer,196279,39255,2,0
 12794,Masterwork Stormhammer,281520,56304,2,0
 12795,Blood Talon,244108,48821,1,0
 12796,Hammer of the Titans,354564,70912,2,0
-12797,Frostguard,284716,56943,2,0
-12798,Annihilator,285752,57150,2,0
+12797,Frostguard,284716,56943,2,524288
+12798,Annihilator,285752,57150,2,524288
 12799,Large Opal,28000,7000,0,0
 12800,Azerothian Diamond,40000,10000,0,0
 12802,Darkspear,313125,62625,2,0
@@ -1011,7 +1013,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 13442,Mighty Rage Potion,2000,500,0,0
 13443,Superior Mana Potion,1600,400,0,0
 13444,Major Mana Potion,6000,1500,0,0
-13445,Elixir of Superior Defense,2000,500,0,0
+13445,Elixir of Greater Defense,2000,500,0,0
 13446,Major Healing Potion,4000,1000,0,0
 13447,Elixir of the Sages,5000,1250,0,0
 13452,Elixir of the Mongoose,5000,1250,0,0
@@ -1031,14 +1033,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 13466,Plaguebloom,1000,250,0,0
 13467,Icecap,1000,250,0,0
 13468,Black Lotus,4000,1000,0,0
-13503,Alchemists' Stone,100000,25000,1,0
+13503,Alchemist's Stone,100000,25000,1,524288
 13506,Flask of Petrification,20000,5000,0,0
 13510,Flask of the Titans,20000,5000,0,0
 13511,Flask of Distilled Wisdom,20000,5000,0,0
 13512,Flask of Supreme Power,20000,5000,0,0
 13513,Flask of Chromatic Resistance,20000,5000,0,0
 13754,Raw Glossy Mightfish,120,6,0,0
-13755,Winter Squid,140,7,0,0
+13755,Raw Winter Squid,140,7,0,0
 13756,Raw Summer Bass,180,9,0,0
 13758,Raw Redgill,80,4,0,0
 13759,Raw Nightfin Snapper,200,10,0,0
@@ -1059,6 +1061,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 13871,Frostweave Pants,67183,13436,2,0
 13888,Darkclaw Lobster,240,12,0,0
 13889,Raw Whitescale Salmon,1000,5,0,0
+13890,Raw Plated Armorfish,1400,70,0,0
 13893,Large Raw Mightfish,60,15,0,0
 13926,Golden Pearl,40000,10000,0,0
 13927,Cooked Glossy Mightfish,32,8,0,0
@@ -1109,8 +1112,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 14256,Felcloth,8000,2000,0,0
 14341,Rune Thread,5000,1250,0,0
 14342,Mooncloth,16000,4000,0,0
-14343,Small Brilliant Shard,36000,0,0,0
-14344,Large Brilliant Shard,36000,0,0,0
+14343,Small Brilliant Shard,1,1,0,0
+14344,Large Brilliant Shard,1,1,0,0
 14529,Runecloth Bandage,2000,500,0,64
 14530,Heavy Runecloth Bandage,4000,1000,0,64
 15045,Green Dragonscale Breastplate,99692,19938,2,0
@@ -1121,8 +1124,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 15050,Black Dragonscale Breastplate,130357,26071,2,0
 15051,Black Dragonscale Shoulders,108683,21736,2,0
 15052,Black Dragonscale Leggings,159667,31933,2,0
-15053,Volcanic Breastplate,86377,17275,2,0
-15054,Volcanic Leggings,72799,14559,2,0
+15053,Volcanic Breastplate,38005,9501,2,0
+15054,Volcanic Leggings,32029,8007,2,0
 15055,Volcanic Shoulders,80097,16019,2,0
 15056,Stormshroud Armor,104834,20966,2,0
 15057,Stormshroud Pants,93642,18728,2,0
@@ -1190,7 +1193,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 15993,Thorium Grenade,6000,1500,0,64
 15994,Thorium Widget,10000,2500,0,0
 15995,Thorium Rifle,98697,19739,2,0
-15996,Lifelike Mechanical Toad,10000,2500,3,0
+15996,Lifelike Mechanical Toad,10000,2500,0,64
 15997,Thorium Shells,4000,10,0,0
 15999,Spellpower Goggles Xtreme Plus,45014,9002,2,0
 16000,Thorium Tube,15000,3750,0,0
@@ -1200,12 +1203,12 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 16007,Flawless Arcanite Rifle,203125,40625,2,0
 16008,Master Engineer's Goggles,58696,11739,2,0
 16009,Voice Amplification Modulator,23720,5930,2,0
-16022,Arcanite Dragonling,160000,40000,2,64
+16022,Arcanite Dragonling,160000,40000,2,524352
 16023,Masterwork Target Dummy,40000,10000,0,0
 16040,Arcane Bomb,16000,4000,0,64
-16202,Lesser Eternal Essence,40000,0,0,1024
-16203,Greater Eternal Essence,120000,0,0,1024
-16204,Illusion Dust,12000,0,0,0
+16202,Lesser Eternal Essence,1,1,0,1024
+16203,Greater Eternal Essence,1,1,0,1024
+16204,Illusion Dust,1,1,0,0
 16206,Arcanite Rod,4000,1000,0,0
 16207,Runed Arcanite Rod,5000,1250,1,0
 16583,Demonic Figurine,10000,2500,0,0
@@ -1226,6 +1229,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 17016,Dark Iron Destroyer,319868,63973,2,0
 17034,Maple Seed,200,50,0,0
 17035,Stranglethorn Seed,400,100,0,0
+17056,Light Feather,30,7,0,0
 17193,Sulfuron Hammer,611555,122311,2,0
 17194,Holiday Spices,10,0,0,0
 17196,Holiday Spirits,50,12,0,0
@@ -1234,14 +1238,13 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 17202,Snowball,10,0,0,64
 17203,Sulfuron Ingot,400000,100000,0,0
 17222,Spider Sausage,1200,300,0,0
-17704,Edge of Winter,45890,9178,2,0
+17704,Edge of Winter,45890,9178,2,524288
 17708,Elixir of Frost Power,140,35,0,0
-17716,SnowMaster 9000,30000,7500,0,1088
+17716,Snowmaster 9000,30000,7500,0,1088
 17721,Gloves of the Greatfather,11340,2268,2,0
 17723,Green Holiday Shirt,3000,750,0,0
-17771,Elementium Bar,400000,100000,0,0
+17771,Elementium Bar,400000,100000,0,32
 17967,Refined Scale of Onyxia,20000,5000,0,0
-17968,Charged Scale of Onyxia,20000,5000,0,0
 18045,Tender Wolf Steak,1200,300,0,0
 18168,Force Reactive Disk,282082,56416,2,0
 18232,Field Repair Bot 74A,40000,10000,0,0
@@ -1257,7 +1260,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 18263,Flarecore Wraps,84557,16911,2,0
 18282,Core Marksman Rifle,331739,66347,2,0
 18283,Biznicks 247x128 Accurascope,100000,25000,0,64
-18294,Elixir of Greater Water Breathing,1000,250,0,0
+18294,Draught of Greater Water Breathing,1000,250,0,0
 18405,Belt of the Archmage,73720,14744,2,0
 18407,Felcloth Gloves,55696,11139,2,0
 18408,Inferno Gloves,55893,11178,2,0
@@ -1273,14 +1276,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 18512,Larval Acid,16000,4000,0,0
 18562,Elementium Ore,400000,100000,0,0
 18567,Elemental Flux,150000,37500,0,0
-18587,Goblin Jumper Cables XL,8000,2000,0,64
+18587,Goblin Jumper Cables XL,8000,2000,0,524352
 18588,Ez-Thro Dynamite II,800,200,0,64
 18594,Powerful Seaforium Charge,12000,3000,0,64
 18631,Truesilver Transformer,12000,3000,0,0
-18634,Gyrofreeze Ice Reflector,50000,12500,2,0
-18637,Major Recombobulator,2400,600,0,0
-18638,Hyper-Radiant Flame Reflector,50000,12500,2,0
-18639,Ultra-Flash Shadow Reflector,50000,12500,2,0
+18634,Gyrofreeze Ice Reflector,50000,12500,2,524288
+18637,Major Recombobulator,2400,600,0,524288
+18638,Hyper-Radiant Flame Reflector,50000,12500,2,524288
+18639,Ultra-Flash Shadow Reflector,50000,12500,2,524288
 18641,Dense Dynamite,2000,500,0,64
 18645,Gnomish Alarm-O-Bot,6000,1500,0,0
 18660,World Enlarger,30000,7500,0,1088
@@ -1339,8 +1342,8 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 19998,Bloodvine Lens,116058,23211,2,0
 19999,Bloodvine Goggles,93198,18639,2,0
 20002,Greater Dreamless Sleep Potion,4000,1000,0,64
-20004,Major Troll's Blood Potion,4000,1000,0,0
-20007,Mageblood Potion,4000,1000,0,0
+20004,Major Troll's Blood Elixir,4000,1000,0,0
+20007,Mageblood Elixir,4000,1000,0,0
 20008,Living Action Potion,2400,600,0,0
 20039,Dark Iron Boots,158548,31709,2,0
 20074,Heavy Crocolisk Stew,1200,300,0,0
@@ -1367,14 +1370,14 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 20550,Darkrune Breastplate,115257,23051,2,0
 20551,Darkrune Helm,86762,17352,2,0
 20575,Black Whelp Tunic,3719,743,2,0
-20725,Nexus Crystal,60000,0,0,0
-20750,Wizard Oil,4000,1000,0,64
-20744,Minor Wizard Oil,2000,500,0,64
-20745,Minor Mana Oil,4000,1000,0,64
+20725,Nexus Crystal,1,1,0,0
+20744,Minor Wizard Oil,2000,100,0,64
+20745,Minor Mana Oil,2500,500,0,64
 20746,Lesser Wizard Oil,4000,1000,0,64
 20747,Lesser Mana Oil,4000,1000,0,64
 20748,Brilliant Mana Oil,4000,1000,0,64
 20749,Brilliant Wizard Oil,4000,1000,0,64
+20750,Wizard Oil,4000,1000,0,64
 20867,Onyx Idol,0,0,0,32832
 20868,Lambent Idol,0,0,0,32832
 20870,Jasper Idol,0,0,0,32832
@@ -1396,27 +1399,39 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 21153,Raw Greater Sagefish,500,125,0,0
 21154,Festival Dress,7,1,0,0
 21217,Sagefish Delight,500,125,0,0
-21277,Tranquil Mechanical Yeti,5000,1250,3,0
+21277,Tranquil Mechanical Yeti,5000,1250,0,64
 21278,Stormshroud Gloves,66062,13212,2,0
 21340,Soul Pouch,20000,5000,2,0
 21341,Felcloth Bag,80000,20000,2,0
 21342,Core Felcloth Bag,320000,80000,2,0
 21542,Festival Suit,7,1,0,0
-21546,Elixir of Greater Firepower,140,35,0,0
+21546,Elixir of Holy Power,140,35,0,0
 21557,Small Red Rocket,25,6,0,64
 21558,Small Blue Rocket,25,6,0,64
 21559,Small Green Rocket,25,6,0,64
+21560,Small Purple Rocket,10,2,0,64
+21561,Small White Rocket,25,6,0,64
+21562,Small Yellow Rocket,25,6,0,64
 21569,Firework Launcher,0,0,0,64
 21570,Cluster Launcher,0,0,0,64
 21571,Blue Rocket Cluster,100,25,0,64
 21574,Green Rocket Cluster,100,25,0,64
+21575,Purple Rocket Cluster,100,25,0,64
 21576,Red Rocket Cluster,100,25,0,64
+21577,White Rocket Cluster,100,25,0,64
+21578,Yellow Rocket Cluster,100,25,0,64
 21589,Large Blue Rocket,50,12,0,64
 21590,Large Green Rocket,50,12,0,64
+21591,Large Purple Rocket,50,12,0,64
 21592,Large Red Rocket,50,12,0,64
+21593,Large White Rocket,50,12,0,64
+21595,Large Yellow Rocket,50,12,0,64
 21714,Large Blue Rocket Cluster,200,50,0,64
 21716,Large Green Rocket Cluster,200,50,0,64
+21717,Large Purple Rocket Cluster,200,50,0,64
 21718,Large Red Rocket Cluster,200,50,0,64
+21719,Large White Rocket Cluster,200,50,0,64
+21720,Large Yellow Rocket Cluster,200,50,0,64
 22191,Obsidian Mail Tunic,365643,73128,2,0
 22194,Black Grasp of the Destroyer,167607,33521,2,0
 22195,Light Obsidian Belt,114426,22885,2,0
@@ -1431,7 +1446,7 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 22251,Cenarion Herb Bag,40000,10000,2,0
 22252,Satchel of Cenarius,120000,30000,2,0
 22383,Sageblade,421458,84291,2,0
-22384,Persuader,402771,80554,2,0
+22384,Persuader,402771,80554,2,524288
 22385,Titanic Leggings,126384,25276,2,0
 22652,Glacial Vest,345858,69171,2,0
 22654,Glacial Gloves,174231,34846,2,0
@@ -1455,305 +1470,891 @@ ID,Display_lang,BuyPrice,SellPrice,Bonding,Flags_0
 22759,Bramblewood Helm,145950,29190,2,0
 22760,Bramblewood Boots,146512,29302,2,0
 22761,Bramblewood Belt,98039,19607,2,0
-22762,Ironvine Breastplate,157462,31492,2,0
-22763,Ironvine Gloves,79031,15806,2,0
-22764,Ironvine Belt,79322,15864,2,0
-23567,[PH] Silithus PvP Dust [DEP],0,0,0,0
-23683,Crystal Flake Throat Lozenge,3000,750,0,0
+23567,DEPRECATED ITEM,0,0,0,0
 23684,Crystal Infused Bandage,6000,1500,0,64
+34085,Red Winter Clothes,37,7,2,0
+34086,Winter Boots,9,1,2,0
+34087,Green Winter Clothes,38,7,2,0
 210147,Shredder Autosalvage Unit,0,0,0,65600
 210708,Elixir of Coalesced Regret,160,40,0,0
-210773,Mantle of the Second War,4000,3496,2,65536
-210781,Phoenix Bindings,4000,2481,2,65536
-210794,Shifting Silver Breastplate,14677,2935,1,0
-210795,Extraplanar Spidersilk Boots,4897,979,1,0
-211422,Shard of the Void,0,0,1,0
-211423,Void-Touched Leather Gloves,5520,1315,1,0
+210781,Phoenix Bindings,2976,744,2,65536
 211427,Soul Vessel,0,0,0,65536
-211502,Void-Touched Leather Gauntlets,5520,1315,1,0
 211845,Blackfathom Sharpening Stone,500,125,0,64
-211848,Blackfathom Mana Oil,400,100,0,64
 213369,Faintly Glowing Leather,3500,280,0,0
 213370,Irradiated Leather Scraps,0,0,1,0
 213371,Crate of Tainted Gniodine Solution,0,0,1,0
-213372,Insulating Gniodine,0,0,0,0
 213373,Reflective Scrapmetal,0,0,1,0
 213376,Low-Background Truesilver Plates,0,0,0,0
 213378,Unstable Microfilament,0,0,1,0
 213379,Hyperconductive Arcano-Filament,3500,280,0,0
 213381,Pile of Tarnished Gears,0,0,1,0
 213383,Polished Truesilver Gears,0,0,0,0
-213390,Whirling Truesilver Gearwall,84868,16974,1,0
-215111,Gneuro-Linked Arcano-Filament Monocle,39331,7866,1,0
-215114,Glowing Hyperconductive Scale Coif,56874,11375,1,0
-215115,Hyperconductive Goldwrap,26521,5304,1,0
 215365,Invoker's Mantle,6855,1371,2,0
-215162,Mildly Irradiated Rejuvenation Potion,480,120,0,0
-215166,Glowing Gneuro-Linked Cowl,50045,10009,1,0
 215366,Invoker's Cord,4323,864,2,0
-215381,Gneuro-Conductive Channeler's Hood,50138,10028,1,0
-215382,Rad-Resistant Scale Hood,59269,11852,1,0
 215430,Gnomeregan Fallout,1000,250,0,0
-217245,Crimson Silk Robe,23707,4741,2,0
-217246,Black Mageweave Vest,24076,4815,2,0
-217247,Black Mageweave Leggings,24164,4832,2,0
-217248,Earthen Silk Belt,10087,2017,2,0
-217250,Crimson Silk Shoulders,13905,2781,2,0
-217252,Long Silken Cloak,12482,2496,2,0
-217253,Boots of the Enchanter,11362,2272,2,0
-217255,Crimson Silk Belt,7519,1503,2,0
-217256,Earthen Vest,13481,2696,2,0
-217257,Enchanter's Cowl,9053,1810,2,0
-217259,Big Voodoo Mask,26754,5350,2,0
-217261,Big Voodoo Robe,36378,7275,2,0
-217263,Guardian Leather Bracers,12796,2559,2,0
-217265,Guardian Belt,7963,1592,2,0
-217267,Guardian Pants,13972,2794,2,0
-217268,Turtle Scale Breastplate,37838,7567,2,0
 217270,Turtle Scale Gloves,17387,3477,2,0
 217273,Golden Scale Gauntlets,18446,3689,2,0
-217275,Golden Scale Boots,24887,4977,2,0
-217277,Golden Scale Cuirass,32794,6558,2,0
-217279,Golden Scale Coif,22027,4405,2,0
-217281,Moonsteel Broadsword,50768,10153,2,0
-217283,Golden Scale Shoulders,15534,3106,2,0
-217285,Golden Scale Leggings,19413,3882,2,0
-217287,Greater Mystic Wand,26316,5263,2,32768
+217287,Greater Mystic Wand,26316,600,2,32768
 217308,Enchanted Sigil: Innovation,0,0,1,64
 217398,Lesser Arcane Elixir,1600,400,0,32768
-220688,Inert Mantle of Nightmares,100000,0,1,0
-220689,Void-Powered Vambraces,0,0,1,64
-220738,Shoulderplates of Dread,134040,26808,1,0
-220739,Baleful Pauldrons,131962,26392,1,0
-220740,Fearmonger's Shoulderguards,126007,25201,1,0
-220741,Screaming Chain Pauldrons,118385,23677,1,0
-220742,Shrieking Spaulders,110326,22065,1,0
-220743,Cacophonous Chain Shoulderguards,108796,21759,1,0
-220744,Wailing Chain Mantle,111478,22296,1,0
-220745,Membrane of Dark Neurosis,91414,18283,1,0
-220747,Paranoia Mantle,91481,18296,1,0
-220748,Shoulderpads of Obsession,92525,18505,1,0
-220749,Mantle of Insanity,78816,15763,1,0
-220750,Fractured Mind Pauldrons,77399,15480,1,0
-220751,Shoulderpads of the Deranged,30248,6050,1,0
+220606,Idol of the Dream,59249,11850,1,0
 220792,Scroll of Spatial Mending,600,150,0,64
-221021,Nightmare Seed,0,0,0,0
-221024,Flask of Everlasting Nightmares,20000,5000,1,0
-221025,Void-Powered Invoker's Vambraces,0,0,1,64
-221026,Void-Powered Slayer's Vambraces,0,0,1,64
-221027,Void-Powered Protector's Vambraces,0,0,1,64
-221028,Enchanted Sigil: Living Dreams,0,0,1,64
-221312,Flask of Atal'ai Mojo,0,0,0,0
-221313,Flask of Nightmarish Mojo,0,0,0,0
-222952,Flask of Restless Dreams,20000,5000,1,0
-227684,Sulfuron Hammer,611555,122311,2,0
-227813,Drinkable Stratholme Holy Water,0,0,0,0
 227844,Leather-Reinforced Runecloth Bag,200000,40000,0,0
-227845,Refined Arcanite Reaper,659539,131908,2,0
-227847,Devilcore Leggings,214177,42835,2,0
-227848,Devilcore Gauntlets,111177,22235,2,0
-227849,Fiery Core Sharpshooter Rifle,417884,83577,2,0
-227850,Sageblade of the Archmagus,557178,111436,2,4096
-227851,Hardened Black Dragonscale Breastplate,193483,38697,2,0
-227852,Hardened Black Dragonscale Leggings,186093,37219,2,0
-227853,Hardened Black Dragonscale Shoulders,184031,36806,2,0
-227854,Mastercrafted Shifting Cloak,104855,20971,2,0
-227857,Desecration,374323,74864,1,0
-227860,Incandescent Mooncloth Vest,115476,23095,2,0
-227861,Incandescent Mooncloth Robe,116628,23326,2,0
-227863,Incandescent Mooncloth Circlet,83469,16693,2,0
-227864,Incandescent Mooncloth Leggings,90567,18113,2,0
-227865,Fiery Plate Gauntlets of the Hidden Technique,112091,22418,2,0
-227866,Masterwork Volcanic Shoulders,112412,22482,2,0
-227867,Masterwork Volcanic Leggings,126954,25391,2,0
-227868,Masterwork Volcanic Breastplate,161236,32247,2,0
-227869,Brilliant Chromatic Cloak,115033,23006,2,0
-227870,Tempest Gauntlets,70498,14099,2,0
-227871,Tempered Dark Iron Plate,225730,45146,1,0
-227872,Warcrest of the Great Chief,121428,24285,2,0
-227873,Honed Blue Dragonscale Shoulders,102716,20543,2,0
-227874,Honed Blue Dragonscale Leggings,155418,31083,2,4096
-227875,Honed Blue Dragonscale Breastplate,122046,24409,2,0
-227876,Invincible Mail,259145,51829,2,0
-227877,Living Green Dragonscale Leggings,112411,22482,2,4096
-227878,Living Green Dragonscale Gauntlets,62954,12590,2,4096
-227879,Living Green Dragonscale Breastplate,99692,19938,2,0
-227880,Finely-Enchanted Battlehammer,240624,48124,2,0
-227881,Tranquility,292836,58567,2,0
-227882,Girdle of Arcane Insight,92115,18423,2,0
-227883,Swift Flight Vambraces,85970,17194,2,0
-227884,Deadly Heartseeker,302918,60584,2,0
-227885,Stronger-hold Gauntlets,76359,15271,2,0
-227886,Skyrider's Masterwork Stormhammer,557178,111436,2,0
-227887,Hardened Frostguard,557178,111436,2,0
-228125,Refined Arcanite Champion,688101,137620,2,0
-228230,Refined Hammer of the Titans,665414,133083,2,0
-228476,Embroidered Belt of the Archmage,73720,14744,2,0
+228175,Libram of Holy Alacrity,0,0,1,0
+228176,Totem of Thunder,0,0,1,0
 228978,Enchanted Sigil: Flowing Waters,0,0,1,64
-228980,Conductive Shield Coating,4000,1000,0,64
-228994,Bottomless Bag,160000,40000,2,4096
+228980,Conductive Shield Coating,2000,400,0,64
 232433,Dense Runecloth Bandage,8000,2000,0,64
 232436,Darkclaw Bisque,500,100,0,0
 232438,Smoked Redgill,100,5,0,0
 232611,Magnificent Trollshine,4000,1000,0,64
-233490,Obsidian Champion,1098998,219800,2,0
-233491,Obsidian Reaver,1098998,219800,2,0
-233492,Razorspike Battleplate,609339,121868,2,0
-233793,Razorspike Shoulderplates,456134,91227,2,0
-233795,Razorspike Headcage,456133,91227,2,0
-233796,Obsidian Destroyer,1098998,219800,2,0
-233797,Obsidian Stormhammer,670580,134116,2,0
-233798,Obsidian Sageblade,722699,144540,2,4096
-233801,Obsidian Defender,722699,144540,2,0
-233802,Glowing Chitin Armor Kit,20000,5000,0,64
-233803,Sharpened Chitin Armor Kit,20000,5000,0,64
-233804,Razorbramble Shoulderpads,327302,65460,2,0
-233808,Razorbramble Cowl,327302,65460,2,0
-233813,Razorbramble Leathers,435242,87048,2,0
-233826,Vampiric Cowl,261145,52229,2,0
-233833,Vampiric Shawl,261145,52229,2,0
-233837,Vampiric Robe,348194,69639,2,0
-233956,Qiraji Silk Scarf,195002,39000,2,0
-233958,Qiraji Silk Cape,195002,39000,2,0
-233959,Qiraji Silk Cloak,195002,39000,2,0
-233960,Qiraji Silk Drape,295002,39000,2,0
-233962,Flask of Madness,20000,5000,0,0
-233964,Flask of Ancient Knowledge,20000,5000,0,0
-233965,Flask of the Old Gods,20000,5000,0,0
-233966,Flask of Unyielding Sorrow,20000,5000,0,0
-233967,Elixir of the Honey Badger,5000,1250,0,0
-233968,Elixir of the Mage-Lord,5000,1250,0,0
-233969,Elixir of the Ironside,5000,1250,0,0
-233977,Elixir of Alacrity,5000,1250,0,0
-233984,Arcane Megabomb,16000,4000,0,64
-233985,The Fumigator,2000,500,0,0
-233986,Obsidian Bomb,6000,1500,0,64
-233987,G00 DV-1B3 Generator,42939,10734,1,0
-233988,Tuned Force Reactive Disk,450482,90096,2,0
-233990,Speedstone,276684,55337,2,524288
-233991,Tear of the Dreamer,276684,55337,2,0
-233992,Lodestone of Retaliation,276684,55337,2,524288
-233993,Enchanted Stopwatch,276684,55337,2,524288
-233994,Ruby-Encrusted Broach,276684,55337,2,0
-233995,Scroll: Wrath of the Swarm,0,0,1,64
-233996,Enchanted Repellent,4000,1000,0,64
-234000,Enchanted Prayer Tome,263760,52752,2,0
-234001,Enchanted Totem,263760,52752,2,0
-234002,Enchanted Mushroom,263760,52752,2,0
-234003,Obsidian-Infused Thorium Bar,4000,1000,0,0
-234004,Obsidian Grinding Stone,800,200,0,0
-234005,Obsidian Blasting Powder,1000,250,0,0
-234006,Monstrous Silithid Chitin,600,150,0,0
-234007,Spiked Silithid Chitin,600,150,0,0
-234008,Qiraji Silk,600,150,0,0
-234009,Bolt of Qiraji Silk,2400,600,0,0
-234010,Ancient Sandworm Bile,1000,250,0,0
-234011,Qiraji Stalker Venom,1000,250,0,0
 234012,Hive Thistle,60,15,0,0
-234086,Black Grasp of the Destroyer,137090,27416,2,0
-234288,Ironvine Belt,232938,46588,2,0
-234290,Ironvine Gloves,232938,46588,2,0
-234292,Ironvine Breastplate,463229,92646,2,0
-234294,Sandstalker Bracers,166762,33352,2,0
-234296,Sandstalker Gauntlets,198527,39705,2,0
-234298,Sandstalker Breastplate,397053,92646,2,0
-234300,Spitfire Bracers,166762,33352,2,0
-234302,Spitfire Gauntlets,198527,39705,2,0
-234304,Spitfire Breastplate,397053,79411,2,0
-234306,Bramblewood Belt,166762,33352,2,0
-234308,Bramblewood Boots,248820,49764,2,0
-234310,Bramblewood Helm,248820,49764,2,0
-234312,Sylvan Shoulders,198527,39705,2,0
-234315,Sylvan Crown,198527,39705,2,0
-234317,Sylvan Vest,264702,52940,2,0
-234319,Heavy Obsidian Belt,232938,46588,2,0
-234321,Light Obsidian Belt,198527,39705,2,0
-234324,Dreamscale Breastplate,509127,118796,2,0
-234428,Obsidian Heartseeker,722699,144540,2,0
-234434,Obsidian Shotgun,542024,108405,2,0
-234459,Jagged Obsidian Shield,438657,87731,2,0
-234460,Obsidian Mail Tunic,411241,82248,2,0
-234468,Idol of Ursin Power,246770,49354,2,0
-234469,Idol of Feline Ferocity,246770,49354,2,0
-234474,Idol of Sidereal Wrath,246770,49354,2,0
-234475,Libram of the Exorcist,249427,49885,2,0
-234476,Libram of Sanctity,249427,49885,2,0
-234477,Libram of Righteousness,249427,49885,2,0
-234478,Totem of Thunderous Strikes,239601,47920,2,0
-234479,Totem of Flowing Magma,239601,47920,2,0
-234480,Totem of Pyroclastic Thunder,239601,47920,2,0
-234482,Dreamscale Kilt,432060,86412,2,0
-234484,Dreamscale Bracers,172824,34565,2,0
-234485,Dreamscale Mitts,172824,34565,2,0
-234487,Dreamscale Visor,456133,91227,2,0
-235040,Thick Obsidian Breastplate,248121,49624,2,0
-235529,Obsidian Scope,10000,2500,0,64
-236656,Frozen Rune,80000,20000,0,0
-236690,Glacial Cloak,2000000,53045,2,4096
-236692,Glacial Gloves,2000000,34846,2,4096
-236693,Glacial Wrists,2000000,34973,2,4096
-236694,Glacial Vest,3000000,69171,2,4096
-236695,Icebane Breastplate,3000000,68390,2,4096
-236696,Icebane Bracers,2000000,34452,2,4096
-236697,Icebane Gauntlets,2000000,34321,2,4096
-236698,Icy Scale Bracers,2000000,50516,2,4096
-236699,Icy Scale Breastplate,3000000,100642,2,4096
-236700,Icy Scale Gauntlets,2000000,50712,2,4096
-236701,Polar Bracers,2000000,46175,2,4096
-236702,Polar Tunic,3000000,89377,2,4096
-236703,Polar Gloves,2000000,44851,2,4096
-236704,Frosty Wrists,2000000,34973,2,4096
-236705,Frosty Gloves,2000000,34846,2,4096
-236706,Frosty Vest,3000000,69171,2,4096
-236871,Creepy Censor Sensors,2043,408,2,0
 237023,Pop-Up Shrub,0,0,0,64
-238264,Scarlet Augur's Hood,118134,23626,2,0
-238265,Scarlet Augur's Mantle,118583,23716,2,0
-238266,Scarlet Augur's Vestaments,158711,31742,2,0
-238267,Scarlet Augur's Cuffs,79647,15929,2,0
-238268,Scarlet Augur's Mitts,79947,15989,2,0
-238269,Scarlet Augur's Strap,80246,16049,2,0
-238270,Scarlet Augur's Leggings,161093,32218,2,0
-238271,Scarlet Augur's Soles,121257,24251,2,0
-238272,Scarlet Infiltrator's Bandana,152539,30507,2,0
-238273,Scarlet Infiltrator's Shoulderpads,153103,30620,2,0
-238274,Scarlet Infiltrator's Vest,204324,40864,2,0
-238275,Scarlet Infiltrator's Bracers,103357,20671,2,0
-238276,Scarlet Infiltrator's Gloves,103734,20746,2,0
-238277,Scarlet Infiltrator's Belt,104112,20822,2,0
-238278,Scarlet Infiltrator's Trousers,207301,41460,2,0
-238279,Scarlet Infiltrator's Shoes,145243,29048,2,0
-238280,Scarlet Huntsman's Coif,175278,35055,2,0
-238281,Scarlet Huntsman's Pauldrons,175956,35191,2,0
-238282,Scarlet Huntsman's Chain,234445,46889,2,0
-238283,Scarlet Huntsman's Wristguards,117672,23534,2,0
-238284,Scarlet Huntsman's Handguards,118121,23624,2,0
-238285,Scarlet Huntsman's Clasp,118571,23714,2,0
-238286,Scarlet Huntsman's Legguards,238018,47603,2,0
-238287,Scarlet Huntsman's Boots,179984,35996,2,0
-238288,Scarlet Soldier's Helmet,209440,41888,2,0
-238289,Scarlet Soldier's Spaulders,210225,42045,2,0
-238290,Scarlet Soldier's Chestplate,281856,56371,2,0
-238291,Scarlet Soldier's Protectors,142261,28452,2,0
-238292,Scarlet Soldier's Grips,142788,28557,2,0
-238293,Scarlet Soldier's Waistguard,143302,28660,2,0
-238294,Scarlet Soldier's Legplates,286025,57205,2,0
-238295,Scarlet Soldier's Stompers,220521,44104,2,0
 238637,Prowler Steak,5000,250,0,0
 238638,Filet o' Flank,5000,250,0,0
 238639,Sunrise Omelette,5000,250,0,0
 238641,Specklefin Feast,5000,250,0,64
 238642,Grand Lobster Banquet,5000,250,0,64
-238734,Tinkerbox: Teleport,0,0,0,8388672
-238735,Tinkerbox: Nitro Boosts,0,0,0,8388672
-238736,Tinkerbox: Magnetic Displacement,0,0,0,8388672
-238737,Tinkerbox,10000,3000,0,0
-238781,Semisafe Transporter: New Avalon,20000,5000,3,64
-238925,Scarlet Quiver,0,0,2,4096
-238926,Scarlet Ammo Pouch,0,0,2,4096
 239016,Holy Salts,0,0,0,0
 239017,Exquisite Spices,0,0,0,0
 239147,Crusader's Knapsack,0,0,2,4096
 239148,Crimson Dawnwoven Bag,0,0,2,4096
 241650,Major Discolored Healing Potion,100,25,0,64
-241652,Discolored Beast Heart,1250,250,0,0
+246948,Distilled Firewater,1000,200,0,64
+247239,Lesser Discolored Healing Potion,100,25,0,0
+247240,Discolored Healing Potion,300,75,0,0
+247241,Greater Discolored Healing Potion,500,125,0,0
+247242,Superior Discolored Healing Potion,1000,250,0,0
+247754,Minor Arcane Elixir,25,5,0,0
+247755,Elixir of Minor Force,125,25,0,0
+247786,Mote of Magic,10,1,0,0
+247789,Novice's Practice Wand,237,5,2,32768
+248825,Fel Leather,3000,750,0,0
+248815,Heavy Thorium Ore,1500,375,0,0
+248819,Fel Crystal,12000,3000,0,0
+248820,Torbernite,60000,15000,0,0
+248821,Demonsage,900,225,0,0
+248822,Death Lotus,6000,1500,0,0
+248823,Marefoil,600,150,0,0
+248824,Fel Hide,3000,750,0,0
+249144,Twisted Nether Wand,26316,1000,2,32768
+249232,Lesser Eternal Wand,26316,2000,2,32768
+249234,Dreambough Wand,26316,1500,2,32768
+249237,Greater Eternal Wand,26316,2500,2,32768
+249274,Stranglevine,1000,250,0,0
+249385,Brilliant Wand,26316,5263,1,32768
+249391,Pyrite,400,100,0,0
+249392,Glimmering Staff,3009,601,1,0
+249393,Soulstaff,3009,601,1,0
+249394,Orb of Mystic Insight,2495,499,1,0
+249395,Orb of Souls,2480,496,1,0
+249396,Mystic Mushroom,2495,499,1,0
+249397,Tenets of the Silver Hand,2250,450,1,0
+249398,Polished Driftwood Icon,2495,499,1,0
+249399,Frilled Lichen,120,30,0,0
+249409,Cerulean Dye,300,75,0,0
+249410,Sulfuric Acid,500,125,0,0
+249424,Rosecap,380,95,0,0
+249425,Bauxite,1000,250,0,0
+249426,Pitchblende,1500,375,0,0
+249427,Pristine Leather,500,125,0,0
+249428,Pristine Hide,1000,250,0,0
+249429,Pristine Scale,1500,375,0,0
+249430,Magenta Dye,1000,250,0,0
+249431,Viridian Dye,1500,375,0,0
+249432,Sandpaper,1000,250,0,0
+249441,Talons of Wrath,10005,2001,1,0
+249442,Libram of Invocation,13275,2655,1,0
+249443,Totem of Ancestral Protection,23760,4752,1,0
+249453,Radiant Staff,3009,601,1,0
+249454,Dreamstaff,3009,601,1,0
+249455,Truesilver Conduit,10782,2156,1,0
+249456,Twisting Essence Jar,10782,2156,1,0
+249469,Frozen Heart of the Mountain,6000,1500,1,524288
+249470,Molten Heart of the Mountain,6000,1500,1,524288
+249473,Dormant Heart of the Mountain,6000,1500,1,524288
+249726,Azerothium Bar,12000,3000,0,0
+249796,Hyjal Berries,750,150,0,0
+249865,Peace Tea,1,1,0,65600
+249866,Royal Tea,1,1,0,65600
+249867,Root Tea,1,1,0,65600
+249868,Triage Tea,1,1,0,65600
+249869,Sunny Tea,1,1,0,65600
+249870,Sage's Tea,1,1,0,65600
+249871,Venomous Smoothie,1,1,0,65600
+249872,Slimy Smoothie,1,1,0,65600
+249873,Mrrggl Smrrthle,1,1,0,65600
+249874,Calcified Smoothie,1,1,0,65600
+249875,Spicy Smoothie,1,1,0,65600
+249876,Wicked Smoothie,1,1,0,65600
+250065,Savory Stag Sliders,600,150,0,0
+250066,Soaring Pamplona,20,5,0,0
+250067,Bat Hachee,40,10,0,0
+250068,Savory Turtle Stew,24,6,0,0
+250069,Flank au Poivre,100,25,0,0
+250070,Bear Bruscitti,100,25,0,0
+250071,Steaming Stag Steak,40,10,0,0
+250072,Swiftstrike Steak,160,40,0,0
+250073,Raging Raptor Ribs,500,125,0,0
+250074,Bear Brisket,500,125,0,0
+250075,Prehistoric Pulled Raptor,40,10,0,0
+250076,Raptor Rouladen,40,10,0,0
+250077,Twice-Spiced Raptor Slice,36,9,0,0
+250078,Giant Scrambled Eggs,74,18,0,0
+250079,Tasty Raptor Bites,40,10,0,0
+250080,Breakfast Omelette,125,6,0,0
+250081,Clam Linguine,40,10,0,0
+250327,Potion of Predatory Senses,500,100,0,65536
+250328,Elixir of Cunning,625,125,0,65536
+250329,Elixir of the Phalanx,625,125,0,65536
+250330,Minor Cleric's Elixir,125,25,0,65536
+250331,Lesser Cleric's Elixir,250,50,0,65536
+250332,Cleric's Elixir,375,75,0,65536
+250333,Greater Cleric's Elixir,500,100,0,65536
+250334,Elixir of Fortitude,375,75,0,65536
+250335,Elixir of Greater Fortitude,500,100,0,65536
+250336,Elixir of Wicked Regeneration,625,125,0,65536
+250337,Elixir of the Owl,625,125,0,65536
+250338,Elixir of Sages,625,125,0,65536
+250339,Minor Mageblood Elixir,125,25,0,65536
+250340,Lesser Mageblood Elixir,250,50,0,65536
+250341,Greater Mageblood Elixir,500,100,0,65536
+250342,Lesser Arcane Elixir,250,50,0,65536
+250343,Elixir of Nature Power,625,125,0,65536
+250344,Elixir of Minor Spirit,125,25,0,65536
+250345,Elixir of Lesser Spirit,250,50,0,65536
+250346,Elixir of Spirit,375,75,0,65536
+250347,Elixir of Greater Spirit,500,100,0,65536
+250348,Elixir of the Whale,625,125,0,65536
+250349,Elixir of Strength,375,75,0,65536
+250350,Elixir of Ferocity,625,125,0,65536
+250351,Elixir of the Grizzly,625,125,0,65536
+250353,Elixir of Lesser Intellect,250,50,0,65536
+250354,Elixir of Intellect,375,75,0,65536
+250482,Glowing Copper Boots,1034,207,1,65536
+250483,Sterling Silver Boots,6337,1267,2,65536
+250484,Sterling Silver Leggings,9541,1908,2,65536
+250485,Sterling Silver Gauntlet,4787,957,2,65536
+250486,Sterling Silver Shoulders,1960,490,2,65536
+250487,Sterling Silver Breastplate,1940,485,2,65536
+250488,Veteran's Chain Shirt,2439,488,1,65536
+250489,Guard's Chain Shirt,2464,493,1,65536
+250490,Protector's Chain Shirt,2513,503,1,65536
+250491,Acolyte's Chain Shirt,2513,503,1,65536
+250492,Crusader's Chain Shirt,2489,498,1,65536
+250493,Veteran's Chain Leggings,4823,965,1,65536
+250494,Guard's Chain Leggings,4921,984,1,65536
+250495,Protector's Chain Leggings,4823,965,1,65536
+250496,Acolyte's Chain Leggings,4823,965,1,65536
+250497,Crusader's Chain Leggings,5019,1004,1,65536
+250498,Veteran's Chain Helm,6372,1274,1,65536
+250499,Guard's Chain Helm,6309,1262,1,65536
+250500,Protector's Chain Helm,6372,1274,1,65536
+250501,Acolyte's Chain Helm,6309,1262,1,65536
+250502,Crusader's Chain Helm,6372,1274,1,65536
+250503,Veteran's Boots,5271,1054,1,65536
+250504,Guard's Boots,5289,1057,1,65536
+250505,Protector's Boots,5308,1061,1,65536
+250506,Acolyte's Boots,5327,1065,1,65536
+250507,Crusader's Boots,5346,1069,1,65536
+250508,Veteran's Gloves,2436,487,1,65536
+250509,Guard's Gloves,2445,489,1,65536
+250510,Protector's Gloves,2522,504,1,65536
+250511,Acolyte's Gloves,2532,506,1,65536
+250512,Crusader's Gloves,2541,508,1,65536
+250513,Veteran's Chain Belt,1677,335,1,65536
+250514,Guard's Chain Belt,1683,336,1,65536
+250515,Protector's Chain Belt,1689,337,1,65536
+250516,Acolyte's Chain Belt,1695,339,1,65536
+250517,Crusader's Chain Belt,1701,340,1,65536
+250518,Veteran's Silvered Chain Shirt,12323,2464,1,65536
+250519,Guard's Silvered Chain Shirt,12367,2473,1,65536
+250520,Protector's Silvered Chain Shirt,12412,2482,1,65536
+250521,Acolyte's Silvered Chain Shirt,12457,2491,1,65536
+250522,Crusader's Silvered Chain Shirt,12502,2500,1,65536
+250523,Veteran's Silvered Chain Leggings,16700,3340,1,65536
+250524,Guard's Silvered Chain Leggings,16760,3352,1,65536
+250525,Protector's Silvered Chain Leggings,16819,3363,1,65536
+250526,Acolyte's Silvered Chain Leggings,15689,3137,1,65536
+250527,Crusader's Silvered Chain Leggings,15747,3149,1,65536
+250528,Veteran's Silvered Chain Helm,7196,1439,1,65536
+250529,Guard's Silvered Chain Helm,7223,1444,1,65536
+250530,Protector's Silvered Chain Helm,7251,1450,1,65536
+250531,Acolyte's Silvered Chain Helm,7277,1455,1,65536
+250532,Crusader's Silvered Chain Helm,7304,1460,1,65536
+250533,Hard Gold Cuirass,19647,3929,2,65536
+250534,Hard Gold Boots,16341,3268,2,65536
+250535,Hard Gold Bracers,13172,2634,2,65536
+250536,Hard Gold Leggings,28555,5711,2,65536
+250537,Hard Gold Coif,25183,5036,2,65536
+250538,Hard Gold Gauntlet,16774,3354,2,65536
+250539,Hard Gold Pauldrons,25365,5073,2,65536
+250540,Shining Mithril Breastplate,57930,11586,2,65536
+250541,Shining Mithril Pauldrons,43521,8704,2,65536
+250542,Shining Mithril Boots,40550,8110,2,65536
+250543,Shining Mithril Helm,51279,10255,2,65536
+250544,Shining Mithril Pants,73581,14716,2,65536
+250545,Shining Mithril Gauntlet,37143,7428,2,65536
+250546,Officer's Boots,24828,4966,1,65536
+250547,Sentinel's Boots,25079,5016,1,65536
+250548,Warder's Boots,25079,5016,1,65536
+250549,Prefect's Boots,25079,5016,1,65536
+250550,Justicar's Boots,25079,5016,1,65536
+250551,Officer's Gloves,33435,6687,1,65536
+250552,Sentinel's Gloves,33101,6620,1,65536
+250553,Warder's Gloves,33101,6620,1,65536
+250554,Prefect's Gloves,33101,6620,1,65536
+250555,Justicar's Gloves,33769,6754,1,65536
+250556,Officer's Belt,6891,1378,1,65536
+250557,Sentinel's Belt,6687,1337,1,65536
+250558,Warder's Belt,6891,1378,1,65536
+250559,Prefect's Belt,6959,1392,1,65536
+250560,Justicar's Belt,6823,1365,1,65536
+250561,Officer's Sabatons,79281,15856,1,65536
+250562,Sentinel's Sabatons,79590,15918,1,65536
+250563,Warder's Sabatons,79898,15979,1,65536
+250564,Prefect's Sabatons,80206,16041,1,65536
+250565,Justicar's Sabatons,80506,16101,1,65536
+250566,Officer's Gauntlet,19250,3850,1,65536
+250567,Sentinel's Gauntlet,19323,3864,1,65536
+250568,Warder's Gauntlet,19394,3878,1,65536
+250569,Prefect's Gauntlet,19468,3893,1,65536
+250570,Justicar's Gauntlet,19541,3908,1,65536
+250571,Officer's Waistguard,65885,13177,1,65536
+250572,Sentinel's Waistguard,66125,13225,1,65536
+250573,Warder's Waistguard,66371,13274,1,65536
+250574,Prefect's Waistguard,68385,13677,1,65536
+250575,Justicar's Waistguard,68632,13726,1,65536
+250576,Officer's Pauldrons,61380,12276,1,65536
+250577,Sentinel's Pauldrons,61600,12320,1,65536
+250578,Warder's Pauldrons,61820,12364,1,65536
+250579,Prefect's Pauldrons,62040,12408,1,65536
+250580,Justicar's Pauldrons,62253,12450,1,65536
+250581,Officer's Wristguards,46951,9390,1,65536
+250582,Sentinel's Wristguards,47133,9426,1,65536
+250583,Warder's Wristguards,47311,9462,1,65536
+250584,Prefect's Wristguards,47494,9498,1,65536
+250585,Justicar's Wristguards,47676,9535,1,65536
+250586,Blessed Plate Pauldrons,67338,13467,2,65536
+250587,Blessed Plate Boots,67588,13517,2,65536
+250588,Blessed Plate Gauntlet,51209,10241,2,65536
+250589,Imperial Plate Gauntlets,61222,12244,2,65536
+250590,Blessed Plate Bracers,63107,12621,2,65536
+250591,Blessed Plate Leggings,140174,28034,2,65536
+250592,Blessed Plate Belt,70744,14148,2,65536
+250593,Blessed Plate Helm,110982,22196,2,65536
+250594,Blessed Plate Chest,156235,31247,2,65536
+250595,Enriched Thorium Breastplate,197547,39509,1,65536
+250596,Enriched Thorium Leggings,208170,41634,1,65536
+250597,Enriched Thorium Helm,156388,31277,1,65536
+250598,Champion's Legplates,253534,50706,2,65536
+250599,Stalwart Helm,190463,38092,2,65536
+250600,Martyr's Legplates,255338,51067,2,65536
+250601,Breastplate of Salvation,231842,46368,2,65536
+250602,Brass Knuckles,7811,1562,2,65536
+250603,Bronze Dory,1952,488,2,65536
+250604,Iron Fists,23773,4754,2,65536
+250605,Steel Spear,10004,2501,2,65536
+250606,Iron Morningstar,47083,9416,2,65536
+250607,Mithril Shortsword,59530,11906,2,65536
+250608,Mithril Warhammer,17424,4356,2,65536
+250609,Mithril Claws,16316,4079,2,65536
+250610,Mithril Claymore,102353,20470,2,65536
+250611,Mithril Stiletto,16532,4133,2,65536
+250612,Charged Mithril Battleaxe,41092,10273,2,65536
+250613,Thorium Greatmace,241921,48384,1,65536
+250614,Thorium Cestus,194218,38843,1,65536
+250615,Thorium Poleaxe,273764,54752,2,65536
+250616,Bold Dirk,203863,40772,2,65536
+250617,Stormcarver,372991,74598,2,65536
+250618,Bagh Nakh,299458,59891,2,65536
+250619,Legionite Glaive,375654,75130,1,65536
+250620,Gemmed Copper Boots,1014,203,1,65536
+250621,Strange Copper Boots,953,191,1,65536
+250932,Minor Spellblasting Potion,5,1,0,64
+250933,Lesser Spellblasting Potion,100,25,0,64
+250934,Spellblasting Potion,100,25,0,0
+250935,Greater Spellblasting Potion,5,1,0,65536
+250936,Superior Spellblasting Potion,5,1,0,65536
+250937,Major Spellblasting Potion,5,1,0,65536
+250938,Minor Frenzy Potion,5,1,0,65536
+250939,Lesser Frenzy Potion,5,1,0,65536
+250940,Frenzy Potion,5,1,0,65536
+250941,Greater Frenzy Potion,5,1,0,65536
+250942,Superior Frenzy Potion,5,1,0,65536
+250943,Major Frenzy Potion,5,1,0,65536
+250944,Minor Mender's Potion,5,1,0,65536
+250945,Lesser Mender's Potion,5,1,0,65536
+250946,Mender's Potion,5,1,0,65536
+250947,Greater Mender's Potion,5,1,0,65536
+250948,Superior Mender's Potion,5,1,0,65536
+250949,Major Mender's Potion,5,1,0,65536
+250950,Potion of Venomous Blood,5,1,0,65536
+250951,Caustic Smog Potion,5,1,0,65536
+250953,Dragonfire Potion,5,1,0,65536
+250954,Potion of Elemental Purging,5,1,0,65536
+250955,Potion of Beast Slaying,5,1,0,65536
+251290,Legionite Bar,20000,5000,0,0
+251291,Heavy Thorium Bar,6000,1500,0,0
+251524,Whimsyfin,16,4,0,0
+251525,Savory Whimsyfin Delight,20,5,0,0
+252424,Black Whelp Slippers,750,150,1,65536
+252425,Dark Leather Boots,783,157,1,65536
+252426,Murloc Scale Shoes,789,158,1,65536
+252427,Moonglow Boots,789,158,1,65536
+252428,Brawler's Leather Belt,0,0,1,65536
+252429,Trapper's Leather Belt,0,0,1,65536
+252430,Defender's Leather Belt,0,0,1,65536
+252431,Totemic Leather Belt,0,0,1,65536
+252432,Stormrider's Leather Belt,0,0,1,65536
+252433,Wisdom's Leather Belt,0,0,1,65536
+252434,Defender's Leather Armor,2150,430,1,65536
+252435,Totemic Leather Armor,2129,426,1,65536
+252436,Mystic Medium Armor Kit,0,0,0,65600
+252437,Forceful Medium Armor Kit,0,0,0,65600
+252439,Brawler's Leather Boots,0,0,1,65536
+252440,Trapper's Leather Boots,0,0,1,65536
+252441,Defender's Leather Boots,0,0,1,65536
+252442,Totemic Leather Boots,0,0,1,65536
+252443,Stormrider's Leather Boots,0,0,1,65536
+252444,Wisdom's Leather Boots,0,0,1,65536
+252445,Defender's Leather Pants,4171,834,1,65536
+252446,Totemic Leather Pants,4213,843,1,65536
+252447,Defender's Leather Hood,0,0,1,65536
+252448,Totemic Leather Hood,0,0,1,65536
+252449,Hillman's Leather Boots,0,0,2,65536
+252450,Defender's Leather Tunic,0,0,1,65536
+252451,Totemic Leather Tunic,0,0,1,65536
+252452,Mystic Heavy Armor Kit,0,0,0,65600
+252453,Forceful Heavy Armor Kit,0,0,0,65600
+252455,Defender's Leather Helm,5192,1038,1,65536
+252456,Totemic Leather Helm,5244,1049,1,65536
+252457,Defender's Leather Kilt,0,0,1,65536
+252458,Totemic Leather Leggings,0,0,1,65536
+252459,Prowler's Leather Belt,5367,1073,1,65536
+252460,Warden's Leather Belt,5367,1073,1,65536
+252461,Skirmisher's Leather Belt,5367,1073,1,65536
+252462,Mystic Thick Armor Kit,0,0,0,65600
+252463,Forceful Thick Armor Kit,0,0,0,65600
+252465,Prowler's Leather Shoes,18793,3759,1,65536
+252466,Warden's Leather Shoes,18421,3684,1,65536
+252467,Blue Suede Shoes,0,0,2,65536
+252468,Prowler's Leather Boots,0,0,1,65536
+252469,Skulker's Leather Boots,0,0,1,65536
+252470,Warden's Leather Boots,0,0,1,65536
+252471,Skycaller's Leather Boots,0,0,1,65536
+252472,Mender's Leather Boots,0,0,1,65536
+252473,Prowler's Leather Waistguard,0,0,1,65536
+252474,Skulker's Leather Waistguard,0,0,1,65536
+252475,Warden's Leather Waistguard,0,0,1,65536
+252476,Skycaller's Leather Waistguard,0,0,1,65536
+252477,Mender's Leather Waistguard,0,0,1,65536
+252478,Blue Suede Pants,0,0,2,65536
+252479,Wicked Leather Boots,0,0,2,65536
+252480,Blue Suede Armor,0,0,2,65536
+252481,Blue Suede Belt,0,0,2,65536
+252482,Blue Suede Hat,0,0,2,65536
+252483,Dawn Armor,0,0,2,65536
+252484,Timbermaw Tunic,0,0,2,65536
+252485,Warbear Helm,0,0,2,65536
+252486,Ironfeather Leggings,0,0,2,65536
+252487,Mystic Rugged Armor Kit,0,0,0,65600
+252488,Forceful Rugged Armor Kit,0,0,0,65600
+252490,Brawler's Leather Armor,2129,426,1,65536
+252491,Trapper's Leather Armor,2129,426,1,65536
+252492,Stormrider's Leather Armor,2129,426,1,65536
+252493,Wisdom's Leather Armor,2172,434,1,65536
+252494,Brawler's Leather Gloves,0,0,1,65536
+252495,Trapper's Leather Gloves,0,0,1,65536
+252496,Defender's Leather Gloves,0,0,1,65536
+252497,Totemic Leather Gloves,0,0,1,65536
+252498,Stormrider's Leather Gloves,0,0,1,65536
+252499,Wisdom's Leather Gloves,0,0,1,65536
+252500,Brawler's Leather Pants,4341,868,1,65536
+252501,Trapper's Leather Pants,4171,834,1,65536
+252502,Stormrider's Leather Pants,4171,834,1,65536
+252503,Wisdom's Leather Pants,4341,868,1,65536
+252504,Brawler's Leather Hood,0,0,1,65536
+252505,Trapper's Leather Hood,0,0,1,65536
+252506,Stormrider's Leather Hood,0,0,1,65536
+252507,Wisdom's Leather Hood,0,0,1,65536
+252508,Brawler's Leather Tunic,0,0,1,65536
+252509,Trapper's Leather Tunic,0,0,1,65536
+252510,Stormrider's Leather Tunic,0,0,1,65536
+252511,Wisdom's Leather Tunic,0,0,1,65536
+252512,Brawler's Leather Helm,5038,1008,1,65536
+252513,Trapper's Leather Helm,5038,1008,1,65536
+252514,Stormrider's Leather Helm,5090,1018,1,65536
+252515,Wisdom's Leather Helm,5244,1049,1,65536
+252516,Brawler's Leather Legguards,0,0,1,65536
+252517,Trapper's Leather Legguards,0,0,1,65536
+252518,Stormrider's Leather Kilt,0,0,1,65536
+252519,Wisdom's Leather Leggings,0,0,1,65536
+252520,Skulker's Leather Belt,5474,1095,1,65536
+252521,Stalker's Leather Belt,5313,1063,1,65536
+252522,Skycaller's Leather Belt,5421,1084,1,65536
+252523,Mender's Leather Belt,5260,1052,1,65536
+252524,Prowler's Leather Gloves,0,0,1,65536
+252525,Skulker's Leather Gloves,0,0,1,65536
+252526,Stalker's Leather Gloves,0,0,1,65536
+252527,Warden's Leather Gloves,0,0,1,65536
+252528,Skirmisher's Leather Gloves,0,0,1,65536
+252529,Skycaller's Leather Gloves,0,0,1,65536
+252530,Mender's Leather Gloves,0,0,1,65536
+252531,Skulker's Leather Shoes,18607,3721,1,65536
+252532,Skycaller's Leather Shoes,18421,3684,1,65536
+252533,Mender's Leather Shoes,18607,3721,1,65536
+252534,Prowler's Leather Shoulders,0,0,1,65536
+252535,Skulker's Leather Shoulder,0,0,1,65536
+252536,Warden's Leather Shoulders,0,0,1,65536
+252537,Skycaller's Leather Shoulders,0,0,1,65536
+252538,Mender's Leather Shoulders,0,0,1,65536
+252539,Prowler's Leather Bracers,0,0,1,65536
+252540,Skulker's Leather Bracers,0,0,1,65536
+252541,Warden's Leather Bracers,0,0,1,65536
+252542,Skycaller's Leather Bracers,0,0,1,65536
+252543,Mender's Leather Bracers,0,0,1,65536
+252544,Tooled Leather Belt,0,0,2,65536
+252545,Tooled Leather Boots,0,0,2,65536
+252546,Blue Suede Gloves,0,0,2,65536
+252547,Prowler's Leather Gauntlets,25245,5049,1,65536
+252548,Skulker's Leather Gauntlets,24503,4901,1,65536
+252549,Warden's Leather Gauntlets,24503,4901,1,65536
+252550,Skycaller's Leather Gauntlets,24255,4851,1,65536
+252551,Mender's Leather Gauntlets,24998,5000,1,65536
+252552,Tooled Leather Armor,0,0,2,65536
+252553,Tooled Leather Gauntlets,0,0,2,65536
+252554,Blue Suede Shoulders,0,0,2,65536
+252555,Tooled Leather Crown,0,0,2,65536
+252556,Wicked Leather Shoulders,0,0,2,65536
+252557,Tooled Leather Bracers,0,0,2,65536
+252558,Tooled Leather Epaulets,0,0,2,65536
+252559,Blue Suede Bracers,0,0,2,65536
+252560,Tooled Leather Pants,0,0,2,65536
+252561,Living Crown,0,0,2,65536
+252562,Stalker's Mail Boots,22150,4430,1,65536
+252563,Skycaller's Mail Boots,21933,4387,1,65536
+252564,Skirmisher's Mail Boots,21282,4256,1,65536
+252565,Mender's Mail Boots,21499,4300,1,65536
+252566,Stalker's Mail Shoulders,0,0,1,65536
+252567,Skycaller's Mail Shoulders,0,0,1,65536
+252568,Skirmisher's Mail Shoulders,0,0,1,65536
+252569,Mender's Mail Shoulders,0,0,1,65536
+252570,Stalker's Mail Bracers,0,0,1,65536
+252571,Skycaller's Mail Bracers,0,0,1,65536
+252572,Skirmisher's Mail Bracers,0,0,1,65536
+252573,Mender's Mail Bracers,0,0,1,65536
+252574,Supple Scorpid Boots,0,0,2,65536
+252575,Charged Scorpid Belt,0,0,2,65536
+252576,Stalker's Mail Sabatons,0,0,1,65536
+252577,Skycaller's Mail Sabatons,0,0,1,65536
+252578,Skirmisher's Mail Sabatons,0,0,1,65536
+252579,Mender's Mail Sabatons,0,0,1,65536
+252580,Supple Scorpid Leggings,0,0,2,65536
+252581,Charged Scorpid Helm,0,0,2,65536
+252582,Supple Scorpid Bracers,0,0,2,65536
+252583,Charged Scorpid Shoulders,0,0,2,65536
+252584,Stalker's Mail Gauntlets,29329,5866,1,65536
+252585,Skycaller's Mail Gauntlets,29329,5866,1,65536
+252586,Skirmisher's Mail Gauntlets,29329,5866,1,65536
+252587,Mender's Mail Gauntlets,29039,5808,1,65536
+252588,Stalker's Mail Belt,0,0,1,65536
+252589,Skycaller's Mail Belt,0,0,1,65536
+252590,Skirmisher's Mail Belt,0,0,1,65536
+252591,Mender's Mail Belt,0,0,1,65536
+252592,Supple Scorpid Shoulders,0,0,2,65536
+252593,Charged Scorpid Bracers,0,0,2,65536
+252594,Heavy Scorpid Boots,0,0,2,65536
+252595,Supple Scorpid Belt,0,0,2,65536
+252596,Charged Scorpid Gauntlets,0,0,2,65536
+252597,Supple Scorpid Helm,0,0,2,65536
+252598,Charged Scorpid Vest,0,0,2,65536
+252599,Supple Scorpid Vest,0,0,2,65536
+252600,Charged Scorpid Leggings,0,0,2,65536
+252601,Supple Scorpid Sabatons,0,0,2,65536
+252602,Charged Scorpid Boots,0,0,2,65536
+252603,Red Dragonscale Leggings,0,0,2,65536
+252604,Blue Dragonscale Helm,0,0,2,65536
+252605,Black Dragonscale Helm,0,0,2,65536
+252606,Pristine Scorpid Leggings,0,0,2,65536
+253921,Pearly Gloves,1733,346,1,0
+253664,Linen Reagent Bag,20000,200,2,0
+253667,Woolen Reagent Bag,5000,1250,2,0
+253885,Novice Arcanist's Sash,874,174,1,0
+253887,Novice Ardent's Sash,880,176,1,0
+253889,Pristine Boots,1759,351,1,0
+253891,Silky Boots,1602,320,1,0
+253893,Flame Boots,1615,323,1,0
+253895,Shadow Boots,1627,325,1,0
+253897,Pearly Boots,1640,328,1,0
+253899,Shining Boots,1652,330,1,0
+253901,Filigreed Pristine Gown,1768,354,1,0
+253903,Filigreed Silky Gown,1711,342,1,0
+253905,Filigreed Flame Gown,1723,345,1,0
+253907,Filigreed Shadow Gown,1736,347,1,0
+253909,Filigreed Pearly Gown,1766,353,1,0
+253911,Filigreed Shining Gown,1658,332,1,0
+253913,Pristine Gloves,1637,327,1,0
+253915,Silky Gloves,1650,330,1,0
+253917,Flame Gloves,1708,341,1,0
+253919,Shadow Gloves,1720,344,1,0
+253923,Shining Gloves,1745,349,1,0
+253925,Pristine Sash,2325,465,1,0
+253927,Silky Sash,2341,468,1,0
+253929,Flame Sash,2358,471,1,0
+253931,Shadow Sash,2148,429,1,0
+253933,Pearly Sash,2225,445,1,0
+253935,Shining Sash,2241,448,1,0
+253937,Filigreed Pristine Leggings,3291,658,1,0
+253939,Filigreed Silky Leggings,3249,650,1,0
+253941,Filigreed Flame Leggings,3372,674,1,0
+253943,Filigreed Shadow Leggings,3297,659,1,0
+253945,Filigreed Pearly Leggings,3421,684,1,0
+253947,Filigreed Shining Leggings,3412,682,1,0
+253949,Pristine Circlet,4743,948,1,0
+253951,Silky Circlet,4778,955,1,0
+253953,Flame Circlet,4814,962,1,0
+253955,Shadow Circlet,4850,970,1,0
+253957,Pearly Circlet,4886,977,1,0
+253959,Shining Circlet,4922,984,1,0
+253961,Pristine Gown,8218,1643,1,0
+253963,Silky Gown,8278,1655,1,0
+253965,Flame Gown,7741,1548,1,0
+253967,Shadow Gown,7801,1560,1,0
+253969,Pearly Gown,7860,1572,1,0
+253971,Shining Gown,7920,1584,1,0
+253973,Silk Reagent Bag,800,200,2,0
+253975,Filigreed Pristine Circlet,4013,803,1,0
+253977,Filigreed Silky Circlet,3961,792,1,0
+253979,Filigreed Flame Circlet,4031,806,1,0
+253981,Filigreed Shadow Circlet,4184,837,1,0
+253983,Filigreed Pearly Circlet,4239,848,1,0
+253985,Filigreed Shining Circlet,3941,788,1,0
+253987,Pristine Leggings,10381,2076,1,0
+253989,Silky Leggings,10461,2092,1,0
+253991,Flame Leggings,10540,2108,1,0
+253993,Shadow Leggings,10620,2124,1,0
+253995,Pearly Leggings,10698,2139,1,0
+253997,Shining Leggings,10778,2155,1,0
+253999,Earthen Leggings,14954,2990,2,0
+254001,Gilded Slippers,6778,1356,1,0
+254003,Frothing Slippers,6825,1365,1,0
+254005,Fiery Slippers,6222,1244,1,0
+254007,Black Slippers,6269,1254,1,0
+254009,Golden Slippers,6317,1263,1,0
+254011,Radiant Slippers,6365,1273,1,0
+254013,Earthen Silk Slippers,11756,2351,2,0
+254015,Earthen Silk Hood,13377,2675,2,0
+254017,Earthen Silk Gloves,10476,2095,2,0
+254019,Earthen Silk Cuffs,11395,2279,2,0
+254021,Gilded Handwraps,13771,2754,2,0
+254023,Frothing Handwraps,13869,2773,1,0
+254025,Fiery Handwraps,12641,2528,1,0
+254027,Black Handwraps,1,0,1,0
+254029,Golden Handwraps,12836,2567,1,0
+254031,Radiant Handwraps,13284,2656,1,0
+254033,Earthen Silk Shoulders,18065,3613,2,0
+254035,Mageweave Reagent Bag,800,200,2,0
+254037,Gilded Cord,9974,1995,1,0
+254039,Frothing Cord,10046,2009,1,0
+254041,Fiery Cord,10117,2023,1,0
+254043,Black Cord,10189,2038,1,0
+254045,Golden Cord,9286,1857,1,0
+254047,Radiant Cord,9616,1923,1,0
+254049,Nethergeld Shoulders,33896,6779,1,0
+254051,Netherfroth Shoulders,34144,6828,1,0
+254053,Netherflame Shoulders,34396,6879,1,0
+254055,Netherpearl Shoulders,34644,6928,1,0
+254057,Nethershine Shoulders,34896,6979,1,0
+254059,Netherlight Shoulders,35144,7028,1,0
+254061,Nethergeld Cuffs,29178,5835,1,0
+254063,Netherfroth Cuffs,27319,5463,1,0
+254065,Netherflame Cuffs,27526,5505,1,0
+254067,Netherpearl Cuffs,27731,5546,1,0
+254069,Nethershine Cuffs,27938,5587,1,0
+254071,Netherlight Cuffs,28143,5628,1,0
+254073,Ghostweave Cord,26796,5359,2,0
+254075,Earthenweave Gloves,26990,5398,2,0
+254077,Earthenweave Cord,27186,5437,2,0
+254079,Runecloth Reagent Bag,800,200,2,0
+254081,Gilded Waistcord,30746,6149,1,0
+254083,Frothing Waistcord,30982,6196,1,0
+254085,Fiery Waistcord,31214,6242,1,0
+254087,Black Waistcord,31449,6289,1,0
+254089,Golden Waistcord,31681,6336,1,0
+254091,Radiant Waistcord,31917,6383,1,0
+254093,Earthenweave Boots,45154,9030,2,0
+254095,Gilded Gloves,19788,3958,1,0
+254097,Frothing Gloves,18030,3606,1,0
+254099,Fiery Gloves,18170,3634,1,0
+254101,Black Gloves,18308,3662,1,0
+254103,Golden Gloves,18448,3690,1,0
+254105,Radiant Gloves,18587,3717,1,0
+254107,Gilded Sandals,56180,11236,1,0
+254109,Frothing Sandals,56595,11319,1,0
+254111,Fiery Sandals,58521,11704,1,0
+254113,Black Sandals,58936,11787,1,0
+254115,Golden Sandals,59351,11870,1,0
+254117,Radiant Sandals,54083,10816,1,0
+254119,Earthenweave Mantle,51028,10205,2,0
+254121,Earthenweave Vest,76310,15262,2,0
+254123,Runecloth Cuffs,38443,7688,2,0
+254125,Earthenweave Leggings,73782,14756,2,0
+254127,Ghostweave Mantle,60104,12020,2,0
+254129,Ghostweave Boots,63570,12714,2,0
+254131,Earthenweave Cuffs,42682,8536,2,0
+254133,Mooncloth Reagent Bag,800,200,2,0
+254135,Ghostweave Hood,68185,13637,2,0
+254137,Earthenweave Crown,62133,12426,2,0
+254139,Bottomless Reagent Bag,800,200,2,0
+255007,Golem Isospring,100,22,0,0
+255645,Swollen Venom Sac,1480,370,0,0
+255715,Potent Anti-Venom,500,125,0,64
+255716,Simple Poultice,115,28,0,64
+255717,Clever Poultice,250,62,0,64
+255718,Superior Poultice,500,125,0,64
+255719,Powerful Poultice,2000,500,0,64
+255720,Woolen Tourniquet,200,50,0,64
+255721,Leather Tourniquet,500,125,0,64
+255722,Surgical Tourniquet,2000,500,0,64
+260784,SAF-T Tabs,20,4,0,0
+260792,SAF-T Dynamite,300,75,0,64
+260793,SAF-T Copper Bomb,240,60,0,64
+260794,EZ-Thro Wrap,750,150,0,0
+260795,EZ-Thro Copper Bomb XL,700,175,0,64
+260796,No Slip SAF-T Padding,800,200,0,0
+260797,SAF-T Bronze Bomb,800,200,0,64
+260798,SAF-T Jumbo Dynamite,1400,350,0,64
+260799,SAF-T Bell,1000,250,0,0
+260800,Shafety Sheep,4000,1000,0,64
+260801,EZ-Thro Fireproof Fuse,1200,300,0,0
+260802,EZ-Thro Bronze Mortar,8000,2000,2,524352
+260803,EZ-Thro Grenade,1400,350,0,64
+260804,SAF-T Casing,4000,1000,0,0
+260805,SAF-T Bomb,3000,750,0,64
+260806,Emergency Field Cloak,20000,5000,1,524352
+260807,Compact Critter Carrier,1000,200,0,64
+260808,EZ-Thro Tru-Trigger,4400,1100,0,0
+260809,Tru-Trigger Frag Bomb,3000,750,0,64
+260810,SAF-T Disposable Parachute,23482,4696,2,0
+260811,Gnomish Army Knife,5000,1000,0,0
+260812,Loot-A-Rang,10000,2000,3,64
+260813,SAF-T Tube,6000,1500,0,0
+260814,SAF-T Clever Dynamite,2000,500,0,64
+260815,EZ-Thro Shell,8000,2000,0,65536
+260816,EZ-Thro Thorium Grenade,6000,1500,0,64
+260817,EZ-Thro Dark Bomb,5000,1250,0,64
+260818,EZ-Thro Mana Bomb,16000,4000,0,64
+260819,EZ-Thro Field Transporter: Gadgetzan,20000,5000,3,524352
+260820,SAF-T Emergency Ripper: Everlook,20000,5000,3,524352
+260821,EZ and SAF Field Transporter: Mt. Hyjal,20000,5000,3,524352
+260822,Ultrasafe Rechargeable Battery,10000,2500,0,65600
+260823,Dimensional Transporter - Mt. Hyjal,20000,5000,3,64
+260824,Gnomish Poultryizer,20000,5000,1,589824
+260825,Ultralight Goblin Glider,0,0,3,64
+260826,Gnomish Weather Machine NYI,20000,5000,3,64
+260827,Stealthman 52,20000,5000,0,64
+260828,SAF-T Nitro Boosts,5000,1250,2,64
+260829,EZ-Thro Magnetic Displacer,5000,1250,2,65536
+260830,SAF-T Teleport,5000,1250,0,64
+263509,Skywall Souffle,400,100,0,0
+263512,Pincer Bites,400,100,0,0
+267341,Sweetpaw Jam,1000,200,0,64
+269900,Centaur Banner Deployment Device,2500,500,0,64
+269902,Hoof-Shaped Foot Pedal,500,100,0,64
+272941,Thick Logs,200000,50000,0,0
+273125,Lich's Index Finger,100000,25000,0,0
+273127,Golem Heart,100000,25000,0,0
+273128,Maker's Spark,100000,25000,0,0
+273129,Essence of Anarchy,100000,25000,0,0
+273130,Undeath Engine,100000,25000,0,0
+273131,Bottled Screams,100000,25000,0,0
+273295,Seasonal Fish Steaks,140,7,0,0
+274030,Malleable Essence of Nature,0,0,0,0
+274273,Flask of Natural Accuracy,20000,5000,0,64
+274274,Flask of Natural Aggression,20000,5000,0,64
+274275,Flask of Natural Precision,20000,5000,0,64
+274276,Flask of Natural Swiftness,20000,5000,0,64
+274387,Swiftfeather Arrow,0,0,0,0
+274388,Swiftstrike Shot,0,0,0,0
+274490,Centaur Hoofwarmers,35550,7110,2,0
+274971,Briny Seafood Stew,240,12,0,0
+274976,Plain Ol' Paletusk,350,75,0,0
+275604,Venomspew Gloves,45086,9017,2,0
+275605,Venomspew Cord,45253,9050,2,0
+275606,Venomspew Footpads,68130,13626,2,0
+275607,Swarmtender's Gloves,45586,9117,2,0
+275608,Swarmtender's Cord,45749,9149,2,0
+275609,Swarmtender's Footpads,68874,13774,2,0
+275610,Bileblister Claws,58064,11612,2,0
+275611,Bileblister Girdle,58275,11655,2,0
+275612,Bileblister Boots,87255,17451,2,0
+275613,Hivethrasher's Claws,58690,11738,2,0
+275614,Hivethrasher's Girdle,58900,11780,2,0
+275615,Hivethrasher's Boots,81954,16390,2,0
+275616,Scalegut Clenchers,65632,13126,2,0
+275617,Scalegut Belt,65883,13176,2,0
+275618,Scalegut Treaders,99641,19928,2,0
+275619,Broodwatcher's Clenchers,66377,13275,2,0
+275620,Broodwatcher's Belt,66627,13325,2,0
+275621,Broodwatcher's Treaders,100762,20152,2,0
+275622,Goregasher Grips,78764,15752,2,0
+275623,Goregasher Support,79049,15809,2,0
+275624,Goregasher Stompers,118113,23622,2,0
+275625,Clutchlord's Grips,79637,15927,2,0
+275626,Clutchlord's Support,79931,15986,2,0
+275627,Clutchlord's Stompers,119414,23882,2,0
+276538,Spiritcaller Kilt,201040,40208,2,0
+276539,Spiritcaller Gloves,100906,20181,2,0
+276540,Spiritcaller Mantle,152615,30523,2,0
+276541,Spiritcaller Boots,153197,30639,2,0
+276992,Cloudy Skyforged Chainmail,0,0,2,65536
+276993,Cloudy Skyforged Wristguards,0,0,2,65536
+276994,Cloudy Skyforged Gauntlets,0,0,2,65536
+276995,Cloudy Skyforged Chain,0,0,2,65536
+276996,Cloudy Skyforged Legguards,0,0,2,65536
+276997,Cloudy Skyforged Greaves,0,0,2,65536
+276998,Cloudy Gustwoven Harness,0,0,2,65536
+276999,Cloudy Gustwoven Bracers,0,0,2,65536
+277000,Cloudy Gustwoven Gloves,0,0,2,65536
+277001,Cloudy Gustwoven Belt,0,0,2,65536
+277002,Cloudy Gustwoven Trousers,0,0,2,65536
+277003,Cloudy Gustwoven Boots,0,0,2,65536
+277004,Cloudy Windraveled Jerkin,0,0,2,65536
+277005,Cloudy Windraveled Armguards,0,0,2,65536
+277006,Cloudy Windraveled Mitts,0,0,2,65536
+277007,Cloudy Windraveled Strap,0,0,2,65536
+277008,Cloudy Windraveled Pants,0,0,2,65536
+277009,Cloudy Windraveled Footwraps,0,0,2,65536
+277010,Cloudy Stormsewn Vest,0,0,2,65536
+277011,Cloudy Stormsewn Cuffs,0,0,2,65536
+277012,Cloudy Stormsewn Handwraps,0,0,2,65536
+277013,Cloudy Stormsewn Cord,0,0,2,65536
+277014,Cloudy Stormsewn Leggings,0,0,2,65536
+277015,Cloudy Stormsewn Shoes,0,0,2,65536
+277016,Azure Skyforged Chainmail,0,0,2,65536
+277017,Azure Skyforged Wristguards,0,0,2,65536
+277018,Azure Skyforged Gauntlets,0,0,2,65536
+277019,Azure Skyforged Chain,0,0,2,65536
+277020,Azure Skyforged Legguards,0,0,2,65536
+277021,Azure Skyforged Greaves,0,0,2,65536
+277022,Azure Gustwoven Harness,0,0,2,65536
+277023,Azure Gustwoven Bracers,0,0,2,65536
+277024,Azure Gustwoven Gloves,0,0,2,65536
+277025,Azure Gustwoven Belt,0,0,2,65536
+277026,Azure Gustwoven Trousers,0,0,2,65536
+277027,Azure Gustwoven Boots,0,0,2,65536
+277028,Azure Windraveled Jerkin,0,0,2,65536
+277029,Azure Windraveled Armguards,0,0,2,65536
+277030,Azure Windraveled Mitts,0,0,2,65536
+277031,Azure Windraveled Strap,0,0,2,65536
+277032,Azure Windraveled Pants,0,0,2,65536
+277033,Azure Windraveled Footwraps,0,0,2,65536
+277034,Azure Stormsewn Vest,0,0,2,65536
+277035,Azure Stormsewn Cuffs,0,0,2,65536
+277036,Azure Stormsewn Handwraps,0,0,2,65536
+277037,Azure Stormsewn Cord,0,0,2,65536
+277038,Azure Stormsewn Leggings,0,0,2,65536
+277039,Azure Stormsewn Shoes,0,0,2,65536
+277040,Cloudy Skyforged Helm,0,0,2,65536
+277041,Cloudy Skyforged Pauldrons,0,0,2,65536
+277042,Cloudy Gustwoven Hood,0,0,2,65536
+277043,Cloudy Gustwoven Spaulders,0,0,2,65536
+277044,Cloudy Windraveled Cover,0,0,2,65536
+277045,Cloudy Windraveled Drapes,0,0,2,65536
+277046,Cloudy Stormsewn Cowl,0,0,2,65536
+277047,Cloudy Stormsewn Epaulets,0,0,2,65536
+277048,Azure Skyforged Helm,0,0,2,65536
+277049,Azure Skyforged Pauldrons,0,0,2,65536
+277050,Azure Gustwoven Hood,0,0,2,65536
+277051,Azure Gustwoven Spaulders,0,0,2,65536
+277052,Azure Windraveled Cover,0,0,2,65536
+277053,Azure Windraveled Drapes,0,0,2,65536
+277054,Azure Stormsewn Cowl,0,0,2,65536
+277055,Azure Stormsewn Epaulets,0,0,2,65536
+277132,Harvester Override Signalcaster,1000,200,1,0
+277672,Rough Copper Chain Boots,245,49,2,0
+277715,Light Leather Reagent Bag,500,100,2,0
+279246,Torch of Light,68438,13687,2,0
+279247,Steadfast Libram,94646,18929,2,0
+279248,Libram of Infusion,94646,18929,2,0
+279249,Totem of Urgency,94646,18929,2,0
+279250,Idol of Swiftness,94646,18929,2,0
+279251,Idol of the Ursine Twins,94646,18929,2,0
+279252,Elderwild Waistcord,77590,15518,2,0
+279253,Outlaw's Collar,107021,21404,2,0
+279254,Elderwild Pants,26263,5252,2,0
+279255,Eternity Pauldrons,112518,22503,2,0
+279256,Tranquil Wristguards,4202,840,2,0
+279257,Mourning Handguards,86054,17210,2,0
+279258,Wild Leather Armor Kit,20000,5000,0,64
+279259,Ironwood Blade,52424,10484,2,524288
+279260,Forest Defender's Axe,25312,5062,2,0
+279261,Greenhammer,266113,53222,2,524288
+279262,Evergreen Shield,99468,19893,2,0
+279263,Depleted Thorium Sabatons,68664,13732,2,0
+279264,Heavy Thorium Gauntlets,65746,13149,2,0
+279265,Azerothium Legplates,68664,13732,2,0
+279266,Robes of Fiery Devastation,105586,21117,2,0
+279267,Mana-infused Cord,16311,3262,2,0
+279268,Rime-encrusted Boots,85794,17158,2,0
+279269,Fel Cape,49999,9999,2,0
+279270,Cloak of Earth and Sky,49999,9999,2,0
+279271,Felblood Soul Bag,320000,80000,2,0
+279272,SAF-T Ultra Precision Scope,100000,25000,0,64
+279273,Hyper Deluxe Sniper Rifle Mk XVII,331739,66347,2,0
+279938,Trapper's Workbench,40000,0,0,1088
+279940,Toxin Study,4000,0,0,1088
+279941,Tanning Rack,10000,0,0,1088
+279943,Spinning Wheel,10000,0,0,1088
+279944,Sharpening Wheel,5000,0,0,1088
+279945,Sewing Machine,40000,0,0,1088
+279947,Seed Hybridizer,40000,0,0,1088
+279948,Rock Garden,10000,0,0,1088
+279949,Repair Bot,10000,0,0,1088
+279950,Reagent Bot,5000,0,0,1088
+279951,Plague Doctor's Laboratory,40000,0,0,1088
+279952,Molten Foundry,40000,0,0,1088
+279955,Master Forge,40000,0,0,1088
+279956,Mana Well,5000,0,0,1088
+279957,Cookie's Feast,20000,0,0,1088
+279959,Loom,40000,0,0,1088
+279960,Lodestone,5000,0,0,1088
+279961,Journeyman Campfire Kit,5000,0,0,1088
+279962,Incense Candle,5000,0,0,1088
+279964,Greenhouse,4000,0,0,1088
+279965,Fishing Rack,4000,0,0,1088
+279966,Fishing Hut,40000,0,0,1088
+279967,Fish Bowl,5000,0,0,1088
+279968,First Aid Kit,5000,0,0,1088
+279969,Field Guide,10000,0,0,1088
+279970,Fermenter,10000,0,0,1088
+279972,Faction Banner,5000,0,0,1088
+279973,Faction Banner,5000,0,0,1088
+279974,Expert Campfire Kit,20000,0,0,1088
+279976,Enchanted Lute,5000,0,0,1088
+279978,Camp Tent,5000,0,0,1088
+279979,Camp Chair,5000,0,0,1088
+279981,Basic Campfire Kit,5000,0,0,1088
+279982,Iron Oven,40000,0,0,1088
+279985,Arcane Salvager,4000,0,0,1088
+279987,Arcane Forge,40000,0,0,1088
+279988,Anvil,10000,0,0,1088
+279989,Anarchist's Workbench,40000,0,0,1088
+279990,Alchemy Laboratory,40000,0,0,1088
+280306,Whimsical Waistwrap,8550,1710,1,0
+280307,Gizmo Girdle,8582,1716,1,0
+280308,Clanking Cord,4132,1033,1,0
+280310,Floppy Goggles,24939,4987,1,128
+280311,Bent Goggles,15056,3764,1,128
+280312,Stuckbutton Goggles,15136,3784,1,128
+280313,Dented Goggles,8804,2201,1,128
+284869,Unsanctified Grenade,6000,1500,0,64
+285275,Satchel of Copper Bombs,4105,821,1,0
+285276,Satchel of Bronze Bombs,22422,4484,1,0
+285277,Satchel of Iron Bombs,65623,13124,1,0
+285278,Satchel of Dark Iron Bombs,133011,26602,1,0
+285279,Cracked Blacksmith Hammer,7056,1411,1,0
+285280,Mithril Blacksmith Hammer,38290,7658,1,0
+285281,Arcanite Blacksmith Hammer,130932,26186,1,0
+286152,Plated Armorfish,32,8,0,0
